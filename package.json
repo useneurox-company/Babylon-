@@ -1,0 +1,13 @@
+{
+  "name": "babylon-aleks-group",
+  "version": "1.0.0",
+  "description": "Professional website with AI-generated content",
+  "main": "test-replicate.js",
+  "scripts": {
+    "test": "node test-replicate.js"
+  },
+  "dependencies": {
+    "replicate": "^0.30.0",
+    "dotenv": "^16.0.0"
+  }
+}

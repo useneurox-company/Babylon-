@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги - Babylon Aleks Group</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="services.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">⚙</span>
+                <span>BABYLON ALEKS GROUP</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Главная</a></li>
+                <li><a href="#" class="nav-link active">Услуги</a></li>
+                <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+            </ul>
+            <div class="nav-auth">
+                <button class="btn-outline">Вход</button>
+                <button class="btn-primary">Регистрация</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero услуг -->
+    <section class="services-hero">
+        <h1 class="services-title">НАША ТЕХНИКА</h1>
+        <p class="services-subtitle">Выберите категорию для просмотра доступной техники</p>
+    </section>
+
+    <!-- Категории -->
+    <section class="services-categories">
+        <div class="category-tabs">
+            <button class="tab active" data-category="all">Все категории</button>
+            <button class="tab" data-category="construction">Строительная</button>
+            <button class="tab" data-category="transport">Транспорт</button>
+            <button class="tab" data-category="special">Специальная</button>
+        </div>
+
+        <div class="equipment-grid">
+            <!-- Экскаватор -->
+            <div class="equipment-card" data-category="construction">
+                <div class="equipment-image">
+                    <img src="images/excavator.jpg" alt="Экскаватор">
+                    <span class="equipment-badge">Популярное</span>
+                </div>
+                <div class="equipment-info">
+                    <h3>Экскаватор гусеничный</h3>
+                    <p class="equipment-specs">Объем ковша: 1.5 м³ | Глубина копания: 6м</p>
+                    <div class="equipment-price">
+                        <span class="price">от 3 500 ₽/час</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Самосвал -->
+            <div class="equipment-card" data-category="construction">
+                <div class="equipment-image">
+                    <img src="images/truck.jpg" alt="Самосвал">
+                </div>
+                <div class="equipment-info">
+                    <h3>Самосвал 20т</h3>
+                    <p class="equipment-specs">Грузоподъемность: 20т | Объем: 12 м³</p>
+                    <div class="equipment-price">
+                        <span class="price">от 2 800 ₽/час</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Погрузчик -->
+            <div class="equipment-card" data-category="construction">
+                <div class="equipment-image">
+                    <img src="images/loader.jpg" alt="Погрузчик">
+                </div>
+                <div class="equipment-info">
+                    <h3>Фронтальный погрузчик</h3>
+                    <p class="equipment-specs">Объем ковша: 3 м³ | Высота: 4м</p>
+                    <div class="equipment-price">
+                        <span class="price">от 3 000 ₽/час</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Бульдозер -->
+            <div class="equipment-card" data-category="construction">
+                <div class="equipment-image">
+                    <img src="images/bulldozer.jpg" alt="Бульдозер">
+                    <span class="equipment-badge">Новое</span>
+                </div>
+                <div class="equipment-info">
+                    <h3>Бульдозер Т-170</h3>
+                    <p class="equipment-specs">Мощность: 180 л.с. | Ширина отвала: 3.2м</p>
+                    <div class="equipment-price">
+                        <span class="price">от 4 000 ₽/час</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Легковой автомобиль -->
+            <div class="equipment-card" data-category="transport">
+                <div class="equipment-image">
+                    <img src="images/car.jpg" alt="Автомобиль">
+                </div>
+                <div class="equipment-info">
+                    <h3>Легковой автомобиль</h3>
+                    <p class="equipment-specs">Класс: Бизнес | АКПП | 5 мест</p>
+                    <div class="equipment-price">
+                        <span class="price">от 1 500 ₽/сутки</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Электроскутер -->
+            <div class="equipment-card" data-category="transport">
+                <div class="equipment-image">
+                    <img src="images/scooter.jpg" alt="Скутер">
+                </div>
+                <div class="equipment-info">
+                    <h3>Электроскутер</h3>
+                    <p class="equipment-specs">Запас хода: 60км | Скорость: до 45км/ч</p>
+                    <div class="equipment-price">
+                        <span class="price">от 500 ₽/сутки</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Вилочный погрузчик -->
+            <div class="equipment-card" data-category="special">
+                <div class="equipment-image">
+                    <img src="images/loader.jpg" alt="Погрузчик">
+                </div>
+                <div class="equipment-info">
+                    <h3>Вилочный погрузчик</h3>
+                    <p class="equipment-specs">Грузоподъемность: 3т | Высота: 6м</p>
+                    <div class="equipment-price">
+                        <span class="price">от 2 000 ₽/час</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Кран -->
+            <div class="equipment-card" data-category="special">
+                <div class="equipment-image">
+                    <img src="images/truck.jpg" alt="Кран">
+                </div>
+                <div class="equipment-info">
+                    <h3>Автокран 25т</h3>
+                    <p class="equipment-specs">Грузоподъемность: 25т | Вылет: 21м</p>
+                    <div class="equipment-price">
+                        <span class="price">от 5 000 ₽/час</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Модальное окно заявки -->
+    <div class="modal" id="rentModal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2>Оформить заявку на аренду</h2>
+            <form class="rent-form">
+                <input type="text" placeholder="Ваше имя" required>
+                <input type="tel" placeholder="Телефон" required>
+                <input type="email" placeholder="Email">
+                <select required>
+                    <option value="">Выберите срок аренды</option>
+                    <option>1-3 часа</option>
+                    <option>4-8 часов</option>
+                    <option>1 сутки</option>
+                    <option>2-7 суток</option>
+                    <option>Более недели</option>
+                </select>
+                <textarea placeholder="Комментарий к заявке" rows="3"></textarea>
+                <button type="submit" class="btn-submit">Отправить заявку</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <span class="logo-icon">⚙</span>
+                    <span>BABYLON ALEKS GROUP</span>
+                </div>
+                <p>Надежный партнер в аренде спецтехники. Современный парк техники, гибкие условия, профессиональный сервис.</p>
+                <div class="footer-social">
+                    <a href="#">VK</a>
+                    <a href="#">TG</a>
+                    <a href="#">WA</a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h4>НАВИГАЦИЯ</h4>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>УСЛУГИ</h4>
+                <ul>
+                    <li><a href="services.html">Экскаваторы</a></li>
+                    <li><a href="services.html">Погрузчики</a></li>
+                    <li><a href="services.html">Грузовики</a></li>
+                    <li><a href="services.html">Бульдозеры</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column footer-contact">
+                <h4>КОНТАКТЫ</h4>
+                <p>📍 г. Москва, ул. Промышленная, 42</p>
+                <p>📞 +7 (495) 123-45-67</p>
+                <p>✉️ info@babylon-aleks.ru</p>
+                <p>🕐 Круглосуточно</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2024 Babylon Aleks Group. Все права защищены.</p>
+            <div>
+                <a href="#">Политика конфиденциальности</a>
+                <a href="#">Пользовательское соглашение</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="services.js"></script>
+</body>
+</html>
