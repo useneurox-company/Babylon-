@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - Babylon Aleks Group</title>
+    <link rel="stylesheet" href="styles-demo.css">
+    <link rel="stylesheet" href="contacts.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700;800&family=Bebas+Neue&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="images/Logo-clean.png" alt="Babylon Aleks Group" class="logo-img">
+                <span class="logo-text">Babylon Aleks Group</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index-demo.html" class="nav-link">Главная</a></li>
+                <li><a href="services-demo.html" class="nav-link">Услуги</a></li>
+                <li><a href="contacts-demo.html" class="nav-link active">Контакты</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Контакты Hero -->
+    <section class="contacts-hero">
+        <h1 class="contacts-title">СВЯЖИТЕСЬ С НАМИ</h1>
+        <p class="contacts-subtitle">Мы работаем для вас 24/7</p>
+    </section>
+
+    <!-- Контактная информация -->
+    <section class="contacts-section">
+        <div class="contacts-container">
+            <div class="contacts-info">
+                <h2>Наши контакты</h2>
+
+                <div class="contact-item">
+                    <span class="contact-icon">📍</span>
+                    <div>
+                        <h3>Адрес</h3>
+                        <p>г. Москва, ул. Промышленная, 42</p>
+                        <p>Офис открыт: Пн-Пт 9:00-18:00</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span class="contact-icon">📞</span>
+                    <div>
+                        <h3>Телефоны</h3>
+                        <p><a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+                        <p><a href="tel:+79001234567">+7 (900) 123-45-67</a></p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span class="contact-icon">✉️</span>
+                    <div>
+                        <h3>Email</h3>
+                        <p><a href="mailto:info@babylon-aleks.ru">info@babylon-aleks.ru</a></p>
+                        <p><a href="mailto:rent@babylon-aleks.ru">rent@babylon-aleks.ru</a></p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span class="contact-icon">🚚</span>
+                    <div>
+                        <h3>Доставка техники</h3>
+                        <p>По Москве и области</p>
+                        <p>Круглосуточно</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-container">
+                <h2>Оставить заявку</h2>
+                <form class="contact-form">
+                    <input type="text" placeholder="Ваше имя" required>
+                    <input type="tel" placeholder="Телефон" required>
+                    <input type="email" placeholder="Email">
+                    <select required>
+                        <option value="">Тема обращения</option>
+                        <option>Аренда техники</option>
+                        <option>Долгосрочное сотрудничество</option>
+                        <option>Вопрос по оплате</option>
+                        <option>Другое</option>
+                    </select>
+                    <textarea placeholder="Сообщение" rows="5" required></textarea>
+                    <button type="submit" class="btn-send">Отправить сообщение</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Карта -->
+        <div class="map-container">
+            <div class="map-overlay">
+                <h3>Наш офис на карте</h3>
+                <p>г. Москва, ул. Промышленная, 42</p>
+            </div>
+            <div id="map" class="map">
+                <!-- Здесь будет карта -->
+                <div class="map-placeholder">
+                    <p>🗺️ Карта загружается...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo footer-logo">
+                    <img src="images/Logo-clean.png" alt="Babylon Aleks Group" class="logo-img-footer">
+                    <span class="logo-text-footer">Babylon Aleks Group</span>
+                </div>
+                <p><strong>Babylon Aleks Group Sp Z.O.O</strong></p>
+                <p>Надежный партнер в аренде спецтехники. Современный парк техники, гибкие условия, профессиональный сервис.</p>
+                <div class="footer-social">
+                    <a href="#">VK</a>
+                    <a href="#">TG</a>
+                    <a href="#">WA</a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h4>НАВИГАЦИЯ</h4>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>УСЛУГИ</h4>
+                <ul>
+                    <li><a href="services.html">Экскаваторы</a></li>
+                    <li><a href="services.html">Погрузчики</a></li>
+                    <li><a href="services.html">Грузовики</a></li>
+                    <li><a href="services.html">Бульдозеры</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column footer-contact">
+                <h4>КОНТАКТЫ</h4>
+                <p>📍 г. Москва, ул. Промышленная, 42</p>
+                <p>📞 +7 (495) 123-45-67</p>
+                <p>✉️ info@babylon-aleks.ru</p>
+                <p>🕐 Круглосуточно</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2024 Babylon Aleks Group. Все права защищены.</p>
+            <div>
+                <a href="#">Политика конфиденциальности</a>
+                <a href="#">Пользовательское соглашение</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="contacts.js"></script>
+</body>
+</html>

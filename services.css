@@ -1,46 +1,189 @@
 /* Стили для страницы услуг */
 .services-hero {
-    padding: 150px 40px 80px;
+    padding: 100px 40px 30px;
     text-align: center;
-    background: linear-gradient(180deg, #2a3f4a 0%, #3a4f5a 100%);
+    background: linear-gradient(180deg, #2a3f4a 0%, #3a4f5a 50%, #2a3f4a 100%);
 }
 
 .services-title {
-    font-size: 48px;
-    letter-spacing: 4px;
-    font-weight: 300;
-    margin-bottom: 20px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 26px;
+    letter-spacing: 2px;
+    font-weight: 800;
+    margin-bottom: 0;
+    text-transform: uppercase;
 }
 
 .services-subtitle {
-    color: rgba(255, 255, 255, 0.7);
-    font-size: 18px;
+    display: none;
 }
+
+/* ========================================
+   ШЕСТИУГОЛЬНИКИ КАТЕГОРИЙ (4x4 СЕТКА)
+   ======================================== */
+
+/* Сетка 4 колонки - равномерно */
+.hexagon-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto 50px;
+    padding: 30px 20px;
+}
+
+/* Контейнер шестиугольника */
+.hexagon-item {
+    position: relative;
+    width: 100%;
+    padding-bottom: 115%;
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    overflow: hidden;
+    cursor: pointer;
+    text-decoration: none;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.hexagon-item:hover {
+    transform: scale(1.05);
+}
+
+/* Изображение внутри шестиугольника */
+.hexagon-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.hexagon-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(100%);
+    transition: filter 0.4s ease, transform 0.4s ease;
+}
+
+/* Hover эффект - цветное фото */
+.hexagon-item:hover .hexagon-image img {
+    filter: grayscale(0%);
+    transform: scale(1.1);
+}
+
+/* Текст внизу шестиугольника */
+.hexagon-label {
+    position: absolute;
+    bottom: 12%;
+    left: 0;
+    right: 0;
+    background: rgba(30, 60, 80, 0.92);
+    color: #fff;
+    padding: 15px 10px;
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    transition: background 0.3s ease;
+}
+
+.hexagon-item:hover .hexagon-label {
+    background: rgba(78, 205, 196, 0.9);
+}
+
+/* Планшет - 4 в ряду сохраняем */
+@media (max-width: 1024px) {
+    .hexagon-grid {
+        gap: 15px;
+        padding: 25px 15px;
+        max-width: 900px;
+    }
+
+    .hexagon-label {
+        font-size: 11px;
+        padding: 12px 8px;
+    }
+}
+
+/* Мобильная версия - 2 в ряду */
+@media (max-width: 768px) {
+    .hexagon-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        padding: 20px 15px;
+        max-width: 500px;
+    }
+
+    .hexagon-label {
+        font-size: 10px;
+        padding: 10px 5px;
+        letter-spacing: 1px;
+    }
+}
+
+/* Маленькие телефоны */
+@media (max-width: 480px) {
+    .hexagon-grid {
+        gap: 12px;
+        padding: 15px 10px;
+    }
+
+    .hexagon-label {
+        font-size: 9px;
+        padding: 8px 4px;
+        bottom: 10%;
+    }
+}
+
+/* ========================================
+   СТАРЫЕ ТАБЫ КАТЕГОРИЙ (СКРЫТЫ)
+   ======================================== */
 
 /* Табы категорий */
 .services-categories {
-    padding: 60px 40px;
+    padding: 20px 40px;
     background: linear-gradient(180deg, #3a4f5a 0%, #2a3f4a 100%);
     min-height: 80vh;
 }
 
 .category-tabs {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    margin-bottom: 60px;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+    margin-bottom: 30px;
+    overflow-x: visible;
+}
+
+.category-tabs::-webkit-scrollbar {
+    height: 4px;
+}
+
+.category-tabs::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.category-tabs::-webkit-scrollbar-thumb {
+    background: rgba(255,255,255,0.3);
+    border-radius: 2px;
 }
 
 .tab {
-    padding: 12px 30px;
+    padding: 10px 12px;
     background: transparent;
     border: 1px solid rgba(255, 255, 255, 0.3);
     color: rgba(255, 255, 255, 0.8);
-    font-size: 14px;
-    letter-spacing: 1px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
     cursor: pointer;
     transition: all 0.3s;
+    text-transform: uppercase;
+    white-space: nowrap;
+    text-align: center;
 }
 
 .tab:hover,
@@ -55,8 +198,8 @@
     max-width: 1400px;
     margin: 0 auto;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
-    gap: 30px;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
 }
 
 .equipment-card {
@@ -74,7 +217,7 @@
 
 .equipment-image {
     position: relative;
-    height: 250px;
+    height: 160px;
     overflow: hidden;
 }
 
@@ -102,19 +245,19 @@
 }
 
 .equipment-info {
-    padding: 25px;
+    padding: 15px;
 }
 
 .equipment-info h3 {
-    font-size: 20px;
-    margin-bottom: 10px;
+    font-size: 16px;
+    margin-bottom: 8px;
     font-weight: 500;
 }
 
 .equipment-specs {
     color: rgba(255, 255, 255, 0.6);
-    font-size: 14px;
-    margin-bottom: 20px;
+    font-size: 13px;
+    margin-bottom: 12px;
 }
 
 .equipment-price {
@@ -124,17 +267,17 @@
 }
 
 .price {
-    font-size: 22px;
+    font-size: 18px;
     font-weight: 600;
     color: #fff;
 }
 
 .btn-rent {
-    padding: 10px 25px;
+    padding: 8px 18px;
     background: transparent;
     border: 1px solid rgba(255, 255, 255, 0.5);
     color: #fff;
-    font-size: 14px;
+    font-size: 13px;
     letter-spacing: 1px;
     cursor: pointer;
     transition: all 0.3s;
@@ -239,23 +382,608 @@
     display: none;
 }
 
-/* Адаптивность */
+/* Отступ для якорной навигации (учитываем фиксированный navbar) */
+.equipment-card[id] {
+    scroll-margin-top: 120px;
+}
+
+/* Стили для моделей оборудования */
+.equipment-models {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+/* ========================================
+   НОВЫЙ ДИЗАЙН КАРТОЧЕК (JLG STYLE)
+   ======================================== */
+
+/* Контейнер категории */
+.category-section {
+    margin-bottom: 60px;
+    scroll-margin-top: 100px;
+}
+
+.category-section-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid rgba(78, 205, 196, 0.5);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.category-section-title::before {
+    content: '';
+    width: 5px;
+    height: 30px;
+    background: linear-gradient(180deg, #4ecdc4, #44a08d);
+    border-radius: 2px;
+}
+
+/* Карточка оборудования - новый стиль */
+.equipment-card-new {
+    background: linear-gradient(145deg, rgba(42, 63, 74, 0.95), rgba(58, 79, 90, 0.95));
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.equipment-card-new:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+    border-color: rgba(78, 205, 196, 0.3);
+}
+
+/* Изображение карточки */
+.card-image-container {
+    position: relative;
+    height: 220px;
+    overflow: hidden;
+}
+
+.card-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.equipment-card-new:hover .card-image-container img {
+    transform: scale(1.08);
+}
+
+/* Бейдж на изображении */
+.card-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+    color: #fff;
+    padding: 6px 14px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border-radius: 4px;
+}
+
+.card-badge.popular {
+    background: linear-gradient(135deg, #4ecdc4, #44a08d);
+}
+
+.card-badge.new {
+    background: linear-gradient(135deg, #f7971e, #ffd200);
+}
+
+/* Контент карточки */
+.card-content {
+    padding: 25px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+}
+
+.card-subtitle {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+/* Описание */
+.card-description {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Список преимуществ */
+.card-advantages {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px 0;
+}
+
+.card-advantages li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.85);
+    padding: 6px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.card-advantages li:last-child {
+    border-bottom: none;
+}
+
+.card-advantages li::before {
+    content: '✓';
+    color: #4ecdc4;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Таблица характеристик */
+.card-specs-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+.card-specs-table tr {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.card-specs-table tr:last-child {
+    border-bottom: none;
+}
+
+.card-specs-table td {
+    padding: 10px 0;
+}
+
+.card-specs-table td:first-child {
+    color: rgba(255, 255, 255, 0.6);
+    width: 45%;
+}
+
+.card-specs-table td:last-child {
+    color: #fff;
+    font-weight: 500;
+    text-align: right;
+}
+
+/* Блок безопасности */
+.card-safety {
+    background: rgba(255, 193, 7, 0.1);
+    border: 1px solid rgba(255, 193, 7, 0.3);
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.card-safety-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #ffc107;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.card-safety-title::before {
+    content: '⚠';
+    font-size: 16px;
+}
+
+.card-safety-text {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.5;
+}
+
+/* Цена и кнопка */
+.card-footer {
+    margin-top: auto;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-price {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.card-price-label {
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.5);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.card-price-value {
+    font-size: 22px;
+    font-weight: 700;
+    color: #4ecdc4;
+}
+
+.card-price-period {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.btn-rent-new {
+    padding: 12px 24px;
+    background: linear-gradient(135deg, #4ecdc4, #44a08d);
+    border: none;
+    color: #fff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.btn-rent-new:hover {
+    background: linear-gradient(135deg, #44a08d, #4ecdc4);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(78, 205, 196, 0.4);
+}
+
+/* Контейнер кнопки заказа */
+.card-actions {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center;
+}
+
+.card-actions .btn-rent-new {
+    width: 100%;
+    padding: 14px 24px;
+}
+
+/* Аккордеон для полной спецификации */
+.card-accordion {
+    margin-top: 15px;
+}
+
+.accordion-toggle {
+    width: 100%;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.accordion-toggle:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(78, 205, 196, 0.3);
+}
+
+.accordion-toggle::after {
+    content: '▼';
+    font-size: 10px;
+    transition: transform 0.3s ease;
+}
+
+.accordion-toggle.active::after {
+    transform: rotate(180deg);
+}
+
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+}
+
+.accordion-content.show {
+    max-height: 500px;
+}
+
+.accordion-inner {
+    padding: 15px 0;
+}
+
+/* Слоган скидок */
+.discount-banner {
+    background: linear-gradient(135deg, rgba(255, 107, 107, 0.2), rgba(238, 90, 36, 0.2));
+    border: 2px solid rgba(255, 107, 107, 0.5);
+    border-radius: 12px;
+    padding: 25px 40px;
+    text-align: center;
+    margin: 0 auto 40px;
+    max-width: 800px;
+}
+
+.discount-banner-text {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.discount-banner-text span {
+    color: #ff6b6b;
+}
+
+/* Адаптивность новых карточек */
+@media (max-width: 1200px) {
+    .card-content {
+        padding: 20px;
+    }
+
+    .card-title {
+        font-size: 18px;
+    }
+}
+
 @media (max-width: 768px) {
+    .category-section-title {
+        font-size: 22px;
+    }
+
+    .card-image-container {
+        height: 180px;
+    }
+
+    .card-content {
+        padding: 18px;
+    }
+
+    .card-title {
+        font-size: 16px;
+    }
+
+    .card-footer {
+        flex-direction: column;
+        gap: 15px;
+        align-items: stretch;
+    }
+
+    .btn-rent-new {
+        width: 100%;
+        text-align: center;
+    }
+
+    .discount-banner {
+        padding: 20px;
+        margin: 0 15px 30px;
+    }
+
+    .discount-banner-text {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .services-hero {
+        padding: 90px 15px 20px;
+    }
+
     .services-title {
-        font-size: 32px;
+        font-size: 16px;
+        letter-spacing: 1px;
+    }
+
+    .category-section-title {
+        font-size: 18px;
+        letter-spacing: 1px;
+    }
+
+    .card-image-container {
+        height: 160px;
+    }
+
+    .card-content {
+        padding: 15px;
+    }
+
+    .card-title {
+        font-size: 15px;
+    }
+
+    .card-subtitle {
+        font-size: 12px;
+        margin-bottom: 10px;
+    }
+
+    .card-description {
+        font-size: 13px;
+        margin-bottom: 15px;
+    }
+
+    .card-advantages li {
+        font-size: 12px;
+        padding: 5px 0;
+    }
+
+    .card-specs-table td {
+        padding: 8px 0;
+        font-size: 12px;
+    }
+
+    .card-safety {
+        padding: 12px;
+    }
+
+    .card-safety-title {
+        font-size: 11px;
+    }
+
+    .card-safety-text {
+        font-size: 11px;
+    }
+
+    .card-price-value {
+        font-size: 18px;
+    }
+
+    .btn-rent-new {
+        padding: 10px 18px;
+        font-size: 12px;
+    }
+
+    /* Модальное окно */
+    .modal-content {
+        padding: 25px 15px;
+        width: 95%;
+    }
+
+    .modal-close {
+        top: 10px;
+        right: 15px;
+        font-size: 28px;
+    }
+
+    .modal h2 {
+        font-size: 18px;
+        margin-bottom: 20px;
+    }
+
+    /* iOS zoom prevention */
+    .rent-form input,
+    .rent-form select,
+    .rent-form textarea {
+        font-size: 16px;
+        padding: 14px 12px;
+    }
+
+    .btn-submit {
+        padding: 14px;
+        font-size: 14px;
+    }
+
+    /* Шестиугольники категорий */
+    .hexagon-label {
+        font-size: 8px;
+        padding: 6px 3px;
+        letter-spacing: 0.5px;
+    }
+
+    /* Баннер скидок */
+    .discount-banner {
+        padding: 15px 10px;
+        margin: 0 10px 25px;
+    }
+
+    .discount-banner-text {
+        font-size: 14px;
+        letter-spacing: 1px;
+    }
+}
+
+/* Адаптивность - планшет */
+@media (max-width: 1200px) {
+    .equipment-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Адаптивность - телефон */
+@media (max-width: 768px) {
+    .services-hero {
+        padding: 80px 15px 10px;
+    }
+
+    .services-title {
+        font-size: 19px;
+        margin-bottom: 0;
+    }
+
+    .services-subtitle {
+        display: none;
+    }
+
+    .services-categories {
+        padding: 15px 15px;
     }
 
     .equipment-grid {
         grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .equipment-image {
+        height: 180px;
     }
 
     .category-tabs {
-        flex-direction: column;
-        align-items: center;
+        display: flex;
+        overflow-x: auto;
+        grid-template-columns: unset;
+        gap: 8px;
+        padding: 0 5px 10px;
+        margin-bottom: 15px;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: thin;
+        scrollbar-color: rgba(255,255,255,0.3) transparent;
     }
 
     .tab {
-        width: 200px;
-        text-align: center;
+        padding: 8px 12px;
+        font-size: 11px;
+        flex-shrink: 0;
+    }
+
+    .equipment-info {
+        padding: 12px;
+    }
+
+    .equipment-info h3 {
+        font-size: 15px;
+    }
+
+    .price {
+        font-size: 16px;
+    }
+
+    .btn-rent {
+        padding: 6px 14px;
+        font-size: 12px;
     }
 }

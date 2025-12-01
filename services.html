@@ -4,164 +4,1335 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Услуги - Babylon Aleks Group</title>
+    <link rel="icon" type="image/png" href="images/Logo-clean.png">
+    <link rel="apple-touch-icon" href="images/Logo-clean.png">
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="services.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700;800&family=Bebas+Neue&display=swap" rel="stylesheet">
 </head>
 <body>
+    <!-- Progress Bar -->
+    <div id="progress-bar"></div>
+
     <!-- Навигация -->
     <nav class="navbar">
         <div class="nav-container">
-            <div class="logo">
-                <span class="logo-icon">⚙</span>
-                <span>BABYLON ALEKS GROUP</span>
-            </div>
+            <a href="index.html" class="logo">
+                <img src="images/Logo-clean.png" alt="Babylon Aleks Group" class="logo-img">
+                <span class="logo-text">Babylon Aleks Group</span>
+            </a>
             <ul class="nav-menu">
-                <li><a href="index.html" class="nav-link">Главная</a></li>
-                <li><a href="#" class="nav-link active">Услуги</a></li>
-                <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+                <li><a href="index.html" class="nav-link" data-i18n="nav.home">Главная</a></li>
+
+                <!-- Услуги с выпадающим меню -->
+                <li class="nav-item-dropdown">
+                    <a href="services.html" class="nav-link active">
+                        <span data-i18n="nav.services">Услуги</span>
+                        <span class="dropdown-arrow">▼</span>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="services.html#miniexcavators" class="dropdown-link" data-i18n="categories.miniexcavators">Миникопарки</a>
+                        <a href="services.html#loaders" class="dropdown-link" data-i18n="categories.loaders">Погрузчики</a>
+                        <a href="services.html#trucks" class="dropdown-link" data-i18n="categories.trucks">Грузовой транспорт</a>
+                        <a href="services.html#special" class="dropdown-link" data-i18n="categories.special">Спецтехника</a>
+                        <a href="services.html#generators" class="dropdown-link" data-i18n="categories.generators">Генераторы</a>
+                        <a href="services.html#concrete" class="dropdown-link" data-i18n="categories.concrete">Бетонное оборудование</a>
+                        <a href="services.html#tools" class="dropdown-link" data-i18n="categories.tools">Строительные инструменты</a>
+                        <a href="services.html#other" class="dropdown-link" data-i18n="categories.other">Другое оборудование</a>
+                    </div>
+                </li>
+
+                <li><a href="contacts.html" class="nav-link" data-i18n="nav.contacts">Контакты</a></li>
             </ul>
-            <div class="nav-auth">
-                <button class="btn-outline">Вход</button>
-                <button class="btn-primary">Регистрация</button>
+
+            <!-- Контакты справа -->
+            <div class="nav-contacts">
+                <a href="tel:+48577303272" class="nav-contact-item" title="Телефон">
+                    <svg class="contact-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z" fill="currentColor"/>
+                    </svg>
+                    <span class="contact-text">+48 577 303 272</span>
+                </a>
+                <a href="mailto:info@babylon-aleks.pl" class="nav-contact-item" title="Email">
+                    <svg class="contact-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="currentColor"/>
+                    </svg>
+                    <span class="contact-text">info@babylon-aleks.pl</span>
+                </a>
+                <a href="https://t.me/+48577303272" class="nav-contact-item" target="_blank" title="Telegram">
+                    <svg class="contact-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 0 0-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z" fill="currentColor"/>
+                    </svg>
+                    <span class="contact-text">Telegram</span>
+                </a>
             </div>
+
+            <!-- Переключатель языка (Desktop) -->
+            <div class="lang-switcher">
+                <button class="lang-current">
+                    <img src="images/flag-pl.png" alt="PL" class="lang-current-flag">
+                    <svg class="lang-arrow" viewBox="0 0 24 24" fill="none">
+                        <path d="M7 10l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+                <div class="lang-dropdown">
+                    <button class="lang-option" data-lang="pl">
+                        <img src="images/flag-pl.png" alt="PL">
+                        <span>Polski</span>
+                    </button>
+                    <button class="lang-option" data-lang="en">
+                        <img src="images/flag-en.png" alt="EN">
+                        <span>English</span>
+                    </button>
+                    <button class="lang-option" data-lang="de">
+                        <img src="images/flag-de.png" alt="DE">
+                        <span>Deutsch</span>
+                    </button>
+                    <button class="lang-option" data-lang="ru">
+                        <img src="images/flag-ru.png" alt="RU">
+                        <span>Русский</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Мобильные кнопки -->
+            <div class="mobile-actions">
+                <a href="tel:+48577303272" class="mobile-phone-btn" title="Позвонить">
+                    <img src="images/phone-btn-icon.png" alt="Позвонить">
+                </a>
+                <button class="hamburger-btn" aria-label="Открыть меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
         </div>
     </nav>
 
+    <!-- Overlay для мобильного меню -->
+    <div class="mobile-menu-overlay"></div>
+
+    <!-- Мобильное меню -->
+    <div class="mobile-menu">
+        <button class="mobile-menu-close" aria-label="Закрыть меню">&times;</button>
+        <nav class="mobile-nav">
+            <a href="index.html" class="mobile-nav-link" data-i18n="nav.home">Главная</a>
+            <div class="mobile-nav-accordion">
+                <button class="mobile-nav-accordion-header">
+                    <span data-i18n="nav.services">Услуги</span>
+                    <svg class="mobile-nav-accordion-arrow" viewBox="0 0 24 24" fill="none">
+                        <path d="M7 10l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+                <div class="mobile-nav-accordion-content">
+                    <a href="services.html#miniexcavators" class="mobile-nav-sublink" data-i18n="categories.miniexcavators">Миникопарки</a>
+                    <a href="services.html#loaders" class="mobile-nav-sublink" data-i18n="categories.loaders">Погрузчики</a>
+                    <a href="services.html#trucks" class="mobile-nav-sublink" data-i18n="categories.trucks">Грузовой транспорт</a>
+                    <a href="services.html#special" class="mobile-nav-sublink" data-i18n="categories.special">Спецтехника</a>
+                    <a href="services.html#generators" class="mobile-nav-sublink" data-i18n="categories.generators">Генераторы</a>
+                    <a href="services.html#concrete" class="mobile-nav-sublink" data-i18n="categories.concrete">Бетонное оборудование</a>
+                    <a href="services.html#tools" class="mobile-nav-sublink" data-i18n="categories.tools">Строительные инструменты</a>
+                    <a href="services.html#other" class="mobile-nav-sublink" data-i18n="categories.other">Другое оборудование</a>
+                </div>
+            </div>
+            <a href="contacts.html" class="mobile-nav-link" data-i18n="nav.contacts">Контакты</a>
+        </nav>
+        <div class="mobile-contacts">
+            <a href="tel:+48577303272" class="mobile-contact-item">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z" fill="currentColor"/></svg>
+                +48 577 303 272
+            </a>
+            <a href="mailto:info@babylon-aleks.pl" class="mobile-contact-item">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="currentColor"/></svg>
+                info@babylon-aleks.pl
+            </a>
+            <a href="https://t.me/+48577303272" class="mobile-contact-item" target="_blank">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 0 0-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z" fill="currentColor"/></svg>
+                Telegram
+            </a>
+        </div>
+        <!-- Мобильный переключатель языка -->
+        <div class="mobile-lang-switcher">
+            <button class="mobile-lang-btn" data-lang="pl">
+                <img src="images/flag-pl.png" alt="PL">
+            </button>
+            <button class="mobile-lang-btn" data-lang="en">
+                <img src="images/flag-en.png" alt="EN">
+            </button>
+            <button class="mobile-lang-btn" data-lang="de">
+                <img src="images/flag-de.png" alt="DE">
+            </button>
+            <button class="mobile-lang-btn" data-lang="ru">
+                <img src="images/flag-ru.png" alt="RU">
+            </button>
+        </div>
+    </div>
+
     <!-- Hero услуг -->
     <section class="services-hero">
-        <h1 class="services-title">НАША ТЕХНИКА</h1>
-        <p class="services-subtitle">Выберите категорию для просмотра доступной техники</p>
+        <h1 class="services-title" data-i18n="services_page.title">НАША ТЕХНИКА</h1>
+        <p class="services-subtitle" data-i18n="services_page.subtitle">Выберите категорию для просмотра доступной техники</p>
+
+        <!-- Шестиугольники категорий (4x4 сетка) -->
+        <div class="hexagon-grid">
+            <!-- Ряд 1: 4 шестиугольника -->
+            <a href="#miniexcavators" class="hexagon-item">
+                <div class="hexagon-image">
+                    <img src="images/mini-excavator.jpg" alt="Миникопарки">
+                </div>
+                <div class="hexagon-label" data-i18n="categories.miniexcavators">МИНИКОПАРКИ</div>
+            </a>
+            <a href="#loaders" class="hexagon-item">
+                <div class="hexagon-image">
+                    <img src="images/loader-new.jpg" alt="Погрузчики">
+                </div>
+                <div class="hexagon-label" data-i18n="categories.loaders">ПОГРУЗЧИКИ</div>
+            </a>
+            <a href="#trucks" class="hexagon-item">
+                <div class="hexagon-image">
+                    <img src="images/trucks.jpg" alt="Грузовой транспорт">
+                </div>
+                <div class="hexagon-label" data-i18n="categories.trucks">ГРУЗОВОЙ ТРАНСПОРТ</div>
+            </a>
+            <a href="#special" class="hexagon-item">
+                <div class="hexagon-image">
+                    <img src="images/special-equipment.jpg" alt="Спецтехника">
+                </div>
+                <div class="hexagon-label" data-i18n="categories.special">СПЕЦТЕХНИКА</div>
+            </a>
+            <!-- Ряд 2: 4 шестиугольника -->
+            <a href="#generators" class="hexagon-item">
+                <div class="hexagon-image">
+                    <img src="images/generator.jpg" alt="Генераторы">
+                </div>
+                <div class="hexagon-label" data-i18n="categories.generators">ГЕНЕРАТОРЫ</div>
+            </a>
+            <a href="#concrete" class="hexagon-item">
+                <div class="hexagon-image">
+                    <img src="images/concrete-mixer.jpg" alt="Бетонное оборудование">
+                </div>
+                <div class="hexagon-label" data-i18n="categories.concrete">БЕТОННОЕ ОБОРУДОВАНИЕ</div>
+            </a>
+            <a href="#tools" class="hexagon-item">
+                <div class="hexagon-image">
+                    <img src="images/construction-tools.jpg" alt="Строительные инструменты">
+                </div>
+                <div class="hexagon-label" data-i18n="categories.tools">ИНСТРУМЕНТЫ</div>
+            </a>
+            <a href="#other" class="hexagon-item">
+                <div class="hexagon-image">
+                    <img src="images/special-equipment.jpg" alt="Другое оборудование">
+                </div>
+                <div class="hexagon-label" data-i18n="categories.other">ДРУГОЕ</div>
+            </a>
+        </div>
     </section>
 
     <!-- Категории -->
     <section class="services-categories">
-        <div class="category-tabs">
-            <button class="tab active" data-category="all">Все категории</button>
-            <button class="tab" data-category="construction">Строительная</button>
-            <button class="tab" data-category="transport">Транспорт</button>
-            <button class="tab" data-category="special">Специальная</button>
+        <!-- Кнопка "Показать все" -->
+        <button class="show-all-btn" id="showAllBtn" style="display: none;" data-i18n="services_page.show_all_categories">
+            ← Показать все категории
+        </button>
+
+        <!-- ========================================
+             КАТЕГОРИЯ: МИНИКОПАРКИ
+             ======================================== -->
+        <div class="category-section" id="miniexcavators">
+            <h2 class="category-section-title" data-i18n="categories.miniexcavators">Миникопарки</h2>
+            <div class="equipment-grid">
+
+                <!-- Takeuchi TB216 -->
+                <div class="equipment-card-new" data-category="miniexcavators" data-equipment="takeuchi_tb216">
+                    <div class="card-image-container">
+                        <img src="images/takeuchi-tb216.jpg" alt="Takeuchi TB216">
+                        <span class="card-badge popular">Популярное</span>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Takeuchi TB216</h3>
+                        <p class="card-subtitle">Компактный мини-экскаватор</p>
+
+                        <p class="card-description">Надежная японская техника для земляных работ в стесненных условиях. Идеален для работ вблизи зданий, коммуникаций и в помещениях.</p>
+
+                        <ul class="card-advantages">
+                            <li>Компактные размеры - работа в узких пространствах</li>
+                            <li>Экономичный расход топлива</li>
+                            <li>Нулевой вылет хвоста - безопасность при повороте</li>
+                            <li>Высокая маневренность на площадке</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Эксплуатационная масса</td><td>1 750 кг</td></tr>
+                            <tr><td>Мощность двигателя</td><td>11.1 кВт (15 л.с.)</td></tr>
+                            <tr><td>Глубина копания</td><td>2 270 мм</td></tr>
+                            <tr><td>Ширина ковша</td><td>300-500 мм</td></tr>
+                            <tr><td>Ширина гусениц</td><td>990 мм</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kubota Kx-19 -->
+                <div class="equipment-card-new" data-category="miniexcavators" data-equipment="kubota_kx19">
+                    <div class="card-image-container">
+                        <img src="images/kubota-kx19.jpg" alt="Kubota Kx-19">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Kubota KX-19</h3>
+                        <p class="card-subtitle">Ультракомпактный экскаватор</p>
+
+                        <p class="card-description">Сверхкомпактный экскаватор для работ в самых ограниченных пространствах. Проходит в стандартные дверные проёмы и легко транспортируется.</p>
+
+                        <ul class="card-advantages">
+                            <li>Ширина всего 980 мм - проезд через двери</li>
+                            <li>Низкий уровень шума и вибраций</li>
+                            <li>Простое управление - быстрое обучение</li>
+                            <li>Резиновые гусеницы - не повреждает покрытия</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Эксплуатационная масса</td><td>1 870 кг</td></tr>
+                            <tr><td>Мощность двигателя</td><td>12.3 кВт (16.5 л.с.)</td></tr>
+                            <tr><td>Глубина копания</td><td>2 520 мм</td></tr>
+                            <tr><td>Усилие отрыва ковша</td><td>14.1 кН</td></tr>
+                            <tr><td>Высота</td><td>2 390 мм</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Wacker Neuson ET24 -->
+                <div class="equipment-card-new" data-category="miniexcavators" data-equipment="wacker_neuson_et24">
+                    <div class="card-image-container">
+                        <img src="images/wacker-neuson-et24.jpg" alt="Wacker Neuson ET24">
+                        <span class="card-badge new">Новинка</span>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Wacker Neuson ET24</h3>
+                        <p class="card-subtitle">Немецкое качество</p>
+
+                        <p class="card-description">Премиальный мини-экскаватор немецкого производства. Отличается повышенной производительностью и надежностью в сложных условиях.</p>
+
+                        <ul class="card-advantages">
+                            <li>Увеличенная глубина копания</li>
+                            <li>Комфортная кабина с отоплением</li>
+                            <li>Система контроля нагрузки</li>
+                            <li>Быстросъемное крепление навески</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Эксплуатационная масса</td><td>2 650 кг</td></tr>
+                            <tr><td>Мощность двигателя</td><td>18.4 кВт (25 л.с.)</td></tr>
+                            <tr><td>Глубина копания</td><td>2 850 мм</td></tr>
+                            <tr><td>Высота выгрузки</td><td>2 870 мм</td></tr>
+                            <tr><td>Скорость передвижения</td><td>4.3 км/ч</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case CX16B -->
+                <div class="equipment-card-new" data-category="miniexcavators" data-equipment="case_cx16b">
+                    <div class="card-image-container">
+                        <img src="images/case-cx16b.jpg" alt="Case CX16B">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Case CX16B</h3>
+                        <p class="card-subtitle">Американская надежность</p>
+
+                        <p class="card-description">Проверенный временем экскаватор для профессионального применения. Простая конструкция и доступность запчастей.</p>
+
+                        <ul class="card-advantages">
+                            <li>Простота в обслуживании</li>
+                            <li>Высокая ремонтопригодность</li>
+                            <li>Мощная гидравлика</li>
+                            <li>Универсальность применения</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Эксплуатационная масса</td><td>1 650 кг</td></tr>
+                            <tr><td>Мощность двигателя</td><td>10 кВт (13.4 л.с.)</td></tr>
+                            <tr><td>Глубина копания</td><td>2 180 мм</td></tr>
+                            <tr><td>Ширина</td><td>980 мм</td></tr>
+                            <tr><td>Емкость топливного бака</td><td>22 л</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
 
-        <div class="equipment-grid">
-            <!-- Экскаватор -->
-            <div class="equipment-card" data-category="construction">
-                <div class="equipment-image">
-                    <img src="images/excavator.jpg" alt="Экскаватор">
-                    <span class="equipment-badge">Популярное</span>
+        <!-- ========================================
+             КАТЕГОРИЯ: ПОГРУЗЧИКИ
+             ======================================== -->
+        <div class="category-section" id="loaders">
+            <h2 class="category-section-title" data-i18n="categories.loaders">Погрузчики</h2>
+            <div class="equipment-grid">
+
+                <!-- Фронтальный погрузчик -->
+                <div class="equipment-card-new" data-category="loaders" data-equipment="front_loader">
+                    <div class="card-image-container">
+                        <img src="images/front-loader.jpg" alt="Фронтальный погрузчик">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Фронтальный погрузчик</h3>
+                        <p class="card-subtitle">Универсальная погрузочная техника</p>
+
+                        <p class="card-description">Мощный фронтальный погрузчик для погрузочно-разгрузочных работ, перемещения сыпучих материалов и планировки территории.</p>
+
+                        <ul class="card-advantages">
+                            <li>Большой объем ковша - высокая производительность</li>
+                            <li>Полный привод - работа на любом грунте</li>
+                            <li>Быстрая замена навесного оборудования</li>
+                            <li>Комфортная кабина с кондиционером</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Грузоподъемность</td><td>до 5 000 кг</td></tr>
+                            <tr><td>Объем ковша</td><td>2.0 - 3.0 м³</td></tr>
+                            <tr><td>Мощность двигателя</td><td>85 кВт (115 л.с.)</td></tr>
+                            <tr><td>Высота разгрузки</td><td>2 800 мм</td></tr>
+                            <tr><td>Скорость движения</td><td>до 35 км/ч</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
+                    </div>
                 </div>
-                <div class="equipment-info">
-                    <h3>Экскаватор гусеничный</h3>
-                    <p class="equipment-specs">Объем ковша: 1.5 м³ | Глубина копания: 6м</p>
-                    <div class="equipment-price">
-                        <span class="price">от 3 500 ₽/час</span>
-                        <button class="btn-rent">Арендовать</button>
+
+                <!-- Вилочный погрузчик -->
+                <div class="equipment-card-new" data-category="loaders" data-equipment="forklift">
+                    <div class="card-image-container">
+                        <img src="images/forklift.jpg" alt="Вилочный погрузчик">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Вилочный погрузчик</h3>
+                        <p class="card-subtitle">Складская и строительная логистика</p>
+
+                        <p class="card-description">Универсальный вилочный погрузчик для работы на складах, стройплощадках и производственных территориях.</p>
+
+                        <ul class="card-advantages">
+                            <li>Высокая маневренность в ограниченном пространстве</li>
+                            <li>Регулируемые вилы под разные грузы</li>
+                            <li>Дизельный/газовый двигатель на выбор</li>
+                            <li>Низкие эксплуатационные расходы</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Грузоподъемность</td><td>2 000 - 5 000 кг</td></tr>
+                            <tr><td>Высота подъема</td><td>до 6 000 мм</td></tr>
+                            <tr><td>Длина вил</td><td>1 200 мм</td></tr>
+                            <tr><td>Радиус разворота</td><td>2 100 мм</td></tr>
+                            <tr><td>Клиренс</td><td>135 мм</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Экскаватор-погрузчик -->
+                <div class="equipment-card-new" data-category="loaders" data-equipment="backhoe_loader">
+                    <div class="card-image-container">
+                        <img src="images/bobcat-loader.jpg" alt="Экскаватор-погрузчик">
+                        <span class="card-badge universal">Универсал</span>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Экскаватор-погрузчик</h3>
+                        <p class="card-subtitle">Два в одном - копает и грузит</p>
+
+                        <p class="card-description">Многофункциональная машина, сочетающая функции погрузчика и экскаватора. Незаменима на стройплощадках средней интенсивности.</p>
+
+                        <ul class="card-advantages">
+                            <li>Универсальность - копание и погрузка одной машиной</li>
+                            <li>Быстрое перемещение между объектами</li>
+                            <li>Работа в городских условиях</li>
+                            <li>Множество сменных рабочих органов</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Эксплуатационная масса</td><td>8 500 кг</td></tr>
+                            <tr><td>Глубина копания</td><td>4 300 мм</td></tr>
+                            <tr><td>Объем ковша погрузчика</td><td>1.0 м³</td></tr>
+                            <tr><td>Грузоподъемность</td><td>3 500 кг</td></tr>
+                            <tr><td>Скорость передвижения</td><td>до 40 км/ч</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
                     </div>
                 </div>
             </div>
+        </div>
 
-            <!-- Самосвал -->
-            <div class="equipment-card" data-category="construction">
-                <div class="equipment-image">
-                    <img src="images/truck.jpg" alt="Самосвал">
+        <!-- ========================================
+             КАТЕГОРИЯ: ГРУЗОВОЙ ТРАНСПОРТ
+             ======================================== -->
+        <div class="category-section" id="trucks">
+            <h2 class="category-section-title" data-i18n="categories.trucks">Грузовой транспорт</h2>
+            <div class="equipment-grid">
+
+                <!-- Самосвал -->
+                <div class="equipment-card-new" data-category="trucks" data-equipment="dump_truck">
+                    <div class="card-image-container">
+                        <img src="images/dump-truck.jpg" alt="Самосвал">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Самосвал 20 тонн</h3>
+                        <p class="card-subtitle">Вывоз грунта и доставка материалов</p>
+
+                        <p class="card-description">Мощный самосвал для перевозки строительных материалов, грунта, песка, щебня. Три стороны разгрузки для удобства работы.</p>
+
+                        <ul class="card-advantages">
+                            <li>Большая грузоподъемность - меньше рейсов</li>
+                            <li>Трехсторонняя разгрузка</li>
+                            <li>Подогрев кузова - работа в любую погоду</li>
+                            <li>Опытный водитель в комплекте</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Грузоподъемность</td><td>20 000 кг</td></tr>
+                            <tr><td>Объем кузова</td><td>10-12 м³</td></tr>
+                            <tr><td>Мощность двигателя</td><td>300+ л.с.</td></tr>
+                            <tr><td>Тип разгрузки</td><td>Задняя / боковая</td></tr>
+                            <tr><td>Колесная формула</td><td>6x4</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
+                    </div>
                 </div>
-                <div class="equipment-info">
-                    <h3>Самосвал 20т</h3>
-                    <p class="equipment-specs">Грузоподъемность: 20т | Объем: 12 м³</p>
-                    <div class="equipment-price">
-                        <span class="price">от 2 800 ₽/час</span>
-                        <button class="btn-rent">Арендовать</button>
+
+                <!-- Тягач TiR -->
+                <div class="equipment-card-new" data-category="trucks" data-equipment="tir_truck">
+                    <div class="card-image-container">
+                        <img src="images/tir-truck.jpg" alt="Тягач TiR">
+                        <span class="card-badge longhaul">Дальнобой</span>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Тягач TiR дальнобойный</h3>
+                        <p class="card-subtitle">Международные перевозки по Европе</p>
+
+                        <p class="card-description">Магистральный тягач с полуприцепом для международных грузоперевозок. Тентованный, рефрижератор или контейнеровоз на выбор.</p>
+
+                        <ul class="card-advantages">
+                            <li>Еврофура 82-92 м³ полезного объема</li>
+                            <li>CMR страхование груза</li>
+                            <li>GPS-мониторинг в реальном времени</li>
+                            <li>Опытные международные водители</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Грузоподъемность</td><td>до 24 000 кг</td></tr>
+                            <tr><td>Объем полуприцепа</td><td>82-92 м³</td></tr>
+                            <tr><td>Длина грузового отсека</td><td>13 600 мм</td></tr>
+                            <tr><td>Тип кузова</td><td>Тент / Рефрижератор</td></tr>
+                            <tr><td>Маршруты</td><td>Вся Европа</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Эвакуатор Laweta -->
+                <div class="equipment-card-new" data-category="trucks" data-equipment="laweta">
+                    <div class="card-image-container">
+                        <img src="images/laweta.jpg" alt="Эвакуатор Laweta">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Эвакуатор / Laweta</h3>
+                        <p class="card-subtitle">Перевозка автомобилей и техники</p>
+
+                        <p class="card-description">Автовоз с гидравлической платформой для безопасной перевозки легковых автомобилей, микроавтобусов и малой спецтехники.</p>
+
+                        <ul class="card-advantages">
+                            <li>Гидравлическая сдвижная платформа</li>
+                            <li>Лебедка для затягивания неисправных авто</li>
+                            <li>Страховка при перевозке</li>
+                            <li>Работа 24/7 - техпомощь на дороге</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Грузоподъемность</td><td>до 3 500 кг</td></tr>
+                            <tr><td>Длина платформы</td><td>5 500 мм</td></tr>
+                            <tr><td>Ширина платформы</td><td>2 200 мм</td></tr>
+                            <tr><td>Тяговое усилие лебедки</td><td>4 000 кг</td></tr>
+                            <tr><td>Угол наклона платформы</td><td>до 12°</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
                     </div>
                 </div>
             </div>
+        </div>
 
-            <!-- Погрузчик -->
-            <div class="equipment-card" data-category="construction">
-                <div class="equipment-image">
-                    <img src="images/loader.jpg" alt="Погрузчик">
+        <!-- ========================================
+             КАТЕГОРИЯ: СПЕЦТЕХНИКА
+             ======================================== -->
+        <div class="category-section" id="special">
+            <h2 class="category-section-title" data-i18n="categories.special">Спецтехника</h2>
+            <div class="equipment-grid">
+
+                <!-- Бульдозер -->
+                <div class="equipment-card-new" data-category="special" data-equipment="bulldozer">
+                    <div class="card-image-container">
+                        <img src="images/bulldozer-new.jpg" alt="Бульдозер">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Бульдозер</h3>
+                        <p class="card-subtitle">Планировка и перемещение грунта</p>
+
+                        <p class="card-description">Мощный гусеничный бульдозер для планировки территорий, разработки грунта, корчевания пней и расчистки площадок под строительство.</p>
+
+                        <ul class="card-advantages">
+                            <li>Высокое тяговое усилие</li>
+                            <li>Работа на сложных грунтах</li>
+                            <li>Поворотный отвал - универсальность работ</li>
+                            <li>Рыхлитель в комплекте</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Мощность двигателя</td><td>150-200 л.с.</td></tr>
+                            <tr><td>Ширина отвала</td><td>3 000-4 000 мм</td></tr>
+                            <tr><td>Эксплуатационная масса</td><td>15-20 тонн</td></tr>
+                            <tr><td>Глубина рыхления</td><td>до 500 мм</td></tr>
+                            <tr><td>Скорость движения</td><td>до 10 км/ч</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
+                    </div>
                 </div>
-                <div class="equipment-info">
-                    <h3>Фронтальный погрузчик</h3>
-                    <p class="equipment-specs">Объем ковша: 3 м³ | Высота: 4м</p>
-                    <div class="equipment-price">
-                        <span class="price">от 3 000 ₽/час</span>
-                        <button class="btn-rent">Арендовать</button>
+
+                <!-- Автокран -->
+                <div class="equipment-card-new" data-category="special" data-equipment="crane">
+                    <div class="card-image-container">
+                        <img src="images/crane.jpg" alt="Автокран">
+                        <span class="card-badge demanded">Востребован</span>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Автокран 25 тонн</h3>
+                        <p class="card-subtitle">Подъем и монтаж конструкций</p>
+
+                        <p class="card-description">Мобильный автокран для строительно-монтажных работ, установки оборудования, погрузки тяжелых конструкций и монтажа сборных зданий.</p>
+
+                        <ul class="card-advantages">
+                            <li>Высокая мобильность - быстрый выезд</li>
+                            <li>Телескопическая стрела - большой вылет</li>
+                            <li>Система безопасности подъема</li>
+                            <li>Опытный крановщик с допуском</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Грузоподъемность макс.</td><td>25 000 кг</td></tr>
+                            <tr><td>Вылет стрелы макс.</td><td>21 000 мм</td></tr>
+                            <tr><td>Высота подъема</td><td>до 28 000 мм</td></tr>
+                            <tr><td>Грузовой момент</td><td>80 тм</td></tr>
+                            <tr><td>База опор</td><td>5 600 мм</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Дорожный каток -->
+                <div class="equipment-card-new" data-category="special" data-equipment="road_roller">
+                    <div class="card-image-container">
+                        <img src="images/road-roller.jpg" alt="Дорожный каток">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Дорожный каток</h3>
+                        <p class="card-subtitle">Уплотнение асфальта и грунта</p>
+
+                        <p class="card-description">Вибрационный каток для уплотнения асфальтобетонных покрытий, грунтовых оснований и подготовки площадок под укладку тротуарной плитки.</p>
+
+                        <ul class="card-advantages">
+                            <li>Вибрационный режим - глубокое уплотнение</li>
+                            <li>Система орошения вальца</li>
+                            <li>Компактные размеры - работа в узких местах</li>
+                            <li>Простое управление</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Эксплуатационная масса</td><td>3-10 тонн</td></tr>
+                            <tr><td>Ширина вальца</td><td>1 500-2 000 мм</td></tr>
+                            <tr><td>Частота вибрации</td><td>55 Гц</td></tr>
+                            <tr><td>Центробежная сила</td><td>до 90 кН</td></tr>
+                            <tr><td>Скорость движения</td><td>до 12 км/ч</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Трактор -->
+                <div class="equipment-card-new" data-category="special" data-equipment="tractor">
+                    <div class="card-image-container">
+                        <img src="images/tractor.jpg" alt="Трактор">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Трактор универсальный</h3>
+                        <p class="card-subtitle">Многоцелевое применение</p>
+
+                        <p class="card-description">Колесный трактор для сельскохозяйственных, коммунальных и строительных работ. Множество навесного оборудования - от плугов до снегоуборщиков.</p>
+
+                        <ul class="card-advantages">
+                            <li>Универсальная навеска - сотни вариантов</li>
+                            <li>Экономичный расход топлива</li>
+                            <li>Высокая проходимость</li>
+                            <li>Работа круглый год</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Мощность двигателя</td><td>80-150 л.с.</td></tr>
+                            <tr><td>Тяговый класс</td><td>1.4-2.0</td></tr>
+                            <tr><td>Гидронавеска</td><td>Задняя + передняя</td></tr>
+                            <tr><td>ВОМ</td><td>540/1000 об/мин</td></tr>
+                            <tr><td>Колесная формула</td><td>4x4</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
                     </div>
                 </div>
             </div>
+        </div>
 
-            <!-- Бульдозер -->
-            <div class="equipment-card" data-category="construction">
-                <div class="equipment-image">
-                    <img src="images/bulldozer.jpg" alt="Бульдозер">
-                    <span class="equipment-badge">Новое</span>
+        <!-- ========================================
+             КАТЕГОРИЯ: ГЕНЕРАТОРЫ
+             ======================================== -->
+        <div class="category-section" id="generators">
+            <h2 class="category-section-title" data-i18n="categories.generators">Генераторы</h2>
+            <div class="equipment-grid">
+
+                <!-- Генератор 2-5 кВт -->
+                <div class="equipment-card-new" data-category="generators" data-equipment="generator_small">
+                    <div class="card-image-container">
+                        <img src="images/generator-new.jpg" alt="Генератор 2-5 кВт">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Генератор 2-5 кВт</h3>
+                        <p class="card-subtitle">Компактный бензиновый</p>
+
+                        <p class="card-description">Легкий переносной генератор для питания электроинструмента, освещения и бытовых приборов. Идеален для выездных работ и мероприятий.</p>
+
+                        <ul class="card-advantages">
+                            <li>Компактный и легкий - до 50 кг</li>
+                            <li>Низкий уровень шума</li>
+                            <li>Инверторная технология - чистое напряжение</li>
+                            <li>Экономичный расход топлива</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Мощность номинальная</td><td>2-5 кВт</td></tr>
+                            <tr><td>Напряжение</td><td>230В / 50Гц</td></tr>
+                            <tr><td>Тип двигателя</td><td>Бензиновый 4-такт</td></tr>
+                            <tr><td>Расход топлива</td><td>1-2 л/час</td></tr>
+                            <tr><td>Время работы</td><td>до 8 часов</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
+                    </div>
                 </div>
-                <div class="equipment-info">
-                    <h3>Бульдозер Т-170</h3>
-                    <p class="equipment-specs">Мощность: 180 л.с. | Ширина отвала: 3.2м</p>
-                    <div class="equipment-price">
-                        <span class="price">от 4 000 ₽/час</span>
-                        <button class="btn-rent">Арендовать</button>
+
+                <!-- Генератор 15-30 кВт -->
+                <div class="equipment-card-new" data-category="generators" data-equipment="generator_medium">
+                    <div class="card-image-container">
+                        <img src="images/generator-medium.jpg" alt="Генератор 15-30 кВт">
+                        <span class="card-badge popular">Популярный</span>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Генератор 15-30 кВт</h3>
+                        <p class="card-subtitle">Дизельный для стройплощадок</p>
+
+                        <p class="card-description">Дизельный генератор средней мощности для обеспечения электроэнергией строительных площадок, цехов и мероприятий.</p>
+
+                        <ul class="card-advantages">
+                            <li>Длительная автономная работа</li>
+                            <li>Автоматический запуск (ATS)</li>
+                            <li>Трехфазный выход 400В</li>
+                            <li>Шумозащитный кожух</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Мощность номинальная</td><td>15-30 кВт</td></tr>
+                            <tr><td>Напряжение</td><td>230В / 400В</td></tr>
+                            <tr><td>Тип двигателя</td><td>Дизельный</td></tr>
+                            <tr><td>Расход топлива</td><td>4-8 л/час</td></tr>
+                            <tr><td>Бак топлива</td><td>80-120 литров</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Генератор 60-120 кВт -->
+                <div class="equipment-card-new" data-category="generators" data-equipment="generator_large">
+                    <div class="card-image-container">
+                        <img src="images/generator-large.jpg" alt="Генератор 60-120 кВт">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Генератор 60-120 кВт</h3>
+                        <p class="card-subtitle">Промышленный дизельный</p>
+
+                        <p class="card-description">Мощный дизельный генератор для электроснабжения крупных объектов, производств и резервного питания зданий.</p>
+
+                        <ul class="card-advantages">
+                            <li>Стабильное питание мощных потребителей</li>
+                            <li>Контейнерное исполнение - всепогодный</li>
+                            <li>Синхронизация с сетью</li>
+                            <li>Удаленный мониторинг</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Мощность номинальная</td><td>60-120 кВт</td></tr>
+                            <tr><td>Напряжение</td><td>400В трехфазный</td></tr>
+                            <tr><td>Тип двигателя</td><td>Дизельный турбо</td></tr>
+                            <tr><td>Расход топлива</td><td>15-30 л/час</td></tr>
+                            <tr><td>Уровень шума</td><td>до 75 дБ</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
                     </div>
                 </div>
             </div>
+        </div>
 
-            <!-- Легковой автомобиль -->
-            <div class="equipment-card" data-category="transport">
-                <div class="equipment-image">
-                    <img src="images/car.jpg" alt="Автомобиль">
+        <!-- ========================================
+             КАТЕГОРИЯ: БЕТОННОЕ ОБОРУДОВАНИЕ
+             ======================================== -->
+        <div class="category-section" id="concrete">
+            <h2 class="category-section-title" data-i18n="categories.concrete">Бетонное оборудование</h2>
+            <div class="equipment-grid">
+
+                <!-- Бетономешалка -->
+                <div class="equipment-card-new" data-category="concrete" data-equipment="concrete_mixer">
+                    <div class="card-image-container">
+                        <img src="images/concrete-mixer.jpg" alt="Бетономешалка">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Бетономешалка 120-200 л</h3>
+                        <p class="card-subtitle">Приготовление бетона на месте</p>
+
+                        <p class="card-description">Гравитационная бетономешалка для приготовления небольших объемов бетона и раствора непосредственно на строительной площадке.</p>
+
+                        <ul class="card-advantages">
+                            <li>Быстрое перемешивание - 2-3 минуты</li>
+                            <li>Простая очистка барабана</li>
+                            <li>Мобильность - колеса в комплекте</li>
+                            <li>Надежный привод</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Объем барабана</td><td>120-200 литров</td></tr>
+                            <tr><td>Объем готового замеса</td><td>80-140 литров</td></tr>
+                            <tr><td>Мощность двигателя</td><td>0.7-1.5 кВт</td></tr>
+                            <tr><td>Напряжение</td><td>230В / 400В</td></tr>
+                            <tr><td>Время замеса</td><td>2-3 минуты</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
+                    </div>
                 </div>
-                <div class="equipment-info">
-                    <h3>Легковой автомобиль</h3>
-                    <p class="equipment-specs">Класс: Бизнес | АКПП | 5 мест</p>
-                    <div class="equipment-price">
-                        <span class="price">от 1 500 ₽/сутки</span>
-                        <button class="btn-rent">Арендовать</button>
+
+                <!-- Вибратор для бетона -->
+                <div class="equipment-card-new" data-category="concrete" data-equipment="concrete_vibrator">
+                    <div class="card-image-container">
+                        <img src="images/concrete-vibrator.jpg" alt="Вибратор для бетона">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Вибратор глубинный</h3>
+                        <p class="card-subtitle">Уплотнение бетонной смеси</p>
+
+                        <p class="card-description">Глубинный вибратор для удаления воздушных пузырей и уплотнения бетонной смеси при заливке фундаментов, колонн и стен.</p>
+
+                        <ul class="card-advantages">
+                            <li>Высокое качество уплотнения</li>
+                            <li>Гибкий вал - работа в арматуре</li>
+                            <li>Различные диаметры булавы</li>
+                            <li>Легкий вес - работа одним человеком</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Частота вибрации</td><td>12000-18000 об/мин</td></tr>
+                            <tr><td>Диаметр булавы</td><td>38-58 мм</td></tr>
+                            <tr><td>Длина гибкого вала</td><td>3-6 метров</td></tr>
+                            <tr><td>Мощность привода</td><td>1.5-2.2 кВт</td></tr>
+                            <tr><td>Производительность</td><td>до 20 м³/час</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Корзина для бетона -->
+                <div class="equipment-card-new" data-category="concrete" data-equipment="concrete_bucket">
+                    <div class="card-image-container">
+                        <img src="images/concrete-bucket.jpg" alt="Корзина для бетона">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Бадья для бетона</h3>
+                        <p class="card-subtitle">Подача бетона краном</p>
+
+                        <p class="card-description">Бадья (корзина) для подачи бетонной смеси краном при заливке конструкций на высоте - перекрытий, колонн, стен.</p>
+
+                        <ul class="card-advantages">
+                            <li>Управляемый затвор - точная подача</li>
+                            <li>Усиленная конструкция</li>
+                            <li>Удобная строповка</li>
+                            <li>Различные объемы на выбор</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Объем</td><td>0.5 - 1.5 м³</td></tr>
+                            <tr><td>Грузоподъемность</td><td>до 3 500 кг</td></tr>
+                            <tr><td>Тип затвора</td><td>Рычажный / Секторный</td></tr>
+                            <tr><td>Диаметр выпуска</td><td>150-200 мм</td></tr>
+                            <tr><td>Материал</td><td>Сталь 5 мм</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
                     </div>
                 </div>
             </div>
+        </div>
 
-            <!-- Электроскутер -->
-            <div class="equipment-card" data-category="transport">
-                <div class="equipment-image">
-                    <img src="images/scooter.jpg" alt="Скутер">
+        <!-- ========================================
+             КАТЕГОРИЯ: СТРОИТЕЛЬНЫЕ ИНСТРУМЕНТЫ
+             ======================================== -->
+        <div class="category-section" id="tools">
+            <h2 class="category-section-title" data-i18n="categories.tools">Строительные инструменты</h2>
+            <div class="equipment-grid">
+
+                <!-- Виброплита -->
+                <div class="equipment-card-new" data-category="tools" data-equipment="compactor">
+                    <div class="card-image-container">
+                        <img src="images/compactor.jpg" alt="Виброплита">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Виброплита</h3>
+                        <p class="card-subtitle">Уплотнение грунта и асфальта</p>
+
+                        <p class="card-description">Ручная виброплита для уплотнения песчаных и гравийных оснований, асфальтобетонных покрытий, подготовки площадок под тротуарную плитку.</p>
+
+                        <ul class="card-advantages">
+                            <li>Глубокое уплотнение до 40 см</li>
+                            <li>Удобное управление одним оператором</li>
+                            <li>Реверсивное движение</li>
+                            <li>Система орошения плиты</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Эксплуатационная масса</td><td>60-90 кг</td></tr>
+                            <tr><td>Центробежная сила</td><td>10-20 кН</td></tr>
+                            <tr><td>Размер плиты</td><td>400x500 мм</td></tr>
+                            <tr><td>Глубина уплотнения</td><td>до 400 мм</td></tr>
+                            <tr><td>Скорость движения</td><td>20 м/мин</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
+                    </div>
                 </div>
-                <div class="equipment-info">
-                    <h3>Электроскутер</h3>
-                    <p class="equipment-specs">Запас хода: 60км | Скорость: до 45км/ч</p>
-                    <div class="equipment-price">
-                        <span class="price">от 500 ₽/сутки</span>
-                        <button class="btn-rent">Арендовать</button>
+
+                <!-- Отбойный молоток -->
+                <div class="equipment-card-new" data-category="tools" data-equipment="jackhammer">
+                    <div class="card-image-container">
+                        <img src="images/jackhammer.jpg" alt="Отбойный молоток">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Отбойный молоток</h3>
+                        <p class="card-subtitle">Демонтаж бетона и асфальта</p>
+
+                        <p class="card-description">Мощный отбойный молоток для разрушения бетонных конструкций, демонтажа асфальтовых покрытий и штробления стен.</p>
+
+                        <ul class="card-advantages">
+                            <li>Высокая энергия удара</li>
+                            <li>Различные пики и зубила в комплекте</li>
+                            <li>Антивибрационная система</li>
+                            <li>Электрический - работа без компрессора</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Энергия удара</td><td>40-60 Дж</td></tr>
+                            <tr><td>Частота ударов</td><td>1000-1500 уд/мин</td></tr>
+                            <tr><td>Мощность</td><td>1.5-2 кВт</td></tr>
+                            <tr><td>Хвостовик</td><td>HEX 28/30 мм</td></tr>
+                            <tr><td>Масса</td><td>15-25 кг</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Тепловая пушка -->
+                <div class="equipment-card-new" data-category="tools" data-equipment="heater">
+                    <div class="card-image-container">
+                        <img src="images/heater.jpg" alt="Тепловая пушка">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Тепловая пушка</h3>
+                        <p class="card-subtitle">Обогрев и сушка помещений</p>
+
+                        <p class="card-description">Дизельная/электрическая тепловая пушка для обогрева строительных площадок, сушки помещений после отделки и поддержания температуры зимой.</p>
+
+                        <ul class="card-advantages">
+                            <li>Быстрый нагрев больших площадей</li>
+                            <li>Автоматический термостат</li>
+                            <li>Защита от перегрева</li>
+                            <li>Мобильность - ручки и колеса</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Тепловая мощность</td><td>10-50 кВт</td></tr>
+                            <tr><td>Расход топлива</td><td>1-4 л/час</td></tr>
+                            <tr><td>Воздушный поток</td><td>до 1500 м³/час</td></tr>
+                            <tr><td>Тип топлива</td><td>Дизель / Электро</td></tr>
+                            <tr><td>Площадь обогрева</td><td>до 500 м²</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Резчик бетона -->
+                <div class="equipment-card-new" data-category="tools" data-equipment="concrete_cutter">
+                    <div class="card-image-container">
+                        <img src="images/concrete-cutter.jpg" alt="Резчик бетона">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Резчик швов (бетона)</h3>
+                        <p class="card-subtitle">Нарезка швов и демонтаж</p>
+
+                        <p class="card-description">Швонарезчик для нарезки деформационных швов в бетонных полах, резки асфальта, демонтажных работ и устройства коммуникаций.</p>
+
+                        <ul class="card-advantages">
+                            <li>Точный ровный рез</li>
+                            <li>Глубина резки до 150 мм</li>
+                            <li>Система водяного охлаждения</li>
+                            <li>Диски разных диаметров</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Глубина резки</td><td>до 150 мм</td></tr>
+                            <tr><td>Диаметр диска</td><td>350-450 мм</td></tr>
+                            <tr><td>Мощность двигателя</td><td>9-13 л.с.</td></tr>
+                            <tr><td>Тип двигателя</td><td>Бензиновый</td></tr>
+                            <tr><td>Скорость резки</td><td>до 10 м/мин</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Настольная пила -->
+                <div class="equipment-card-new" data-category="tools" data-equipment="stone_cutter">
+                    <div class="card-image-container">
+                        <img src="images/concrete-cutter.jpg" alt="Настольная пила">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Камнерезный станок</h3>
+                        <p class="card-subtitle">Резка блоков и плитки</p>
+
+                        <p class="card-description">Настольный станок для резки газобетона, пеноблоков, кирпича и тротуарной плитки. Идеален для точной подрезки при кладочных работах.</p>
+
+                        <ul class="card-advantages">
+                            <li>Точный угловой рез</li>
+                            <li>Водяное охлаждение диска</li>
+                            <li>Регулируемый упор</li>
+                            <li>Безопасный защитный кожух</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Диаметр диска</td><td>300-350 мм</td></tr>
+                            <tr><td>Глубина резки</td><td>до 120 мм</td></tr>
+                            <tr><td>Длина резки</td><td>до 600 мм</td></tr>
+                            <tr><td>Мощность</td><td>2.2-3 кВт</td></tr>
+                            <tr><td>Рабочий стол</td><td>600x600 мм</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Малярный агрегат -->
+                <div class="equipment-card-new" data-category="tools" data-equipment="paint_sprayer">
+                    <div class="card-image-container">
+                        <img src="images/pressure-washer.jpg" alt="Малярный агрегат">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Окрасочный аппарат</h3>
+                        <p class="card-subtitle">Безвоздушное распыление</p>
+
+                        <p class="card-description">Профессиональный окрасочный аппарат для нанесения красок, грунтовок и защитных покрытий методом безвоздушного распыления.</p>
+
+                        <ul class="card-advantages">
+                            <li>Высокая скорость покраски</li>
+                            <li>Экономия краски до 30%</li>
+                            <li>Равномерное покрытие</li>
+                            <li>Работа с вязкими материалами</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Производительность</td><td>до 4 л/мин</td></tr>
+                            <tr><td>Макс. давление</td><td>200-250 бар</td></tr>
+                            <tr><td>Длина шланга</td><td>до 30 м</td></tr>
+                            <tr><td>Мощность</td><td>1.5-2.5 кВт</td></tr>
+                            <tr><td>Размер сопла</td><td>0.013-0.027"</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
                     </div>
                 </div>
             </div>
+        </div>
 
-            <!-- Вилочный погрузчик -->
-            <div class="equipment-card" data-category="special">
-                <div class="equipment-image">
-                    <img src="images/loader.jpg" alt="Погрузчик">
-                </div>
-                <div class="equipment-info">
-                    <h3>Вилочный погрузчик</h3>
-                    <p class="equipment-specs">Грузоподъемность: 3т | Высота: 6м</p>
-                    <div class="equipment-price">
-                        <span class="price">от 2 000 ₽/час</span>
-                        <button class="btn-rent">Арендовать</button>
+        <!-- ========================================
+             КАТЕГОРИЯ: ДРУГОЕ ОБОРУДОВАНИЕ
+             ======================================== -->
+        <div class="category-section" id="other">
+            <h2 class="category-section-title" data-i18n="categories.other">Другое оборудование</h2>
+            <div class="equipment-grid">
+
+                <!-- Измельчитель веток -->
+                <div class="equipment-card-new" data-category="other" data-equipment="wood_chipper">
+                    <div class="card-image-container">
+                        <img src="images/wood-chipper.jpg" alt="Измельчитель веток">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Измельчитель веток</h3>
+                        <p class="card-subtitle">Переработка древесных отходов</p>
+
+                        <p class="card-description">Садовый измельчитель для переработки веток, сучьев и древесных отходов в щепу. Для благоустройства территорий и расчистки участков.</p>
+
+                        <ul class="card-advantages">
+                            <li>Переработка веток до 100 мм</li>
+                            <li>Самозатягивающий механизм</li>
+                            <li>Мобильность - прицепное исполнение</li>
+                            <li>Мульча для ландшафтного дизайна</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Диаметр веток макс.</td><td>100 мм</td></tr>
+                            <tr><td>Производительность</td><td>до 5 м³/час</td></tr>
+                            <tr><td>Мощность двигателя</td><td>13-25 л.с.</td></tr>
+                            <tr><td>Тип двигателя</td><td>Бензиновый</td></tr>
+                            <tr><td>Система подачи</td><td>Роликовая</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
                     </div>
                 </div>
-            </div>
 
-            <!-- Кран -->
-            <div class="equipment-card" data-category="special">
-                <div class="equipment-image">
-                    <img src="images/truck.jpg" alt="Кран">
+                <!-- Мойка высокого давления -->
+                <div class="equipment-card-new" data-category="other" data-equipment="pressure_washer">
+                    <div class="card-image-container">
+                        <img src="images/pressure-washer.jpg" alt="Мойка высокого давления">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Мойка высокого давления</h3>
+                        <p class="card-subtitle">Очистка поверхностей</p>
+
+                        <p class="card-description">Профессиональная мойка для очистки фасадов, техники, тротуарной плитки, удаления граффити и подготовки поверхностей к покраске.</p>
+
+                        <ul class="card-advantages">
+                            <li>Мощная струя - удаление любых загрязнений</li>
+                            <li>Регулировка давления</li>
+                            <li>Подогрев воды (опция)</li>
+                            <li>Различные насадки в комплекте</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Рабочее давление</td><td>150-200 бар</td></tr>
+                            <tr><td>Производительность</td><td>500-700 л/час</td></tr>
+                            <tr><td>Мощность</td><td>3-5 кВт</td></tr>
+                            <tr><td>Длина шланга</td><td>10-15 м</td></tr>
+                            <tr><td>Температура воды</td><td>до 60°C</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
+                    </div>
                 </div>
-                <div class="equipment-info">
-                    <h3>Автокран 25т</h3>
-                    <p class="equipment-specs">Грузоподъемность: 25т | Вылет: 21м</p>
-                    <div class="equipment-price">
-                        <span class="price">от 5 000 ₽/час</span>
-                        <button class="btn-rent">Арендовать</button>
+
+                <!-- Строительные леса -->
+                <div class="equipment-card-new" data-category="other" data-equipment="scaffolding">
+                    <div class="card-image-container">
+                        <img src="images/scaffolding.jpg" alt="Строительные леса">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Строительные леса</h3>
+                        <p class="card-subtitle">Фасадные работы на высоте</p>
+
+                        <p class="card-description">Рамные и модульные строительные леса для фасадных, отделочных и монтажных работ на высоте. Быстрая сборка, надежная конструкция.</p>
+
+                        <ul class="card-advantages">
+                            <li>Быстрый монтаж без инструментов</li>
+                            <li>Высокая несущая способность</li>
+                            <li>Оцинкованная сталь - долговечность</li>
+                            <li>Модульность - любая конфигурация</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Тип лесов</td><td>Рамные / Хомутовые</td></tr>
+                            <tr><td>Высота яруса</td><td>2 000 мм</td></tr>
+                            <tr><td>Ширина настила</td><td>1 000-1 500 мм</td></tr>
+                            <tr><td>Нагрузка на настил</td><td>200 кг/м²</td></tr>
+                            <tr><td>Макс. высота</td><td>до 40 м</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Осушитель воздуха -->
+                <div class="equipment-card-new" data-category="other" data-equipment="dehumidifier">
+                    <div class="card-image-container">
+                        <img src="images/dehumidifier.jpg" alt="Осушитель воздуха">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Осушитель воздуха</h3>
+                        <p class="card-subtitle">Сушка после затопления</p>
+
+                        <p class="card-description">Промышленный осушитель для удаления влаги из помещений после затопления, просушки штукатурки, стяжек и ускорения отделочных работ.</p>
+
+                        <ul class="card-advantages">
+                            <li>Высокая производительность осушения</li>
+                            <li>Автоматический режим работы</li>
+                            <li>Встроенный гигрометр</li>
+                            <li>Непрерывный слив конденсата</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Производительность</td><td>30-90 л/сутки</td></tr>
+                            <tr><td>Площадь осушения</td><td>до 200 м²</td></tr>
+                            <tr><td>Воздушный поток</td><td>до 500 м³/час</td></tr>
+                            <tr><td>Мощность</td><td>0.8-2 кВт</td></tr>
+                            <tr><td>Уровень шума</td><td>50-60 дБ</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Лоток для мусора -->
+                <div class="equipment-card-new" data-category="other" data-equipment="waste_chute">
+                    <div class="card-image-container">
+                        <img src="images/construction-tools.jpg" alt="Строительный рукав">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Мусоросброс (Zsyp)</h3>
+                        <p class="card-subtitle">Безопасный сброс мусора</p>
+
+                        <p class="card-description">Секционный мусоросброс для безопасного удаления строительного мусора с высоты при демонтажных и отделочных работах внутри зданий.</p>
+
+                        <ul class="card-advantages">
+                            <li>Безопасный сброс с любой высоты</li>
+                            <li>Модульная сборка - любая длина</li>
+                            <li>Гибкие секции - обход препятствий</li>
+                            <li>Защита от пыли</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Длина секции</td><td>1 000-1 100 мм</td></tr>
+                            <tr><td>Диаметр секции</td><td>500-600 мм</td></tr>
+                            <tr><td>Материал</td><td>Полиэтилен/ПВХ</td></tr>
+                            <tr><td>Макс. высота</td><td>до 50 м</td></tr>
+                            <tr><td>Крепление</td><td>К лесам/оконным проемам</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Подметальная машина -->
+                <div class="equipment-card-new" data-category="other" data-equipment="sweeper">
+                    <div class="card-image-container">
+                        <img src="images/compactor.jpg" alt="Подметальная машина">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Подметальная машина</h3>
+                        <p class="card-subtitle">Уборка больших территорий</p>
+
+                        <p class="card-description">Самоходная подметальная машина для быстрой уборки строительных площадок, складов, паркингов и промышленных территорий.</p>
+
+                        <ul class="card-advantages">
+                            <li>Высокая производительность уборки</li>
+                            <li>Сбор крупного и мелкого мусора</li>
+                            <li>Система пылеподавления</li>
+                            <li>Работа на твердых покрытиях</li>
+                        </ul>
+
+                        <table class="card-specs-table">
+                            <tr><td>Ширина уборки</td><td>800-1200 мм</td></tr>
+                            <tr><td>Производительность</td><td>до 5000 м²/час</td></tr>
+                            <tr><td>Объем контейнера</td><td>50-100 л</td></tr>
+                            <tr><td>Тип привода</td><td>Бензин/Аккумулятор</td></tr>
+                            <tr><td>Скорость работы</td><td>до 6 км/ч</td></tr>
+                        </table>
+
+                        <div class="card-actions">
+                            <button class="btn-rent-new" onclick="openRentModal(this)" data-i18n="buttons.order">Заказать</button>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -172,21 +1343,21 @@
     <div class="modal" id="rentModal">
         <div class="modal-content">
             <span class="modal-close">&times;</span>
-            <h2>Оформить заявку на аренду</h2>
+            <h2 data-i18n="rental_modal.title">Оформить заявку на аренду</h2>
             <form class="rent-form">
-                <input type="text" placeholder="Ваше имя" required>
-                <input type="tel" placeholder="Телефон" required>
-                <input type="email" placeholder="Email">
+                <input type="text" data-i18n-placeholder="rental_modal.name" placeholder="Ваше имя" required>
+                <input type="tel" data-i18n-placeholder="rental_modal.phone" placeholder="Телефон" required>
+                <input type="email" data-i18n-placeholder="rental_modal.email" placeholder="Email">
                 <select required>
-                    <option value="">Выберите срок аренды</option>
-                    <option>1-3 часа</option>
-                    <option>4-8 часов</option>
-                    <option>1 сутки</option>
-                    <option>2-7 суток</option>
-                    <option>Более недели</option>
+                    <option value="" data-i18n="rental_modal.select_period">Выберите срок аренды</option>
+                    <option value="1-3h" data-i18n="rental_modal.period_1_3h">1-3 часа</option>
+                    <option value="4-8h" data-i18n="rental_modal.period_4_8h">4-8 часов</option>
+                    <option value="1day" data-i18n="rental_modal.period_1day">1 сутки</option>
+                    <option value="2-7days" data-i18n="rental_modal.period_2_7days">2-7 суток</option>
+                    <option value="week+" data-i18n="rental_modal.period_week_plus">Более недели</option>
                 </select>
-                <textarea placeholder="Комментарий к заявке" rows="3"></textarea>
-                <button type="submit" class="btn-submit">Отправить заявку</button>
+                <textarea data-i18n-placeholder="rental_modal.comment" placeholder="Комментарий к заявке" rows="3"></textarea>
+                <button type="submit" class="btn-submit" data-i18n="rental_modal.submit">Отправить заявку</button>
             </form>
         </div>
     </div>
@@ -195,55 +1366,67 @@
     <footer class="footer">
         <div class="footer-container">
             <div class="footer-brand">
-                <div class="logo">
-                    <span class="logo-icon">⚙</span>
-                    <span>BABYLON ALEKS GROUP</span>
+                <div class="logo footer-logo">
+                    <img src="images/Logo-clean.png" alt="Babylon Aleks Group" class="logo-img-footer">
+                    <span class="logo-text-footer">Babylon Aleks Group</span>
                 </div>
-                <p>Надежный партнер в аренде спецтехники. Современный парк техники, гибкие условия, профессиональный сервис.</p>
-                <div class="footer-social">
-                    <a href="#">VK</a>
-                    <a href="#">TG</a>
-                    <a href="#">WA</a>
-                </div>
+                <p><strong>Babylon Aleks Group Sp Z.O.O</strong></p>
+                <p>NIP: 7272849670</p>
+                <p data-i18n="footer.company_desc">Надежный партнер в аренде спецтехники. Современный парк техники, гибкие условия, профессиональный сервис.</p>
             </div>
 
             <div class="footer-column">
-                <h4>НАВИГАЦИЯ</h4>
+                <h4 data-i18n="footer.navigation">НАВИГАЦИЯ</h4>
                 <ul>
-                    <li><a href="index.html">Главная</a></li>
-                    <li><a href="services.html">Услуги</a></li>
-                    <li><a href="contacts.html">Контакты</a></li>
+                    <li><a href="index.html" data-i18n="nav.home">Главная</a></li>
+                    <li><a href="services.html" data-i18n="nav.services">Услуги</a></li>
+                    <li><a href="contacts.html" data-i18n="nav.contacts">Контакты</a></li>
                 </ul>
             </div>
 
             <div class="footer-column">
-                <h4>УСЛУГИ</h4>
+                <h4 data-i18n="footer.services">УСЛУГИ</h4>
                 <ul>
-                    <li><a href="services.html">Экскаваторы</a></li>
-                    <li><a href="services.html">Погрузчики</a></li>
-                    <li><a href="services.html">Грузовики</a></li>
-                    <li><a href="services.html">Бульдозеры</a></li>
+                    <li><a href="services.html#miniexcavators" data-i18n="categories.miniexcavators">Миникопарки</a></li>
+                    <li><a href="services.html#loaders" data-i18n="categories.loaders">Погрузчики</a></li>
+                    <li><a href="services.html#trucks" data-i18n="categories.trucks">Грузовой транспорт</a></li>
+                    <li><a href="services.html#generators" data-i18n="categories.generators">Генераторы</a></li>
+                    <li><a href="services.html#concrete" data-i18n="categories.concrete">Бетонное оборудование</a></li>
+                    <li><a href="services.html#tools" data-i18n="categories.tools">Строительные инструменты</a></li>
                 </ul>
             </div>
 
             <div class="footer-column footer-contact">
-                <h4>КОНТАКТЫ</h4>
-                <p>📍 г. Москва, ул. Промышленная, 42</p>
-                <p>📞 +7 (495) 123-45-67</p>
-                <p>✉️ info@babylon-aleks.ru</p>
-                <p>🕐 Круглосуточно</p>
+                <h4 data-i18n="footer.contacts">КОНТАКТЫ</h4>
+                <p>📍 90-448 Łódź, ul. Kpt. pil. F. Żwirki 1c/4d</p>
+                <p>📞 +48 577 303 272</p>
+                <p>✉️ info@babylon-aleks.pl</p>
+                <p>🕐 <span data-i18n="footer.around_the_clock">Круглосуточно</span></p>
             </div>
         </div>
 
         <div class="footer-bottom">
-            <p>© 2024 Babylon Aleks Group. Все права защищены.</p>
+            <p data-i18n="footer.copyright">© 2024 Babylon Aleks Group. Все права защищены.</p>
             <div>
-                <a href="#">Политика конфиденциальности</a>
-                <a href="#">Пользовательское соглашение</a>
+                <a href="#" data-i18n="footer.privacy">Политика конфиденциальности</a>
+                <a href="#" data-i18n="footer.terms">Пользовательское соглашение</a>
             </div>
         </div>
     </footer>
 
+    <script src="js/i18n.js"></script>
+    <script src="script.js"></script>
     <script src="services.js"></script>
+    <script>
+        // Scroll transparency effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 100) {
+                navbar.classList.add('navbar-scrolled');
+            } else {
+                navbar.classList.remove('navbar-scrolled');
+            }
+        });
+    </script>
 </body>
 </html>

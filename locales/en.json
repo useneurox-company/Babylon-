@@ -1,0 +1,353 @@
+{
+    "meta": {
+        "title": "Babylon Aleks Group - Equipment Rental",
+        "title_services": "Services - Babylon Aleks Group",
+        "title_contacts": "Contact - Babylon Aleks Group"
+    },
+    "nav": {
+        "home": "Home",
+        "services": "Services",
+        "contacts": "Contact",
+        "call": "Call",
+        "open_menu": "Open menu",
+        "close_menu": "Close menu"
+    },
+    "categories": {
+        "miniexcavators": "Mini Excavators",
+        "loaders": "Loaders",
+        "trucks": "Trucks",
+        "special": "Special Equipment",
+        "generators": "Generators",
+        "concrete": "Concrete Equipment",
+        "tools": "Construction Tools",
+        "other": "Other Equipment",
+        "construction_equipment": "Construction Equipment"
+    },
+    "hero": {
+        "subtitle": "EQUIPMENT RENTAL",
+        "title": "EQUIPMENT FOR YOUR<br>PROJECTS",
+        "button": "CHOOSE EQUIPMENT"
+    },
+    "stats": {
+        "equipment": "Equipment Units",
+        "support": "Support",
+        "experience": "Years of Experience",
+        "clients": "Satisfied Clients"
+    },
+    "categories_text": "Reliable construction equipment for any task — from construction to logistics. Modern fleet, flexible rental terms, 24/7 support. We work with individuals and businesses.",
+    "more": "Learn More",
+    "buttons": {
+        "order": "Order",
+        "request": "SUBMIT REQUEST"
+    },
+    "cta": {
+        "title": "NEED A CONSULTATION?",
+        "subtitle": "Leave a request and we will contact you shortly"
+    },
+    "features": {
+        "title": "WHY CHOOSE US",
+        "fleet_title": "Large Equipment Fleet",
+        "fleet_desc": "Over 200 units of modern equipment for any task",
+        "flexible_title": "Flexible Terms",
+        "flexible_desc": "Hourly, daily and long-term rental",
+        "service_title": "On-site Service",
+        "service_desc": "Technical assistance on site around the clock",
+        "discount_title": "Discounts for Regular Clients",
+        "discount_desc": "Flexible discount and bonus system for partners",
+        "network_title": "Branch Network",
+        "network_desc": "We operate throughout Poland, including regions",
+        "delivery_title": "On-site Delivery",
+        "delivery_desc": "We deliver equipment anywhere at a convenient time"
+    },
+    "footer": {
+        "company_desc": "Reliable partner in equipment rental. Modern fleet, flexible terms, professional service.",
+        "navigation": "NAVIGATION",
+        "services": "SERVICES",
+        "contacts": "CONTACT",
+        "around_the_clock": "24/7",
+        "copyright": "© 2024 Babylon Aleks Group. All rights reserved.",
+        "privacy": "Privacy Policy",
+        "terms": "Terms of Service"
+    },
+    "services_page": {
+        "title": "OUR SERVICES",
+        "subtitle": "Full range of construction equipment for your projects",
+        "rent": "Rent",
+        "day": "day",
+        "order": "Order",
+        "show_more": "Show more",
+        "show_less": "Show less",
+        "show_all_categories": "← Show all categories",
+        "badges": {
+            "popular": "Popular",
+            "new": "New",
+            "universal": "Universal",
+            "longhaul": "Long-haul",
+            "demanded": "In Demand"
+        }
+    },
+    "equipment_cards": {
+        "takeuchi_tb216": {
+            "subtitle": "Compact mini excavator",
+            "description": "Reliable Japanese machinery for earthworks in tight conditions. Ideal for work near buildings, utilities and indoors.",
+            "advantages": ["Compact dimensions - work in narrow spaces", "Economical fuel consumption", "Zero tail swing - safety when rotating", "High maneuverability on site"]
+        },
+        "kubota_kx19": {
+            "subtitle": "Ultra-compact excavator",
+            "description": "Super-compact excavator for work in the most limited spaces. Fits through standard doorways and is easy to transport.",
+            "advantages": ["Width only 980 mm - passage through doors", "Low noise and vibration levels", "Simple controls - quick training", "Rubber tracks - no surface damage"]
+        },
+        "wacker_neuson_et24": {
+            "subtitle": "German quality",
+            "description": "Premium mini excavator of German manufacture. Features increased productivity and reliability in difficult conditions.",
+            "advantages": ["Increased digging depth", "Comfortable heated cab", "Load control system", "Quick-attach mounting"]
+        },
+        "case_cx16b": {
+            "subtitle": "American reliability",
+            "description": "Time-tested excavator for professional applications. Simple design and parts availability.",
+            "advantages": ["Easy maintenance", "High repairability", "Powerful hydraulics", "Versatility of application"]
+        },
+        "front_loader": {
+            "title": "Front Loader",
+            "subtitle": "Universal loading equipment",
+            "description": "Powerful front loader for loading/unloading operations, moving bulk materials and site grading.",
+            "advantages": ["Large bucket capacity - high productivity", "All-wheel drive - work on any terrain", "Quick attachment change", "Comfortable cab with air conditioning"]
+        },
+        "forklift": {
+            "title": "Forklift",
+            "subtitle": "Warehouse and construction logistics",
+            "description": "Universal forklift for warehouse, construction site and production area operations.",
+            "advantages": ["High maneuverability in limited space", "Adjustable forks for different loads", "Diesel/gas engine options", "Low operating costs"]
+        },
+        "backhoe_loader": {
+            "title": "Backhoe Loader",
+            "subtitle": "Two in one - digs and loads",
+            "description": "Multi-functional machine combining loader and excavator functions. Indispensable on medium-intensity construction sites.",
+            "advantages": ["Versatility - digging and loading with one machine", "Quick movement between sites", "Urban operation", "Many interchangeable attachments"]
+        },
+        "dump_truck": {
+            "title": "Dump Truck 20 tons",
+            "subtitle": "Soil removal and material delivery",
+            "description": "Powerful dump truck for transporting construction materials, soil, sand, gravel. Three-way unloading for convenience.",
+            "advantages": ["High capacity - fewer trips", "Three-way unloading", "Body heating - any weather operation", "Experienced driver included"]
+        },
+        "tir_truck": {
+            "title": "TiR Long-haul Truck",
+            "subtitle": "International transport across Europe",
+            "description": "Long-haul tractor with semi-trailer for international freight. Tarpaulin, refrigerator or container carrier available.",
+            "advantages": ["Semi-trailer 82-92 m³ useful volume", "CMR cargo insurance", "Real-time GPS monitoring", "Experienced international drivers"]
+        },
+        "laweta": {
+            "title": "Car Carrier / Tow Truck",
+            "subtitle": "Vehicle and equipment transport",
+            "description": "Car carrier with hydraulic platform for safe transport of passenger cars, vans and small equipment.",
+            "advantages": ["Hydraulic sliding platform", "Winch for loading broken vehicles", "Transport insurance", "24/7 operation - roadside assistance"]
+        },
+        "bulldozer": {
+            "title": "Bulldozer",
+            "subtitle": "Grading and earthmoving",
+            "description": "Powerful crawler bulldozer for site grading, earthworks, stump removal and clearing construction sites.",
+            "advantages": ["High tractive force", "Work on difficult terrain", "Rotating blade - work versatility", "Ripper included"]
+        },
+        "crane": {
+            "title": "Crane 25 tons",
+            "subtitle": "Lifting and installation",
+            "description": "Mobile crane for construction and installation work, equipment installation, heavy structure loading and prefab building assembly.",
+            "advantages": ["High mobility - quick arrival", "Telescopic boom - long reach", "Lifting safety system", "Experienced licensed operator"]
+        },
+        "road_roller": {
+            "title": "Road Roller",
+            "subtitle": "Asphalt and soil compaction",
+            "description": "Vibratory roller for compacting asphalt surfaces, soil bases and preparing sites for paving.",
+            "advantages": ["Vibration mode - deep compaction", "Drum wetting system", "Compact dimensions - narrow space work", "Simple operation"]
+        },
+        "tractor": {
+            "title": "Universal Tractor",
+            "subtitle": "Multi-purpose application",
+            "description": "Wheeled tractor for agricultural, municipal and construction work. Many attachments - from ploughs to snow blowers.",
+            "advantages": ["Universal hitch - hundreds of options", "Economical fuel consumption", "High mobility", "Year-round operation"]
+        },
+        "generator_small": {
+            "title": "Generator 2-5 kW",
+            "subtitle": "Compact gasoline",
+            "description": "Light portable generator for power tools, lighting and household appliances. Ideal for field work and events.",
+            "advantages": ["Compact and light - up to 50 kg", "Low noise level", "Inverter technology - clean power", "Economical fuel consumption"]
+        },
+        "generator_medium": {
+            "title": "Generator 15-30 kW",
+            "subtitle": "Diesel for construction sites",
+            "description": "Medium-power diesel generator for powering construction sites, workshops and events.",
+            "advantages": ["Long autonomous operation", "Automatic start (ATS)", "Three-phase 400V output", "Soundproof enclosure"]
+        },
+        "generator_large": {
+            "title": "Generator 60-120 kW",
+            "subtitle": "Industrial diesel",
+            "description": "Powerful diesel generator for powering large facilities, production and building backup power.",
+            "advantages": ["Stable power for heavy loads", "Container design - all-weather", "Grid synchronization", "Remote monitoring"]
+        },
+        "concrete_mixer": {
+            "title": "Concrete Mixer 120-200 L",
+            "subtitle": "On-site concrete preparation",
+            "description": "Gravity concrete mixer for preparing small volumes of concrete and mortar directly on site.",
+            "advantages": ["Quick mixing - 2-3 minutes", "Easy drum cleaning", "Mobility - wheels included", "Reliable drive"]
+        },
+        "concrete_vibrator": {
+            "title": "Immersion Vibrator",
+            "subtitle": "Concrete mixture compaction",
+            "description": "Immersion vibrator for removing air bubbles and compacting concrete mix when pouring foundations, columns and walls.",
+            "advantages": ["High compaction quality", "Flexible shaft - work in reinforcement", "Various head diameters", "Light weight - one-person operation"]
+        },
+        "concrete_bucket": {
+            "title": "Concrete Bucket",
+            "subtitle": "Crane concrete delivery",
+            "description": "Bucket (skip) for crane delivery of concrete mix when pouring elevated structures - floors, columns, walls.",
+            "advantages": ["Controlled gate - precise delivery", "Reinforced construction", "Convenient rigging", "Various volumes available"]
+        },
+        "compactor": {
+            "title": "Plate Compactor",
+            "subtitle": "Soil and asphalt compaction",
+            "description": "Hand plate compactor for compacting sand and gravel bases, asphalt surfaces, preparing sites for paving.",
+            "advantages": ["Deep compaction up to 40 cm", "Convenient single-operator control", "Reversible movement", "Plate wetting system"]
+        },
+        "jackhammer": {
+            "title": "Jackhammer",
+            "subtitle": "Concrete and asphalt demolition",
+            "description": "Powerful jackhammer for concrete structure demolition, asphalt removal and wall chasing.",
+            "advantages": ["High impact energy", "Various bits and chisels included", "Anti-vibration system", "Electric - no compressor needed"]
+        },
+        "heater": {
+            "title": "Heater",
+            "subtitle": "Space heating and drying",
+            "description": "Diesel/electric heater for construction site heating, post-finishing drying and winter temperature maintenance.",
+            "advantages": ["Quick heating of large areas", "Automatic thermostat", "Overheat protection", "Mobility - handles and wheels"]
+        },
+        "concrete_cutter": {
+            "title": "Concrete Cutter",
+            "subtitle": "Joint cutting and demolition",
+            "description": "Joint cutter for cutting expansion joints in concrete floors, asphalt cutting, demolition work and utility installation.",
+            "advantages": ["Precise straight cut", "Cutting depth up to 150 mm", "Water cooling system", "Various blade diameters"]
+        },
+        "stone_cutter": {
+            "title": "Stone Cutting Machine",
+            "subtitle": "Block and tile cutting",
+            "description": "Table saw for cutting aerated concrete, blocks, bricks and paving slabs. Ideal for precise trimming in masonry work.",
+            "advantages": ["Precise angle cutting", "Water-cooled blade", "Adjustable stop", "Safe guard cover"]
+        },
+        "paint_sprayer": {
+            "title": "Paint Sprayer",
+            "subtitle": "Airless spraying",
+            "description": "Professional paint sprayer for applying paints, primers and protective coatings by airless spraying.",
+            "advantages": ["High painting speed", "Paint savings up to 30%", "Even coverage", "Works with viscous materials"]
+        },
+        "wood_chipper": {
+            "title": "Wood Chipper",
+            "subtitle": "Wood waste processing",
+            "description": "Garden chipper for processing branches, limbs and wood waste into chips. For landscaping and site clearing.",
+            "advantages": ["Processes branches up to 100 mm", "Self-feeding mechanism", "Mobility - towable design", "Mulch for landscaping"]
+        },
+        "pressure_washer": {
+            "title": "Pressure Washer",
+            "subtitle": "Surface cleaning",
+            "description": "Professional washer for cleaning facades, equipment, paving, graffiti removal and surface preparation for painting.",
+            "advantages": ["Powerful jet - removes any dirt", "Pressure adjustment", "Water heating (option)", "Various nozzles included"]
+        },
+        "scaffolding": {
+            "title": "Scaffolding",
+            "subtitle": "Facade work at height",
+            "description": "Frame and modular scaffolding for facade, finishing and installation work at height. Quick assembly, reliable construction.",
+            "advantages": ["Quick tool-free assembly", "High load capacity", "Galvanized steel - durability", "Modularity - any configuration"]
+        },
+        "dehumidifier": {
+            "title": "Dehumidifier",
+            "subtitle": "Post-flood drying",
+            "description": "Industrial dehumidifier for removing moisture from premises after flooding, drying plaster, screeds and accelerating finishing work.",
+            "advantages": ["High drying capacity", "Automatic operation mode", "Built-in hygrometer", "Continuous condensate drain"]
+        },
+        "waste_chute": {
+            "title": "Waste Chute",
+            "subtitle": "Safe debris disposal",
+            "description": "Sectional waste chute for safe disposal of construction debris from height during demolition and interior finishing work.",
+            "advantages": ["Safe disposal from any height", "Modular assembly - any length", "Flexible sections - obstacle bypass", "Dust protection"]
+        },
+        "sweeper": {
+            "title": "Sweeping Machine",
+            "subtitle": "Large area cleaning",
+            "description": "Self-propelled sweeper for quick cleaning of construction sites, warehouses, parking lots and industrial areas.",
+            "advantages": ["High cleaning productivity", "Large and small debris collection", "Dust suppression system", "Hard surface operation"]
+        }
+    },
+    "rental_modal": {
+        "title": "Submit Rental Request",
+        "name": "Your Name",
+        "phone": "Phone",
+        "email": "Email",
+        "select_period": "Select rental period",
+        "period_1_3h": "1-3 hours",
+        "period_4_8h": "4-8 hours",
+        "period_1day": "1 day",
+        "period_2_7days": "2-7 days",
+        "period_week_plus": "More than a week",
+        "comment": "Comment",
+        "submit": "Submit Request"
+    },
+    "contacts_page": {
+        "title": "CONTACT US",
+        "subtitle": "We work for you 24/7",
+        "our_contacts": "Our Contacts",
+        "leave_request": "Send a Request",
+        "address": "Address",
+        "phone": "Phone",
+        "email_nip": "Email & NIP",
+        "delivery": "Equipment Delivery",
+        "office_hours": "Office hours: Mon-Fri 9:00-18:00",
+        "poland": "Poland",
+        "all_europe": "Across Europe",
+        "form": {
+            "name": "Your Name",
+            "phone": "Phone",
+            "email": "Email",
+            "subject": "Subject",
+            "message": "Message",
+            "submit": "Send Message",
+            "subjects": {
+                "rental": "Equipment Rental",
+                "partnership": "Long-term Partnership",
+                "payment": "Payment Question",
+                "other": "Other"
+            }
+        }
+    },
+    "equipment": {
+        "mini_excavator_1t": "Mini Excavator 1t",
+        "mini_excavator_2t": "Mini Excavator 2t",
+        "mini_excavator_3t": "Mini Excavator 3t",
+        "mini_excavator_5t": "Mini Excavator 5t",
+        "front_loader": "Front Loader",
+        "telescopic_loader": "Telescopic Loader",
+        "forklift_1t": "Forklift 1t",
+        "forklift_3t": "Forklift 3t",
+        "dump_truck": "Dump Truck",
+        "flatbed_truck": "Flatbed Truck",
+        "tir_truck": "TIR Truck",
+        "car_carrier": "Car Carrier",
+        "bulldozer": "Bulldozer",
+        "road_roller": "Road Roller",
+        "crane": "Crane",
+        "compactor": "Compactor",
+        "generator_5kw": "Generator 5 kW",
+        "generator_10kw": "Generator 10 kW",
+        "generator_20kw": "Generator 20 kW",
+        "generator_50kw": "Generator 50 kW",
+        "concrete_mixer": "Concrete Mixer",
+        "concrete_vibrator": "Concrete Vibrator",
+        "concrete_cutter": "Concrete Cutter",
+        "concrete_bucket": "Concrete Bucket",
+        "jackhammer": "Jackhammer",
+        "pressure_washer": "Pressure Washer",
+        "scaffolding": "Scaffolding",
+        "wood_chipper": "Wood Chipper",
+        "heater": "Heater",
+        "dehumidifier": "Dehumidifier",
+        "tractor": "Tractor"
+    }
+}

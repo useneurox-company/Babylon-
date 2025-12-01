@@ -4,166 +4,315 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Контакты - Babylon Aleks Group</title>
+    <link rel="icon" type="image/png" href="images/Logo-clean.png">
+    <link rel="apple-touch-icon" href="images/Logo-clean.png">
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="contacts.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700;800&family=Bebas+Neue&display=swap" rel="stylesheet">
 </head>
 <body>
+    <!-- Progress Bar -->
+    <div id="progress-bar"></div>
+
     <!-- Навигация -->
     <nav class="navbar">
         <div class="nav-container">
-            <div class="logo">
-                <span class="logo-icon">⚙</span>
-                <span>BABYLON ALEKS GROUP</span>
-            </div>
+            <a href="index.html" class="logo">
+                <img src="images/Logo-clean.png" alt="Babylon Aleks Group" class="logo-img">
+                <span class="logo-text">Babylon Aleks Group</span>
+            </a>
             <ul class="nav-menu">
-                <li><a href="index.html" class="nav-link">Главная</a></li>
-                <li><a href="services.html" class="nav-link">Услуги</a></li>
-                <li><a href="#" class="nav-link active">Контакты</a></li>
+                <li><a href="index.html" class="nav-link" data-i18n="nav.home">Главная</a></li>
+
+                <!-- Услуги с выпадающим меню -->
+                <li class="nav-item-dropdown">
+                    <a href="services.html" class="nav-link">
+                        <span data-i18n="nav.services">Услуги</span>
+                        <span class="dropdown-arrow">▼</span>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="services.html#miniexcavators" class="dropdown-link" data-i18n="categories.miniexcavators">Миникопарки</a>
+                        <a href="services.html#loaders" class="dropdown-link" data-i18n="categories.loaders">Погрузчики</a>
+                        <a href="services.html#trucks" class="dropdown-link" data-i18n="categories.trucks">Грузовой транспорт</a>
+                        <a href="services.html#special" class="dropdown-link" data-i18n="categories.special">Спецтехника</a>
+                        <a href="services.html#generators" class="dropdown-link" data-i18n="categories.generators">Генераторы</a>
+                        <a href="services.html#concrete" class="dropdown-link" data-i18n="categories.concrete">Бетонное оборудование</a>
+                        <a href="services.html#tools" class="dropdown-link" data-i18n="categories.tools">Строительные инструменты</a>
+                        <a href="services.html#other" class="dropdown-link" data-i18n="categories.other">Другое оборудование</a>
+                    </div>
+                </li>
+
+                <li><a href="contacts.html" class="nav-link active" data-i18n="nav.contacts">Контакты</a></li>
             </ul>
-            <div class="nav-auth">
-                <button class="btn-outline">Вход</button>
-                <button class="btn-primary">Регистрация</button>
+
+            <!-- Контакты справа -->
+            <div class="nav-contacts">
+                <a href="tel:+48577303272" class="nav-contact-item" title="Телефон">
+                    <svg class="contact-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z" fill="currentColor"/>
+                    </svg>
+                    <span class="contact-text">+48 577 303 272</span>
+                </a>
+                <a href="mailto:info@babylon-aleks.pl" class="nav-contact-item" title="Email">
+                    <svg class="contact-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="currentColor"/>
+                    </svg>
+                    <span class="contact-text">info@babylon-aleks.pl</span>
+                </a>
+                <a href="https://t.me/+48577303272" class="nav-contact-item" target="_blank" title="Telegram">
+                    <svg class="contact-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 0 0-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z" fill="currentColor"/>
+                    </svg>
+                    <span class="contact-text">Telegram</span>
+                </a>
             </div>
+
+            <!-- Переключатель языка (Desktop) -->
+            <div class="lang-switcher">
+                <button class="lang-current">
+                    <img src="images/flag-pl.png" alt="PL" class="lang-current-flag">
+                    <svg class="lang-arrow" viewBox="0 0 24 24" fill="none">
+                        <path d="M7 10l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+                <div class="lang-dropdown">
+                    <button class="lang-option" data-lang="pl">
+                        <img src="images/flag-pl.png" alt="PL">
+                        <span>Polski</span>
+                    </button>
+                    <button class="lang-option" data-lang="en">
+                        <img src="images/flag-en.png" alt="EN">
+                        <span>English</span>
+                    </button>
+                    <button class="lang-option" data-lang="de">
+                        <img src="images/flag-de.png" alt="DE">
+                        <span>Deutsch</span>
+                    </button>
+                    <button class="lang-option" data-lang="ru">
+                        <img src="images/flag-ru.png" alt="RU">
+                        <span>Русский</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Мобильные кнопки -->
+            <div class="mobile-actions">
+                <a href="tel:+48577303272" class="mobile-phone-btn" title="Позвонить">
+                    <img src="images/phone-btn-icon.png" alt="Позвонить">
+                </a>
+                <button class="hamburger-btn" aria-label="Открыть меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
         </div>
     </nav>
 
+    <!-- Overlay для мобильного меню -->
+    <div class="mobile-menu-overlay"></div>
+
+    <!-- Мобильное меню -->
+    <div class="mobile-menu">
+        <button class="mobile-menu-close" aria-label="Закрыть меню">&times;</button>
+        <nav class="mobile-nav">
+            <a href="index.html" class="mobile-nav-link" data-i18n="nav.home">Главная</a>
+            <div class="mobile-nav-accordion">
+                <button class="mobile-nav-accordion-header">
+                    <span data-i18n="nav.services">Услуги</span>
+                    <svg class="mobile-nav-accordion-arrow" viewBox="0 0 24 24" fill="none">
+                        <path d="M7 10l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+                <div class="mobile-nav-accordion-content">
+                    <a href="services.html#miniexcavators" class="mobile-nav-sublink" data-i18n="categories.miniexcavators">Миникопарки</a>
+                    <a href="services.html#loaders" class="mobile-nav-sublink" data-i18n="categories.loaders">Погрузчики</a>
+                    <a href="services.html#trucks" class="mobile-nav-sublink" data-i18n="categories.trucks">Грузовой транспорт</a>
+                    <a href="services.html#special" class="mobile-nav-sublink" data-i18n="categories.special">Спецтехника</a>
+                    <a href="services.html#generators" class="mobile-nav-sublink" data-i18n="categories.generators">Генераторы</a>
+                    <a href="services.html#concrete" class="mobile-nav-sublink" data-i18n="categories.concrete">Бетонное оборудование</a>
+                    <a href="services.html#tools" class="mobile-nav-sublink" data-i18n="categories.tools">Строительные инструменты</a>
+                    <a href="services.html#other" class="mobile-nav-sublink" data-i18n="categories.other">Другое оборудование</a>
+                </div>
+            </div>
+            <a href="contacts.html" class="mobile-nav-link active" data-i18n="nav.contacts">Контакты</a>
+        </nav>
+        <div class="mobile-contacts">
+            <a href="tel:+48577303272" class="mobile-contact-item">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z" fill="currentColor"/></svg>
+                +48 577 303 272
+            </a>
+            <a href="mailto:info@babylon-aleks.pl" class="mobile-contact-item">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="currentColor"/></svg>
+                info@babylon-aleks.pl
+            </a>
+            <a href="https://t.me/+48577303272" class="mobile-contact-item" target="_blank">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 0 0-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z" fill="currentColor"/></svg>
+                Telegram
+            </a>
+        </div>
+        <!-- Мобильный переключатель языка -->
+        <div class="mobile-lang-switcher">
+            <button class="mobile-lang-btn" data-lang="pl">
+                <img src="images/flag-pl.png" alt="PL">
+            </button>
+            <button class="mobile-lang-btn" data-lang="en">
+                <img src="images/flag-en.png" alt="EN">
+            </button>
+            <button class="mobile-lang-btn" data-lang="de">
+                <img src="images/flag-de.png" alt="DE">
+            </button>
+            <button class="mobile-lang-btn" data-lang="ru">
+                <img src="images/flag-ru.png" alt="RU">
+            </button>
+        </div>
+    </div>
+
     <!-- Контакты Hero -->
     <section class="contacts-hero">
-        <h1 class="contacts-title">СВЯЖИТЕСЬ С НАМИ</h1>
-        <p class="contacts-subtitle">Мы работаем для вас 24/7</p>
+        <h1 class="contacts-title" data-i18n="contacts_page.title">СВЯЖИТЕСЬ С НАМИ</h1>
+        <p class="contacts-subtitle" data-i18n="contacts_page.subtitle">Мы работаем для вас 24/7</p>
     </section>
 
     <!-- Контактная информация -->
-    <section class="contacts-section">
+    <section class="contacts-section fade-in-up">
         <div class="contacts-container">
             <div class="contacts-info">
-                <h2>Наши контакты</h2>
+                <h2 data-i18n="contacts_page.our_contacts">Наши контакты</h2>
 
                 <div class="contact-item">
-                    <span class="contact-icon">📍</span>
+                    <svg class="contact-icon-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="currentColor"/>
+                    </svg>
                     <div>
-                        <h3>Адрес</h3>
-                        <p>г. Москва, ул. Промышленная, 42</p>
-                        <p>Офис открыт: Пн-Пт 9:00-18:00</p>
+                        <h3 data-i18n="contacts_page.address">Адрес</h3>
+                        <p>90-448 Łódź, Polska</p>
+                        <p>ul. Kpt. pil. F. Żwirki 1c/4d</p>
+                        <p data-i18n="contacts_page.office_hours">Офис открыт: Пн-Пт 9:00-18:00</p>
                     </div>
                 </div>
 
                 <div class="contact-item">
-                    <span class="contact-icon">📞</span>
+                    <svg class="contact-icon-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z" fill="currentColor"/>
+                    </svg>
                     <div>
-                        <h3>Телефоны</h3>
-                        <p><a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
-                        <p><a href="tel:+79001234567">+7 (900) 123-45-67</a></p>
+                        <h3 data-i18n="contacts_page.phone">Телефон</h3>
+                        <p><a href="tel:+48577303272">+48 577 303 272</a></p>
+                        <p>Алексей Мекокишвили</p>
                     </div>
                 </div>
 
                 <div class="contact-item">
-                    <span class="contact-icon">✉️</span>
+                    <svg class="contact-icon-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="currentColor"/>
+                    </svg>
                     <div>
-                        <h3>Email</h3>
-                        <p><a href="mailto:info@babylon-aleks.ru">info@babylon-aleks.ru</a></p>
-                        <p><a href="mailto:rent@babylon-aleks.ru">rent@babylon-aleks.ru</a></p>
+                        <h3 data-i18n="contacts_page.email_nip">Email & NIP</h3>
+                        <p><a href="mailto:info@babylon-aleks.pl">info@babylon-aleks.pl</a></p>
+                        <p>NIP: 7272849670</p>
                     </div>
                 </div>
 
                 <div class="contact-item">
-                    <span class="contact-icon">🚚</span>
+                    <svg class="contact-icon-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M18 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm1.5-9H17V12h4.46L19.5 9.5zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM20 8l3 4v5h-2c0 1.66-1.34 3-3 3s-3-1.34-3-3H9c0 1.66-1.34 3-3 3s-3-1.34-3-3H1V6c0-1.1.9-2 2-2h14v4h3zM3 6v9h.76c.55-.61 1.35-1 2.24-1s1.69.39 2.24 1H15V6H3z" fill="currentColor"/>
+                    </svg>
                     <div>
-                        <h3>Доставка техники</h3>
-                        <p>По Москве и области</p>
-                        <p>Круглосуточно</p>
+                        <h3 data-i18n="contacts_page.delivery">Доставка техники</h3>
+                        <p data-i18n="contacts_page.poland">Польша</p>
+                        <p data-i18n="contacts_page.all_europe">По всей Европе</p>
                     </div>
                 </div>
             </div>
 
             <div class="contact-form-container">
-                <h2>Оставить заявку</h2>
+                <h2 data-i18n="contacts_page.leave_request">Оставить заявку</h2>
                 <form class="contact-form">
-                    <input type="text" placeholder="Ваше имя" required>
-                    <input type="tel" placeholder="Телефон" required>
-                    <input type="email" placeholder="Email">
+                    <input type="text" data-i18n-placeholder="contacts_page.form.name" placeholder="Ваше имя" required>
+                    <input type="tel" data-i18n-placeholder="contacts_page.form.phone" placeholder="Телефон" required>
+                    <input type="email" data-i18n-placeholder="contacts_page.form.email" placeholder="Email">
                     <select required>
-                        <option value="">Тема обращения</option>
-                        <option>Аренда техники</option>
-                        <option>Долгосрочное сотрудничество</option>
-                        <option>Вопрос по оплате</option>
-                        <option>Другое</option>
+                        <option value="" data-i18n="contacts_page.form.subject">Тема обращения</option>
+                        <option value="rental" data-i18n="contacts_page.form.subjects.rental">Аренда техники</option>
+                        <option value="partnership" data-i18n="contacts_page.form.subjects.partnership">Долгосрочное сотрудничество</option>
+                        <option value="payment" data-i18n="contacts_page.form.subjects.payment">Вопрос по оплате</option>
+                        <option value="other" data-i18n="contacts_page.form.subjects.other">Другое</option>
                     </select>
-                    <textarea placeholder="Сообщение" rows="5" required></textarea>
-                    <button type="submit" class="btn-send">Отправить сообщение</button>
+                    <textarea data-i18n-placeholder="contacts_page.form.message" placeholder="Сообщение" rows="4" required></textarea>
+                    <button type="submit" class="btn-send" data-i18n="contacts_page.form.submit">Отправить сообщение</button>
                 </form>
             </div>
         </div>
 
-        <!-- Карта -->
-        <div class="map-container">
-            <div class="map-overlay">
-                <h3>Наш офис на карте</h3>
-                <p>г. Москва, ул. Промышленная, 42</p>
-            </div>
-            <div id="map" class="map">
-                <!-- Здесь будет карта -->
-                <div class="map-placeholder">
-                    <p>🗺️ Карта загружается...</p>
-                </div>
-            </div>
-        </div>
     </section>
 
     <!-- Footer -->
     <footer class="footer">
         <div class="footer-container">
             <div class="footer-brand">
-                <div class="logo">
-                    <span class="logo-icon">⚙</span>
-                    <span>BABYLON ALEKS GROUP</span>
+                <div class="logo footer-logo">
+                    <img src="images/Logo-clean.png" alt="Babylon Aleks Group" class="logo-img-footer">
+                    <span class="logo-text-footer">Babylon Aleks Group</span>
                 </div>
-                <p>Надежный партнер в аренде спецтехники. Современный парк техники, гибкие условия, профессиональный сервис.</p>
-                <div class="footer-social">
-                    <a href="#">VK</a>
-                    <a href="#">TG</a>
-                    <a href="#">WA</a>
-                </div>
+                <p><strong>Babylon Aleks Group Sp Z.O.O</strong></p>
+                <p>NIP: 7272849670</p>
+                <p data-i18n="footer.company_desc">Надежный партнер в аренде спецтехники. Современный парк техники, гибкие условия, профессиональный сервис.</p>
             </div>
 
             <div class="footer-column">
-                <h4>НАВИГАЦИЯ</h4>
+                <h4 data-i18n="footer.navigation">НАВИГАЦИЯ</h4>
                 <ul>
-                    <li><a href="index.html">Главная</a></li>
-                    <li><a href="services.html">Услуги</a></li>
-                    <li><a href="contacts.html">Контакты</a></li>
+                    <li><a href="index.html" data-i18n="nav.home">Главная</a></li>
+                    <li><a href="services.html" data-i18n="nav.services">Услуги</a></li>
+                    <li><a href="contacts.html" data-i18n="nav.contacts">Контакты</a></li>
                 </ul>
             </div>
 
             <div class="footer-column">
-                <h4>УСЛУГИ</h4>
+                <h4 data-i18n="footer.services">УСЛУГИ</h4>
                 <ul>
-                    <li><a href="services.html">Экскаваторы</a></li>
-                    <li><a href="services.html">Погрузчики</a></li>
-                    <li><a href="services.html">Грузовики</a></li>
-                    <li><a href="services.html">Бульдозеры</a></li>
+                    <li><a href="services.html#miniexcavators" data-i18n="categories.miniexcavators">Миникопарки</a></li>
+                    <li><a href="services.html#loaders" data-i18n="categories.loaders">Погрузчики</a></li>
+                    <li><a href="services.html#trucks" data-i18n="categories.trucks">Грузовой транспорт</a></li>
+                    <li><a href="services.html#generators" data-i18n="categories.generators">Генераторы</a></li>
+                    <li><a href="services.html#concrete" data-i18n="categories.concrete">Бетонное оборудование</a></li>
+                    <li><a href="services.html#tools" data-i18n="categories.tools">Строительные инструменты</a></li>
                 </ul>
             </div>
 
             <div class="footer-column footer-contact">
-                <h4>КОНТАКТЫ</h4>
-                <p>📍 г. Москва, ул. Промышленная, 42</p>
-                <p>📞 +7 (495) 123-45-67</p>
-                <p>✉️ info@babylon-aleks.ru</p>
-                <p>🕐 Круглосуточно</p>
+                <h4 data-i18n="footer.contacts">КОНТАКТЫ</h4>
+                <p>📍 90-448 Łódź, ul. Kpt. pil. F. Żwirki 1c/4d</p>
+                <p>📞 +48 577 303 272</p>
+                <p>✉️ info@babylon-aleks.pl</p>
+                <p>🕐 <span data-i18n="footer.around_the_clock">Круглосуточно</span></p>
             </div>
         </div>
 
         <div class="footer-bottom">
-            <p>© 2024 Babylon Aleks Group. Все права защищены.</p>
+            <p data-i18n="footer.copyright">© 2024 Babylon Aleks Group. Все права защищены.</p>
             <div>
-                <a href="#">Политика конфиденциальности</a>
-                <a href="#">Пользовательское соглашение</a>
+                <a href="#" data-i18n="footer.privacy">Политика конфиденциальности</a>
+                <a href="#" data-i18n="footer.terms">Пользовательское соглашение</a>
             </div>
         </div>
     </footer>
 
+    <script src="js/i18n.js"></script>
+    <script src="script.js"></script>
     <script src="contacts.js"></script>
+    <script>
+        // Scroll transparency effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 100) {
+                navbar.classList.add('navbar-scrolled');
+            } else {
+                navbar.classList.remove('navbar-scrolled');
+            }
+        });
+    </script>
 </body>
 </html>

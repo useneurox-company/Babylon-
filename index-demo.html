@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Babylon Aleks Group - Аренда строительной техники</title>
+    <link rel="stylesheet" href="styles-demo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header-demo">
+        <div class="container">
+            <div class="logo">
+                <img src="images/babylon-aleks-group-logo.png" alt="Babylon Aleks Group">
+            </div>
+            <nav class="nav-demo">
+                <a href="index-demo.html" class="nav-link active">Главная</a>
+                <a href="services-demo.html" class="nav-link">Услуги</a>
+                <a href="contacts-demo.html" class="nav-link">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section with Search -->
+    <section class="hero-demo">
+        <div class="container">
+            <h1>Аренда строительной техники в Польше</h1>
+            <p class="hero-subtitle">Надежное оборудование для вашего проекта</p>
+
+            <div class="search-form">
+                <div class="search-row">
+                    <input type="text" placeholder="Что вы ищете?" class="search-input">
+
+                    <select class="search-select">
+                        <option value="">Выберите категорию</option>
+                        <option value="miniexcavators">Миникопарки</option>
+                        <option value="loaders">Погрузчики</option>
+                        <option value="trucks">Грузовой транспорт</option>
+                        <option value="special">Спецтехника</option>
+                        <option value="generators">Генераторы</option>
+                        <option value="concrete">Бетонное оборудование</option>
+                        <option value="tools">Инструменты</option>
+                        <option value="other">Другое</option>
+                    </select>
+
+                    <div class="date-picker-wrapper">
+                        <input type="date" class="search-date" placeholder="Дата начала">
+                        <span class="date-separator">—</span>
+                        <input type="date" class="search-date" placeholder="Дата окончания">
+                    </div>
+
+                    <button class="search-btn">Найти</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories-section">
+        <div class="container">
+            <h2>Категории техники</h2>
+
+            <div class="categories-grid">
+                <!-- Category 1: Миникопарки -->
+                <a href="services-demo.html#miniexcavators" class="category-card">
+                    <div class="category-icon">
+                        <img src="demo-images/mini-excavator-icon.jpg" alt="Миникопарки">
+                    </div>
+                    <h3>Миникопарки</h3>
+                    <p>4 модели от 1.6т до 2.4т</p>
+                    <span class="category-arrow">→</span>
+                </a>
+
+                <!-- Category 2: Погрузчики -->
+                <a href="services-demo.html#loaders" class="category-card">
+                    <div class="category-icon">
+                        <img src="demo-images/loader-icon.jpg" alt="Погрузчики">
+                    </div>
+                    <h3>Погрузчики</h3>
+                    <p>Фронтальные и вилочные</p>
+                    <span class="category-arrow">→</span>
+                </a>
+
+                <!-- Category 3: Грузовой транспорт -->
+                <a href="services-demo.html#trucks" class="category-card">
+                    <div class="category-icon">
+                        <img src="demo-images/trucks-icon.jpg" alt="Грузовой транспорт">
+                    </div>
+                    <h3>Грузовой транспорт</h3>
+                    <p>Самосвалы • TiR • Laweta</p>
+                    <span class="category-arrow">→</span>
+                </a>
+
+                <!-- Category 4: Спецтехника -->
+                <a href="services-demo.html#special" class="category-card">
+                    <div class="category-icon">
+                        <img src="demo-images/special-equipment-icon.jpg" alt="Спецтехника">
+                    </div>
+                    <h3>Спецтехника</h3>
+                    <p>Бульдозеры • Краны • Катки</p>
+                    <span class="category-arrow">→</span>
+                </a>
+
+                <!-- Category 5: Генераторы -->
+                <a href="services-demo.html#generators" class="category-card">
+                    <div class="category-icon">
+                        <img src="demo-images/generator-icon.jpg" alt="Генераторы">
+                    </div>
+                    <h3>Генераторы</h3>
+                    <p>От 2 кВт до 120 кВт</p>
+                    <span class="category-arrow">→</span>
+                </a>
+
+                <!-- Category 6: Бетонное оборудование -->
+                <a href="services-demo.html#concrete" class="category-card">
+                    <div class="category-icon">
+                        <img src="demo-images/concrete-icon.jpg" alt="Бетон">
+                    </div>
+                    <h3>Бетонное оборудование</h3>
+                    <p>Миксеры • Вибраторы • Корзины</p>
+                    <span class="category-arrow">→</span>
+                </a>
+
+                <!-- Category 7: Строительные инструменты -->
+                <a href="services-demo.html#tools" class="category-card">
+                    <div class="category-icon">
+                        <img src="demo-images/tools-icon.jpg" alt="Инструменты">
+                    </div>
+                    <h3>Строительные инструменты</h3>
+                    <p>Компакторы • Молоты • Резчики</p>
+                    <span class="category-arrow">→</span>
+                </a>
+
+                <!-- Category 8: Другое оборудование -->
+                <a href="services-demo.html#other" class="category-card">
+                    <div class="category-icon">
+                        <img src="demo-images/other-icon.jpg" alt="Другое">
+                    </div>
+                    <h3>Другое оборудование</h3>
+                    <p>Рубаки • Мойки • Леса • Осушители</p>
+                    <span class="category-arrow">→</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="container">
+            <h2>Почему выбирают нас</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Быстрая доставка</h3>
+                    <p>Доставим технику на объект в течение 2-4 часов</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Гибкие цены</h3>
+                    <p>Скидки до 30% при долгосрочной аренде</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🔧</div>
+                    <h3>Исправная техника</h3>
+                    <p>Все оборудование проходит техосмотр перед выдачей</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📞</div>
+                    <h3>Поддержка 24/7</h3>
+                    <p>Всегда на связи для решения любых вопросов</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-demo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <img src="images/babylon-aleks-group-logo.png" alt="Babylon Aleks Group" style="height: 80px;">
+                    </div>
+                    <p style="margin-top: 20px;">Надежная аренда строительной техники в Польше. Работаем с 2015 года.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Услуги</h3>
+                    <div class="footer-links">
+                        <a href="services-demo.html#miniexcavators">Миникопарки</a>
+                        <a href="services-demo.html#loaders">Погрузчики</a>
+                        <a href="services-demo.html#trucks">Грузовой транспорт</a>
+                        <a href="services-demo.html#generators">Генераторы</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Компания</h3>
+                    <div class="footer-links">
+                        <a href="index-demo.html">О нас</a>
+                        <a href="contacts-demo.html">Контакты</a>
+                        <a href="#">Цены</a>
+                        <a href="#">Отзывы</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <p>Польша, Торунь</p>
+                    <p>Тел: +48 123 456 789</p>
+                    <p>Email: info@babylonaleks.pl</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Babylon Aleks Group. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

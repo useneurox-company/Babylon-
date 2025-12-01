@@ -5,7 +5,22 @@
       "Bash(npm test:*)",
       "Bash(cat:*)",
       "Bash(curl:*)",
-      "Bash(git init:*)"
+      "Bash(git init:*)",
+      "Bash(dir:*)",
+      "Bash(node generate-logo-transparent.js:*)",
+      "Bash(node generate-equipment-images.js:*)",
+      "Bash(findstr:*)",
+      "Bash(for file in construction-tools.jpg generator.jpg loader-new.jpg mini-excavator.jpg special-equipment.jpg trucks.jpg bulldozer-new.jpg compactor.jpg concrete-bucket.jpg concrete-cutter.jpg concrete-mixer.jpg concrete-vibrator.jpg crane.jpg dehumidifier.jpg dump-truck.jpg forklift.jpg front-loader.jpg generator-new.jpg heater.jpg jackhammer.jpg laweta.jpg pressure-washer.jpg road-roller.jpg scaffolding.jpg tir-truck.jpg tractor.jpg wood-chipper.jpg)",
+      "Bash(do if [ -f \"$file\" ])",
+      "Bash(then echo \"✅ $file\")",
+      "Bash(else echo \"❌ MISSING: $file\")",
+      "Bash(fi)",
+      "Bash(done)",
+      "Bash(node generate-all-images.js:*)",
+      "Bash(node:*)",
+      "Bash(npx http-server:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nfeat: Telegram заявки + мультиязычность + изображения\n\n- Добавлена форма заявки с отправкой в Telegram\n- Кнопки \"Заказать\" на всех карточках техники\n- CTA секция на главной странице\n- Модальные окна для заявок\n- Мультиязычность (PL, EN, DE, RU)\n- Сгенерированы изображения техники\n- Добавлены иконки и флаги\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")"
     ],
     "deny": [],
     "ask": []

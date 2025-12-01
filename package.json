@@ -7,7 +7,11 @@
     "test": "node test-replicate.js"
   },
   "dependencies": {
-    "replicate": "^0.30.0",
-    "dotenv": "^16.0.0"
+    "canvas": "^3.2.0",
+    "dotenv": "^16.0.0",
+    "replicate": "^0.30.2"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.5"
   }
 }

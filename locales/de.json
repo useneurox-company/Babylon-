@@ -1,0 +1,353 @@
+{
+    "meta": {
+        "title": "Babylon Aleks Group - Baumaschinenverleih",
+        "title_services": "Dienstleistungen - Babylon Aleks Group",
+        "title_contacts": "Kontakt - Babylon Aleks Group"
+    },
+    "nav": {
+        "home": "Startseite",
+        "services": "Dienstleistungen",
+        "contacts": "Kontakt",
+        "call": "Anrufen",
+        "open_menu": "Menü öffnen",
+        "close_menu": "Menü schließen"
+    },
+    "categories": {
+        "miniexcavators": "Minibagger",
+        "loaders": "Lader",
+        "trucks": "LKW-Transport",
+        "special": "Spezialgeräte",
+        "generators": "Generatoren",
+        "concrete": "Betonausrüstung",
+        "tools": "Bauwerkzeuge",
+        "other": "Andere Geräte",
+        "construction_equipment": "Bauausrüstung"
+    },
+    "hero": {
+        "subtitle": "BAUMASCHINENVERLEIH",
+        "title": "AUSRÜSTUNG FÜR IHRE<br>PROJEKTE",
+        "button": "AUSRÜSTUNG WÄHLEN"
+    },
+    "stats": {
+        "equipment": "Geräteeinheiten",
+        "support": "Support",
+        "experience": "Jahre Erfahrung",
+        "clients": "Zufriedene Kunden"
+    },
+    "categories_text": "Zuverlässige Baumaschinen für jede Aufgabe — vom Bau bis zur Logistik. Moderne Flotte, flexible Mietbedingungen, 24/7-Support. Wir arbeiten mit Privatpersonen und Unternehmen.",
+    "more": "Mehr erfahren",
+    "buttons": {
+        "order": "Bestellen",
+        "request": "ANFRAGE SENDEN"
+    },
+    "cta": {
+        "title": "BERATUNG BENÖTIGT?",
+        "subtitle": "Hinterlassen Sie eine Anfrage und wir kontaktieren Sie in Kürze"
+    },
+    "features": {
+        "title": "WARUM WIR",
+        "fleet_title": "Große Geräteflotte",
+        "fleet_desc": "Über 200 Einheiten moderner Ausrüstung für jede Aufgabe",
+        "flexible_title": "Flexible Bedingungen",
+        "flexible_desc": "Stündliche, tägliche und langfristige Vermietung",
+        "service_title": "Service vor Ort",
+        "service_desc": "Technische Hilfe auf der Baustelle rund um die Uhr",
+        "discount_title": "Rabatte für Stammkunden",
+        "discount_desc": "Flexibles Rabatt- und Bonussystem für Partner",
+        "network_title": "Filialnetz",
+        "network_desc": "Wir arbeiten in ganz Polen, einschließlich der Regionen",
+        "delivery_title": "Lieferung vor Ort",
+        "delivery_desc": "Wir liefern Geräte überall hin zur passenden Zeit"
+    },
+    "footer": {
+        "company_desc": "Zuverlässiger Partner im Baumaschinenverleih. Moderne Flotte, flexible Bedingungen, professioneller Service.",
+        "navigation": "NAVIGATION",
+        "services": "DIENSTLEISTUNGEN",
+        "contacts": "KONTAKT",
+        "around_the_clock": "Rund um die Uhr",
+        "copyright": "© 2024 Babylon Aleks Group. Alle Rechte vorbehalten.",
+        "privacy": "Datenschutzrichtlinie",
+        "terms": "Nutzungsbedingungen"
+    },
+    "services_page": {
+        "title": "UNSERE DIENSTLEISTUNGEN",
+        "subtitle": "Komplettes Sortiment an Baumaschinen für Ihre Projekte",
+        "rent": "Miete",
+        "day": "Tag",
+        "order": "Bestellen",
+        "show_more": "Mehr anzeigen",
+        "show_less": "Weniger anzeigen",
+        "show_all_categories": "← Alle Kategorien anzeigen",
+        "badges": {
+            "popular": "Beliebt",
+            "new": "Neu",
+            "universal": "Universal",
+            "longhaul": "Fernverkehr",
+            "demanded": "Gefragt"
+        }
+    },
+    "equipment_cards": {
+        "takeuchi_tb216": {
+            "subtitle": "Kompakter Minibagger",
+            "description": "Zuverlässige japanische Technik für Erdarbeiten unter beengten Verhältnissen. Ideal für Arbeiten in der Nähe von Gebäuden, Versorgungsleitungen und in Innenräumen.",
+            "advantages": ["Kompakte Abmessungen - Arbeiten in engen Räumen", "Sparsamer Kraftstoffverbrauch", "Null-Heckschwenkung - Sicherheit beim Drehen", "Hohe Manövrierfähigkeit auf der Baustelle"]
+        },
+        "kubota_kx19": {
+            "subtitle": "Ultrakompakter Bagger",
+            "description": "Superkompakter Bagger für Arbeiten in engsten Räumen. Passt durch Standardtüren und ist leicht zu transportieren.",
+            "advantages": ["Breite nur 980 mm - Durchfahrt durch Türen", "Niedriger Geräusch- und Vibrationspegel", "Einfache Bedienung - schnelle Einarbeitung", "Gummiketten - keine Oberflächenschäden"]
+        },
+        "wacker_neuson_et24": {
+            "subtitle": "Deutsche Qualität",
+            "description": "Premium-Minibagger deutscher Herstellung. Zeichnet sich durch erhöhte Produktivität und Zuverlässigkeit unter schwierigen Bedingungen aus.",
+            "advantages": ["Erhöhte Grabtiefe", "Komfortable beheizte Kabine", "Lastkontrollsystem", "Schnellwechselvorrichtung"]
+        },
+        "case_cx16b": {
+            "subtitle": "Amerikanische Zuverlässigkeit",
+            "description": "Bewährter Bagger für professionelle Anwendungen. Einfache Konstruktion und Teileverfügbarkeit.",
+            "advantages": ["Einfache Wartung", "Hohe Reparierbarkeit", "Leistungsstarke Hydraulik", "Vielseitige Anwendung"]
+        },
+        "front_loader": {
+            "title": "Frontlader",
+            "subtitle": "Universelle Ladetechnik",
+            "description": "Leistungsstarker Frontlader für Be- und Entladevorgänge, Transport von Schüttgütern und Geländeplanierung.",
+            "advantages": ["Großes Schaufelvolumen - hohe Produktivität", "Allradantrieb - Arbeit auf jedem Untergrund", "Schneller Anbaugerätewechsel", "Komfortable Kabine mit Klimaanlage"]
+        },
+        "forklift": {
+            "title": "Gabelstapler",
+            "subtitle": "Lager- und Baulogistik",
+            "description": "Universeller Gabelstapler für Lager-, Baustellen- und Produktionsbetrieb.",
+            "advantages": ["Hohe Manövrierfähigkeit auf engem Raum", "Verstellbare Gabeln für verschiedene Lasten", "Diesel-/Gasmotor zur Auswahl", "Niedrige Betriebskosten"]
+        },
+        "backhoe_loader": {
+            "title": "Baggerlader",
+            "subtitle": "Zwei in einem - gräbt und lädt",
+            "description": "Multifunktionale Maschine, die Lader- und Baggerfunktionen vereint. Unverzichtbar auf Baustellen mittlerer Intensität.",
+            "advantages": ["Vielseitigkeit - Graben und Laden mit einer Maschine", "Schnelle Bewegung zwischen Standorten", "Einsatz in städtischen Gebieten", "Viele austauschbare Anbaugeräte"]
+        },
+        "dump_truck": {
+            "title": "Kipper 20 Tonnen",
+            "subtitle": "Bodenaushub und Materialtransport",
+            "description": "Leistungsstarker Kipper für den Transport von Baumaterialien, Erde, Sand, Schotter. Dreiseitige Entladung für Komfort.",
+            "advantages": ["Hohe Kapazität - weniger Fahrten", "Dreiseitige Entladung", "Muldenheizung - Betrieb bei jedem Wetter", "Erfahrener Fahrer inklusive"]
+        },
+        "tir_truck": {
+            "title": "TiR-Fernverkehrszug",
+            "subtitle": "Internationaler Transport durch Europa",
+            "description": "Fernverkehrszugmaschine mit Auflieger für internationalen Frachtverkehr. Plane, Kühlauflieger oder Containertransport verfügbar.",
+            "advantages": ["Auflieger 82-92 m³ Nutzvolumen", "CMR-Frachtversicherung", "Echtzeit-GPS-Überwachung", "Erfahrene internationale Fahrer"]
+        },
+        "laweta": {
+            "title": "Autotransporter",
+            "subtitle": "Fahrzeug- und Gerätetransport",
+            "description": "Autotransporter mit Hydraulikplattform für sicheren Transport von PKW, Kleinbussen und Kleingeräten.",
+            "advantages": ["Hydraulische Schiebeplattform", "Seilwinde für defekte Fahrzeuge", "Transportversicherung", "24/7-Betrieb - Pannenhilfe"]
+        },
+        "bulldozer": {
+            "title": "Bulldozer",
+            "subtitle": "Planierung und Erdbewegung",
+            "description": "Leistungsstarker Kettenbulldozer für Geländeplanierung, Erdarbeiten, Stubbenrodung und Räumung von Baustellen.",
+            "advantages": ["Hohe Zugkraft", "Arbeit auf schwierigem Gelände", "Drehbares Schild - Arbeitsvielseitigkeit", "Aufreißer inklusive"]
+        },
+        "crane": {
+            "title": "Autokran 25 Tonnen",
+            "subtitle": "Heben und Montage",
+            "description": "Mobilkran für Bau- und Montagearbeiten, Geräteinstallation, Verladen schwerer Konstruktionen und Fertigteilmontage.",
+            "advantages": ["Hohe Mobilität - schnelle Ankunft", "Teleskopausleger - große Reichweite", "Hebesicherheitssystem", "Erfahrener lizenzierter Bediener"]
+        },
+        "road_roller": {
+            "title": "Straßenwalze",
+            "subtitle": "Asphalt- und Bodenverdichtung",
+            "description": "Vibrationswalze zur Verdichtung von Asphaltoberflächen, Bodengrundlagen und Vorbereitung von Flächen für Pflasterarbeiten.",
+            "advantages": ["Vibrationsmodus - tiefe Verdichtung", "Walzenbenetzungssystem", "Kompakte Abmessungen - Arbeit in engen Bereichen", "Einfache Bedienung"]
+        },
+        "tractor": {
+            "title": "Universaltraktor",
+            "subtitle": "Mehrzweckanwendung",
+            "description": "Radtraktor für landwirtschaftliche, kommunale und Bauarbeiten. Viele Anbaugeräte - von Pflügen bis Schneefräsen.",
+            "advantages": ["Universalkupplung - Hunderte von Optionen", "Sparsamer Kraftstoffverbrauch", "Hohe Mobilität", "Ganzjahresbetrieb"]
+        },
+        "generator_small": {
+            "title": "Generator 2-5 kW",
+            "subtitle": "Kompakter Benziner",
+            "description": "Leichter tragbarer Generator für Elektrowerkzeuge, Beleuchtung und Haushaltsgeräte. Ideal für Außeneinsätze und Veranstaltungen.",
+            "advantages": ["Kompakt und leicht - bis 50 kg", "Niedriger Geräuschpegel", "Invertertechnologie - saubere Spannung", "Sparsamer Kraftstoffverbrauch"]
+        },
+        "generator_medium": {
+            "title": "Generator 15-30 kW",
+            "subtitle": "Diesel für Baustellen",
+            "description": "Mittelstarker Dieselgenerator zur Stromversorgung von Baustellen, Werkstätten und Veranstaltungen.",
+            "advantages": ["Langer autonomer Betrieb", "Automatischer Start (ATS)", "Dreiphasen-400V-Ausgang", "Schallschutzgehäuse"]
+        },
+        "generator_large": {
+            "title": "Generator 60-120 kW",
+            "subtitle": "Industriediesel",
+            "description": "Leistungsstarker Dieselgenerator für die Stromversorgung großer Anlagen, Produktion und Notstromversorgung von Gebäuden.",
+            "advantages": ["Stabile Stromversorgung für Großverbraucher", "Containerausführung - wetterfest", "Netzsynchronisation", "Fernüberwachung"]
+        },
+        "concrete_mixer": {
+            "title": "Betonmischer 120-200 L",
+            "subtitle": "Betonherstellung vor Ort",
+            "description": "Schwerkraft-Betonmischer für die Herstellung kleiner Mengen Beton und Mörtel direkt auf der Baustelle.",
+            "advantages": ["Schnelles Mischen - 2-3 Minuten", "Einfache Trommelreinigung", "Mobilität - Räder inklusive", "Zuverlässiger Antrieb"]
+        },
+        "concrete_vibrator": {
+            "title": "Innenrüttler",
+            "subtitle": "Betonverdichtung",
+            "description": "Innenrüttler zum Entfernen von Luftblasen und Verdichten der Betonmischung beim Gießen von Fundamenten, Säulen und Wänden.",
+            "advantages": ["Hohe Verdichtungsqualität", "Flexible Welle - Arbeit in Bewehrung", "Verschiedene Flaschendurchmesser", "Leichtes Gewicht - Ein-Mann-Bedienung"]
+        },
+        "concrete_bucket": {
+            "title": "Betonkübel",
+            "subtitle": "Betonlieferung per Kran",
+            "description": "Kübel für die Kranlieferung von Betonmischung beim Gießen von Hochbaukonstruktionen - Decken, Säulen, Wände.",
+            "advantages": ["Gesteuerte Klappe - präzise Lieferung", "Verstärkte Konstruktion", "Bequeme Anschlagmittel", "Verschiedene Volumen verfügbar"]
+        },
+        "compactor": {
+            "title": "Rüttelplatte",
+            "subtitle": "Boden- und Asphaltverdichtung",
+            "description": "Hand-Rüttelplatte zur Verdichtung von Sand- und Kiesuntergründen, Asphaltoberflächen, Vorbereitung von Flächen für Pflasterarbeiten.",
+            "advantages": ["Tiefenverdichtung bis 40 cm", "Bequeme Ein-Mann-Bedienung", "Reversierbare Bewegung", "Plattenbenetzungssystem"]
+        },
+        "jackhammer": {
+            "title": "Abbruchhammer",
+            "subtitle": "Beton- und Asphaltabbruch",
+            "description": "Leistungsstarker Abbruchhammer für Betonkonstruktionsabbruch, Asphaltentfernung und Wandschlitzen.",
+            "advantages": ["Hohe Schlagenergie", "Verschiedene Spitzen und Meißel inklusive", "Antivibrationssystem", "Elektrisch - kein Kompressor nötig"]
+        },
+        "heater": {
+            "title": "Heizgerät",
+            "subtitle": "Raumheizung und -trocknung",
+            "description": "Diesel-/Elektroheizgerät für Baustellenheizung, Nachbearbeitungstrocknung und Wintertemperaturerhaltung.",
+            "advantages": ["Schnelle Erwärmung großer Flächen", "Automatischer Thermostat", "Überhitzungsschutz", "Mobilität - Griffe und Räder"]
+        },
+        "concrete_cutter": {
+            "title": "Fugenschneider",
+            "subtitle": "Fugenschneiden und Abbruch",
+            "description": "Fugenschneider zum Schneiden von Dehnungsfugen in Betonböden, Asphaltschneiden, Abbrucharbeiten und Versorgungsinstallation.",
+            "advantages": ["Präziser gerader Schnitt", "Schnitttiefe bis 150 mm", "Wasserkühlsystem", "Verschiedene Klingendurchmesser"]
+        },
+        "stone_cutter": {
+            "title": "Steinschneidemaschine",
+            "subtitle": "Block- und Fliesenschneiden",
+            "description": "Tischsäge zum Schneiden von Porenbeton, Blöcken, Ziegeln und Pflastersteinen. Ideal für präzises Zuschneiden bei Maurerarbeiten.",
+            "advantages": ["Präzises Winkelschneiden", "Wassergekühlte Klinge", "Verstellbarer Anschlag", "Sichere Schutzhaube"]
+        },
+        "paint_sprayer": {
+            "title": "Farbspritzgerät",
+            "subtitle": "Airless-Spritzen",
+            "description": "Professionelles Farbspritzgerät zum Auftragen von Farben, Grundierungen und Schutzbeschichtungen durch Airless-Spritzen.",
+            "advantages": ["Hohe Lackiergeschwindigkeit", "Farbersparnis bis 30%", "Gleichmäßige Deckung", "Arbeitet mit viskosen Materialien"]
+        },
+        "wood_chipper": {
+            "title": "Häcksler",
+            "subtitle": "Holzabfallverarbeitung",
+            "description": "Gartenhäcksler zur Verarbeitung von Ästen, Zweigen und Holzabfällen zu Hackschnitzeln. Für Landschaftsgestaltung und Geländeräumung.",
+            "advantages": ["Verarbeitet Äste bis 100 mm", "Selbsteinzugsmechanismus", "Mobilität - Anhängerausführung", "Mulch für Landschaftsgestaltung"]
+        },
+        "pressure_washer": {
+            "title": "Hochdruckreiniger",
+            "subtitle": "Oberflächenreinigung",
+            "description": "Professioneller Reiniger für Fassaden, Geräte, Pflaster, Graffitientfernung und Oberflächenvorbereitung zum Streichen.",
+            "advantages": ["Kraftstrahl - entfernt jeden Schmutz", "Druckeinstellung", "Wassererhitzung (Option)", "Verschiedene Düsen inklusive"]
+        },
+        "scaffolding": {
+            "title": "Gerüst",
+            "subtitle": "Fassadenarbeiten in der Höhe",
+            "description": "Rahmen- und Modulgerüste für Fassaden-, Ausbau- und Montagearbeiten in der Höhe. Schneller Aufbau, zuverlässige Konstruktion.",
+            "advantages": ["Schneller werkzeugloser Aufbau", "Hohe Tragfähigkeit", "Verzinkter Stahl - Langlebigkeit", "Modularität - jede Konfiguration"]
+        },
+        "dehumidifier": {
+            "title": "Luftentfeuchter",
+            "subtitle": "Trocknung nach Überschwemmung",
+            "description": "Industrieller Luftentfeuchter zum Entfernen von Feuchtigkeit aus Räumen nach Überschwemmung, Trocknen von Putz, Estrichen und Beschleunigung von Ausbauarbeiten.",
+            "advantages": ["Hohe Trocknungsleistung", "Automatischer Betriebsmodus", "Eingebautes Hygrometer", "Kontinuierlicher Kondensatablauf"]
+        },
+        "waste_chute": {
+            "title": "Schuttrutsche",
+            "subtitle": "Sichere Schuttentsorgung",
+            "description": "Sektionale Schuttrutsche zur sicheren Entsorgung von Bauschutt aus der Höhe bei Abbruch- und Innenausbauarbeiten.",
+            "advantages": ["Sichere Entsorgung aus jeder Höhe", "Modularer Aufbau - jede Länge", "Flexible Abschnitte - Hindernisumgehung", "Staubschutz"]
+        },
+        "sweeper": {
+            "title": "Kehrmaschine",
+            "subtitle": "Großflächenreinigung",
+            "description": "Selbstfahrende Kehrmaschine für schnelle Reinigung von Baustellen, Lagern, Parkplätzen und Industriegeländen.",
+            "advantages": ["Hohe Reinigungsproduktivität", "Sammlung von Grob- und Feinabfall", "Staubunterdrückungssystem", "Betrieb auf harten Oberflächen"]
+        }
+    },
+    "rental_modal": {
+        "title": "Mietanfrage stellen",
+        "name": "Ihr Name",
+        "phone": "Telefon",
+        "email": "E-Mail",
+        "select_period": "Mietdauer auswählen",
+        "period_1_3h": "1-3 Stunden",
+        "period_4_8h": "4-8 Stunden",
+        "period_1day": "1 Tag",
+        "period_2_7days": "2-7 Tage",
+        "period_week_plus": "Mehr als eine Woche",
+        "comment": "Kommentar",
+        "submit": "Anfrage senden"
+    },
+    "contacts_page": {
+        "title": "KONTAKTIEREN SIE UNS",
+        "subtitle": "Wir arbeiten für Sie 24/7",
+        "our_contacts": "Unsere Kontakte",
+        "leave_request": "Anfrage senden",
+        "address": "Adresse",
+        "phone": "Telefon",
+        "email_nip": "E-Mail & NIP",
+        "delivery": "Gerätelieferung",
+        "office_hours": "Bürozeiten: Mo-Fr 9:00-18:00",
+        "poland": "Polen",
+        "all_europe": "In ganz Europa",
+        "form": {
+            "name": "Ihr Name",
+            "phone": "Telefon",
+            "email": "E-Mail",
+            "subject": "Betreff",
+            "message": "Nachricht",
+            "submit": "Nachricht senden",
+            "subjects": {
+                "rental": "Gerätemiete",
+                "partnership": "Langfristige Partnerschaft",
+                "payment": "Zahlungsfrage",
+                "other": "Sonstiges"
+            }
+        }
+    },
+    "equipment": {
+        "mini_excavator_1t": "Minibagger 1t",
+        "mini_excavator_2t": "Minibagger 2t",
+        "mini_excavator_3t": "Minibagger 3t",
+        "mini_excavator_5t": "Minibagger 5t",
+        "front_loader": "Frontlader",
+        "telescopic_loader": "Teleskoplader",
+        "forklift_1t": "Gabelstapler 1t",
+        "forklift_3t": "Gabelstapler 3t",
+        "dump_truck": "Kipper",
+        "flatbed_truck": "Pritschenwagen",
+        "tir_truck": "TIR-LKW",
+        "car_carrier": "Autotransporter",
+        "bulldozer": "Bulldozer",
+        "road_roller": "Straßenwalze",
+        "crane": "Kran",
+        "compactor": "Verdichter",
+        "generator_5kw": "Generator 5 kW",
+        "generator_10kw": "Generator 10 kW",
+        "generator_20kw": "Generator 20 kW",
+        "generator_50kw": "Generator 50 kW",
+        "concrete_mixer": "Betonmischer",
+        "concrete_vibrator": "Betonrüttler",
+        "concrete_cutter": "Betonschneider",
+        "concrete_bucket": "Betonkübel",
+        "jackhammer": "Abbruchhammer",
+        "pressure_washer": "Hochdruckreiniger",
+        "scaffolding": "Gerüst",
+        "wood_chipper": "Häcksler",
+        "heater": "Heizgerät",
+        "dehumidifier": "Luftentfeuchter",
+        "tractor": "Traktor"
+    }
+}

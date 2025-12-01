@@ -1,0 +1,353 @@
+{
+    "meta": {
+        "title": "Babylon Aleks Group - Wynajem sprzętu budowlanego",
+        "title_services": "Usługi - Babylon Aleks Group",
+        "title_contacts": "Kontakt - Babylon Aleks Group"
+    },
+    "nav": {
+        "home": "Strona główna",
+        "services": "Usługi",
+        "contacts": "Kontakt",
+        "call": "Zadzwoń",
+        "open_menu": "Otwórz menu",
+        "close_menu": "Zamknij menu"
+    },
+    "categories": {
+        "miniexcavators": "Minikoparki",
+        "loaders": "Ładowarki",
+        "trucks": "Transport ciężarowy",
+        "special": "Sprzęt specjalny",
+        "generators": "Generatory",
+        "concrete": "Sprzęt betonowy",
+        "tools": "Narzędzia budowlane",
+        "other": "Inny sprzęt",
+        "construction_equipment": "Sprzęt budowlany"
+    },
+    "hero": {
+        "subtitle": "WYNAJEM SPRZĘTU BUDOWLANEGO",
+        "title": "SPRZĘT DLA TWOICH<br>PROJEKTÓW",
+        "button": "WYBIERZ SPRZĘT"
+    },
+    "stats": {
+        "equipment": "Jednostek sprzętu",
+        "support": "Wsparcie",
+        "experience": "Lat doświadczenia",
+        "clients": "Zadowolonych klientów"
+    },
+    "categories_text": "Niezawodny sprzęt budowlany do każdego zadania — od budowy po logistykę. Nowoczesna flota sprzętu, elastyczne warunki wynajmu, całodobowe wsparcie. Współpracujemy z osobami fizycznymi i firmami.",
+    "more": "Więcej",
+    "buttons": {
+        "order": "Zamów",
+        "request": "WYŚLIJ ZAPYTANIE"
+    },
+    "cta": {
+        "title": "POTRZEBUJESZ KONSULTACJI?",
+        "subtitle": "Zostaw zapytanie, a skontaktujemy się wkrótce"
+    },
+    "features": {
+        "title": "DLACZEGO MY",
+        "fleet_title": "Duża flota sprzętu",
+        "fleet_desc": "Ponad 200 jednostek nowoczesnego sprzętu do każdego zadania",
+        "flexible_title": "Elastyczne warunki",
+        "flexible_desc": "Wynajem godzinowy, dzienny i długoterminowy",
+        "service_title": "Serwis na miejscu",
+        "service_desc": "Pomoc techniczna na budowie całą dobę",
+        "discount_title": "Zniżki dla stałych klientów",
+        "discount_desc": "Elastyczny system zniżek i bonusów dla partnerów",
+        "network_title": "Sieć oddziałów",
+        "network_desc": "Działamy w całej Polsce, włącznie z regionami",
+        "delivery_title": "Dostawa na miejsce",
+        "delivery_desc": "Dostarczymy sprzęt w dowolne miejsce o dogodnej porze"
+    },
+    "footer": {
+        "company_desc": "Niezawodny partner w wynajmie sprzętu budowlanego. Nowoczesna flota, elastyczne warunki, profesjonalna obsługa.",
+        "navigation": "NAWIGACJA",
+        "services": "USŁUGI",
+        "contacts": "KONTAKT",
+        "around_the_clock": "Całodobowo",
+        "copyright": "© 2024 Babylon Aleks Group. Wszelkie prawa zastrzeżone.",
+        "privacy": "Polityka prywatności",
+        "terms": "Regulamin"
+    },
+    "services_page": {
+        "title": "NASZE USŁUGI",
+        "subtitle": "Pełen zakres sprzętu budowlanego dla Twoich projektów",
+        "rent": "Wynajem",
+        "day": "dzień",
+        "order": "Zamów",
+        "show_more": "Pokaż więcej",
+        "show_less": "Ukryj",
+        "show_all_categories": "← Pokaż wszystkie kategorie",
+        "badges": {
+            "popular": "Popularne",
+            "new": "Nowość",
+            "universal": "Uniwersalny",
+            "longhaul": "Dalekobieżny",
+            "demanded": "Poszukiwany"
+        }
+    },
+    "equipment_cards": {
+        "takeuchi_tb216": {
+            "subtitle": "Kompaktowa minikoparka",
+            "description": "Niezawodna japońska technika do prac ziemnych w ciasnych warunkach. Idealna do prac w pobliżu budynków, instalacji i wewnątrz pomieszczeń.",
+            "advantages": ["Kompaktowe wymiary - praca w wąskich przestrzeniach", "Ekonomiczne zużycie paliwa", "Zerowy wysięg tylny - bezpieczeństwo podczas obrotów", "Wysoka zwrotność na placu budowy"]
+        },
+        "kubota_kx19": {
+            "subtitle": "Ultrakompaktowa koparka",
+            "description": "Superkompaktowa koparka do prac w najbardziej ograniczonych przestrzeniach. Przechodzi przez standardowe drzwi i jest łatwa w transporcie.",
+            "advantages": ["Szerokość tylko 980 mm - przejazd przez drzwi", "Niski poziom hałasu i wibracji", "Proste sterowanie - szybka nauka", "Gąsienice gumowe - nie niszczy nawierzchni"]
+        },
+        "wacker_neuson_et24": {
+            "subtitle": "Niemiecka jakość",
+            "description": "Premiumowa minikoparka niemieckiej produkcji. Wyróżnia się zwiększoną wydajnością i niezawodnością w trudnych warunkach.",
+            "advantages": ["Zwiększona głębokość kopania", "Komfortowa kabina z ogrzewaniem", "System kontroli obciążenia", "Szybkozłącze osprzętu"]
+        },
+        "case_cx16b": {
+            "subtitle": "Amerykańska niezawodność",
+            "description": "Sprawdzona czasem koparka do profesjonalnych zastosowań. Prosta konstrukcja i dostępność części zamiennych.",
+            "advantages": ["Prostota obsługi", "Wysoka naprawialność", "Mocna hydraulika", "Uniwersalność zastosowań"]
+        },
+        "front_loader": {
+            "title": "Ładowarka czołowa",
+            "subtitle": "Uniwersalny sprzęt załadunkowy",
+            "description": "Mocna ładowarka czołowa do prac załadunkowo-rozładunkowych, przemieszczania materiałów sypkich i planowania terenu.",
+            "advantages": ["Duża pojemność łyżki - wysoka wydajność", "Napęd na wszystkie koła - praca na każdym podłożu", "Szybka wymiana osprzętu", "Komfortowa kabina z klimatyzacją"]
+        },
+        "forklift": {
+            "title": "Wózek widłowy",
+            "subtitle": "Logistyka magazynowa i budowlana",
+            "description": "Uniwersalny wózek widłowy do pracy w magazynach, na placach budowy i terenach produkcyjnych.",
+            "advantages": ["Wysoka zwrotność w ograniczonej przestrzeni", "Regulowane widły do różnych ładunków", "Silnik diesel/gazowy do wyboru", "Niskie koszty eksploatacji"]
+        },
+        "backhoe_loader": {
+            "title": "Koparko-ładowarka",
+            "subtitle": "Dwa w jednym - kopie i ładuje",
+            "description": "Wielofunkcyjna maszyna łącząca funkcje ładowarki i koparki. Niezastąpiona na placach budowy średniej intensywności.",
+            "advantages": ["Uniwersalność - kopanie i załadunek jedną maszyną", "Szybkie przemieszczanie między obiektami", "Praca w warunkach miejskich", "Wiele wymiennych narzędzi roboczych"]
+        },
+        "dump_truck": {
+            "title": "Wywrotka 20 ton",
+            "subtitle": "Wywóz gruntu i dostawa materiałów",
+            "description": "Mocna wywrotka do przewozu materiałów budowlanych, gruntu, piasku, żwiru. Trójstronny wyładunek dla wygody pracy.",
+            "advantages": ["Duża ładowność - mniej kursów", "Trójstronny wyładunek", "Ogrzewanie skrzyni - praca w każdą pogodę", "Doświadczony kierowca w komplecie"]
+        },
+        "tir_truck": {
+            "title": "Ciągnik siodłowy TiR",
+            "subtitle": "Przewozy międzynarodowe po Europie",
+            "description": "Ciągnik siodłowy z naczepą do międzynarodowych przewozów towarowych. Plandeka, chłodnia lub kontenerowiec do wyboru.",
+            "advantages": ["Naczepa 82-92 m³ użytecznej objętości", "Ubezpieczenie CMR ładunku", "Monitoring GPS w czasie rzeczywistym", "Doświadczeni kierowcy międzynarodowi"]
+        },
+        "laweta": {
+            "title": "Laweta",
+            "subtitle": "Przewóz samochodów i sprzętu",
+            "description": "Laweta z platformą hydrauliczną do bezpiecznego przewozu samochodów osobowych, busów i małego sprzętu.",
+            "advantages": ["Hydrauliczna platforma przesuwna", "Wyciągarka do wciągania niesprawnych aut", "Ubezpieczenie podczas przewozu", "Praca 24/7 - pomoc drogowa"]
+        },
+        "bulldozer": {
+            "title": "Spychacz",
+            "subtitle": "Planowanie i przemieszczanie gruntu",
+            "description": "Mocny spychacz gąsienicowy do planowania terenów, robót ziemnych, karczowania pni i przygotowania placów pod budowę.",
+            "advantages": ["Wysoka siła uciągu", "Praca na trudnych gruntach", "Obrotowy lemiesz - uniwersalność prac", "Zrywak w komplecie"]
+        },
+        "crane": {
+            "title": "Dźwig 25 ton",
+            "subtitle": "Podnoszenie i montaż konstrukcji",
+            "description": "Mobilny dźwig do prac budowlano-montażowych, instalacji urządzeń, załadunku ciężkich konstrukcji i montażu budynków prefabrykowanych.",
+            "advantages": ["Wysoka mobilność - szybki dojazd", "Wysięgnik teleskopowy - duży zasięg", "System bezpieczeństwa podnoszenia", "Doświadczony operator z uprawnieniami"]
+        },
+        "road_roller": {
+            "title": "Walec drogowy",
+            "subtitle": "Zagęszczanie asfaltu i gruntu",
+            "description": "Walec wibracyjny do zagęszczania nawierzchni asfaltowych, podłoży gruntowych i przygotowania placów pod kostkę brukową.",
+            "advantages": ["Tryb wibracyjny - głębokie zagęszczanie", "System zraszania walca", "Kompaktowe wymiary - praca w wąskich miejscach", "Proste sterowanie"]
+        },
+        "tractor": {
+            "title": "Traktor uniwersalny",
+            "subtitle": "Zastosowanie wielofunkcyjne",
+            "description": "Traktor kołowy do prac rolniczych, komunalnych i budowlanych. Wiele osprzętu nawieszonego - od pługów po odśnieżarki.",
+            "advantages": ["Uniwersalny zaczep - setki wariantów", "Ekonomiczne zużycie paliwa", "Wysoka przejezdność", "Praca przez cały rok"]
+        },
+        "generator_small": {
+            "title": "Generator 2-5 kW",
+            "subtitle": "Kompaktowy benzynowy",
+            "description": "Lekki przenośny generator do zasilania elektronarzędzi, oświetlenia i urządzeń domowych. Idealny do prac wyjazdowych i imprez.",
+            "advantages": ["Kompaktowy i lekki - do 50 kg", "Niski poziom hałasu", "Technologia inwerterowa - czyste napięcie", "Ekonomiczne zużycie paliwa"]
+        },
+        "generator_medium": {
+            "title": "Generator 15-30 kW",
+            "subtitle": "Dieselowy na place budowy",
+            "description": "Dieselowy generator średniej mocy do zasilania placów budowy, hal i imprez.",
+            "advantages": ["Długa praca autonomiczna", "Automatyczny rozruch (ATS)", "Wyjście trójfazowe 400V", "Obudowa wyciszająca"]
+        },
+        "generator_large": {
+            "title": "Generator 60-120 kW",
+            "subtitle": "Przemysłowy dieselowy",
+            "description": "Mocny generator dieselowy do zasilania dużych obiektów, produkcji i zasilania rezerwowego budynków.",
+            "advantages": ["Stabilne zasilanie mocnych odbiorników", "Wykonanie kontenerowe - na każdą pogodę", "Synchronizacja z siecią", "Zdalny monitoring"]
+        },
+        "concrete_mixer": {
+            "title": "Betoniarka 120-200 l",
+            "subtitle": "Przygotowanie betonu na miejscu",
+            "description": "Betoniarka grawitacyjna do przygotowania niewielkich ilości betonu i zaprawy bezpośrednio na placu budowy.",
+            "advantages": ["Szybkie mieszanie - 2-3 minuty", "Łatwe czyszczenie bębna", "Mobilność - koła w komplecie", "Niezawodny napęd"]
+        },
+        "concrete_vibrator": {
+            "title": "Wibrator głębinowy",
+            "subtitle": "Zagęszczanie mieszanki betonowej",
+            "description": "Wibrator głębinowy do usuwania pęcherzyków powietrza i zagęszczania mieszanki betonowej przy zalewaniu fundamentów, słupów i ścian.",
+            "advantages": ["Wysoka jakość zagęszczania", "Giętki wał - praca w zbrojeniu", "Różne średnice buławy", "Lekki - praca jedną osobą"]
+        },
+        "concrete_bucket": {
+            "title": "Kubel do betonu",
+            "subtitle": "Podawanie betonu dźwigiem",
+            "description": "Kubel (kosz) do podawania mieszanki betonowej dźwigiem przy zalewaniu konstrukcji na wysokości - stropów, słupów, ścian.",
+            "advantages": ["Sterowany zawór - precyzyjne podawanie", "Wzmocniona konstrukcja", "Wygodne zawieszenie", "Różne pojemności do wyboru"]
+        },
+        "compactor": {
+            "title": "Zagęszczarka płytowa",
+            "subtitle": "Zagęszczanie gruntu i asfaltu",
+            "description": "Ręczna zagęszczarka do zagęszczania podłoży piaskowych i żwirowych, nawierzchni asfaltowych, przygotowania placów pod kostkę brukową.",
+            "advantages": ["Głębokie zagęszczanie do 40 cm", "Wygodna obsługa jednym operatorem", "Ruch rewersyjny", "System zraszania płyty"]
+        },
+        "jackhammer": {
+            "title": "Młot wyburzeniowy",
+            "subtitle": "Rozbiórka betonu i asfaltu",
+            "description": "Mocny młot wyburzeniowy do rozbiórki konstrukcji betonowych, demontażu nawierzchni asfaltowych i kucia bruzd w ścianach.",
+            "advantages": ["Wysoka energia uderzenia", "Różne groty i dłuta w komplecie", "System antywibracyjny", "Elektryczny - praca bez kompresora"]
+        },
+        "heater": {
+            "title": "Nagrzewnica",
+            "subtitle": "Ogrzewanie i suszenie pomieszczeń",
+            "description": "Nagrzewnica dieselowa/elektryczna do ogrzewania placów budowy, suszenia pomieszczeń po wykończeniu i utrzymania temperatury zimą.",
+            "advantages": ["Szybkie nagrzewanie dużych powierzchni", "Automatyczny termostat", "Zabezpieczenie przed przegrzaniem", "Mobilność - uchwyty i kółka"]
+        },
+        "concrete_cutter": {
+            "title": "Przecinarka do betonu",
+            "subtitle": "Nacinanie szczelin i rozbiórka",
+            "description": "Przecinarka do nacinania szczelin dylatacyjnych w posadzkach betonowych, cięcia asfaltu, prac rozbiórkowych i wykonywania instalacji.",
+            "advantages": ["Precyzyjne, równe cięcie", "Głębokość cięcia do 150 mm", "System chłodzenia wodą", "Tarcze o różnych średnicach"]
+        },
+        "stone_cutter": {
+            "title": "Przecinarka do kamienia",
+            "subtitle": "Cięcie bloków i płytek",
+            "description": "Stołowa przecinarka do cięcia betonu komórkowego, pustaków, cegieł i kostki brukowej. Idealna do precyzyjnego przycinania przy pracach murarskich.",
+            "advantages": ["Precyzyjne cięcie kątowe", "Chłodzenie tarczy wodą", "Regulowany ogranicznik", "Bezpieczna osłona ochronna"]
+        },
+        "paint_sprayer": {
+            "title": "Agregat malarski",
+            "subtitle": "Natrysk bezpowietrzny",
+            "description": "Profesjonalny agregat malarski do nakładania farb, gruntów i powłok ochronnych metodą natrysku bezpowietrznego.",
+            "advantages": ["Wysoka szybkość malowania", "Oszczędność farby do 30%", "Równomierne pokrycie", "Praca z lepkimi materiałami"]
+        },
+        "wood_chipper": {
+            "title": "Rębak do drewna",
+            "subtitle": "Przetwarzanie odpadów drzewnych",
+            "description": "Ogrodowy rębak do przetwarzania gałęzi, konarów i odpadów drzewnych na zrębki. Do zagospodarowania terenów i oczyszczania działek.",
+            "advantages": ["Przetwarzanie gałęzi do 100 mm", "Mechanizm samozaciągający", "Mobilność - wykonanie przyczepowe", "Mulcz do projektowania krajobrazu"]
+        },
+        "pressure_washer": {
+            "title": "Myjka ciśnieniowa",
+            "subtitle": "Czyszczenie powierzchni",
+            "description": "Profesjonalna myjka do czyszczenia elewacji, sprzętu, kostki brukowej, usuwania graffiti i przygotowania powierzchni do malowania.",
+            "advantages": ["Mocny strumień - usuwanie każdych zabrudzeń", "Regulacja ciśnienia", "Podgrzewanie wody (opcja)", "Różne dysze w komplecie"]
+        },
+        "scaffolding": {
+            "title": "Rusztowania",
+            "subtitle": "Prace elewacyjne na wysokości",
+            "description": "Rusztowania ramowe i modułowe do prac elewacyjnych, wykończeniowych i montażowych na wysokości. Szybki montaż, niezawodna konstrukcja.",
+            "advantages": ["Szybki montaż bez narzędzi", "Wysoka nośność", "Stal ocynkowana - trwałość", "Modułowość - dowolna konfiguracja"]
+        },
+        "dehumidifier": {
+            "title": "Osuszacz powietrza",
+            "subtitle": "Suszenie po zalaniu",
+            "description": "Przemysłowy osuszacz do usuwania wilgoci z pomieszczeń po zalaniu, suszenia tynków, wylewek i przyspieszenia prac wykończeniowych.",
+            "advantages": ["Wysoka wydajność osuszania", "Automatyczny tryb pracy", "Wbudowany higrometr", "Ciągły odpływ kondensatu"]
+        },
+        "waste_chute": {
+            "title": "Zsyp budowlany",
+            "subtitle": "Bezpieczny zrzut gruzu",
+            "description": "Sekcyjny zsyp do bezpiecznego usuwania gruzu budowlanego z wysokości przy pracach rozbiórkowych i wykończeniowych wewnątrz budynków.",
+            "advantages": ["Bezpieczny zrzut z dowolnej wysokości", "Montaż modułowy - dowolna długość", "Elastyczne sekcje - omijanie przeszkód", "Ochrona przed kurzem"]
+        },
+        "sweeper": {
+            "title": "Zamiatarka",
+            "subtitle": "Sprzątanie dużych powierzchni",
+            "description": "Samojezdna zamiatarka do szybkiego sprzątania placów budowy, magazynów, parkingów i terenów przemysłowych.",
+            "advantages": ["Wysoka wydajność sprzątania", "Zbieranie dużych i drobnych odpadów", "System tłumienia kurzu", "Praca na twardych nawierzchniach"]
+        }
+    },
+    "rental_modal": {
+        "title": "Złóż zamówienie na wynajem",
+        "name": "Twoje imię",
+        "phone": "Telefon",
+        "email": "Email",
+        "select_period": "Wybierz okres wynajmu",
+        "period_1_3h": "1-3 godziny",
+        "period_4_8h": "4-8 godzin",
+        "period_1day": "1 doba",
+        "period_2_7days": "2-7 dni",
+        "period_week_plus": "Ponad tydzień",
+        "comment": "Komentarz do zamówienia",
+        "submit": "Wyślij zamówienie"
+    },
+    "contacts_page": {
+        "title": "SKONTAKTUJ SIĘ Z NAMI",
+        "subtitle": "Pracujemy dla Ciebie 24/7",
+        "our_contacts": "Nasze kontakty",
+        "leave_request": "Wyślij zapytanie",
+        "address": "Adres",
+        "phone": "Telefon",
+        "email_nip": "Email & NIP",
+        "delivery": "Dostawa sprzętu",
+        "office_hours": "Biuro czynne: Pn-Pt 9:00-18:00",
+        "poland": "Polska",
+        "all_europe": "W całej Europie",
+        "form": {
+            "name": "Twoje imię",
+            "phone": "Telefon",
+            "email": "Email",
+            "subject": "Temat zapytania",
+            "message": "Wiadomość",
+            "submit": "Wyślij wiadomość",
+            "subjects": {
+                "rental": "Wynajem sprzętu",
+                "partnership": "Współpraca długoterminowa",
+                "payment": "Pytanie o płatność",
+                "other": "Inne"
+            }
+        }
+    },
+    "equipment": {
+        "mini_excavator_1t": "Minikoparka 1t",
+        "mini_excavator_2t": "Minikoparka 2t",
+        "mini_excavator_3t": "Minikoparka 3t",
+        "mini_excavator_5t": "Minikoparka 5t",
+        "front_loader": "Ładowarka czołowa",
+        "telescopic_loader": "Ładowarka teleskopowa",
+        "forklift_1t": "Wózek widłowy 1t",
+        "forklift_3t": "Wózek widłowy 3t",
+        "dump_truck": "Wywrotka",
+        "flatbed_truck": "Samochód skrzyniowy",
+        "tir_truck": "Ciężarówka TIR",
+        "car_carrier": "Laweta",
+        "bulldozer": "Spychacz",
+        "road_roller": "Walec drogowy",
+        "crane": "Dźwig",
+        "compactor": "Zagęszczarka",
+        "generator_5kw": "Generator 5 kW",
+        "generator_10kw": "Generator 10 kW",
+        "generator_20kw": "Generator 20 kW",
+        "generator_50kw": "Generator 50 kW",
+        "concrete_mixer": "Betoniarka",
+        "concrete_vibrator": "Wibrator do betonu",
+        "concrete_cutter": "Przecinarka do betonu",
+        "concrete_bucket": "Kubel do betonu",
+        "jackhammer": "Młot wyburzeniowy",
+        "pressure_washer": "Myjka ciśnieniowa",
+        "scaffolding": "Rusztowania",
+        "wood_chipper": "Rębak do drewna",
+        "heater": "Nagrzewnica",
+        "dehumidifier": "Osuszacz powietrza",
+        "tractor": "Traktor"
+    }
+}

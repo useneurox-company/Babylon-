@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги - Babylon Aleks Group</title>
+    <link rel="stylesheet" href="styles-demo.css">
+    <link rel="stylesheet" href="services.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600;700;800&family=Bebas+Neue&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="images/Logo-clean.png" alt="Babylon Aleks Group" class="logo-img">
+                <span class="logo-text">Babylon Aleks Group</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index-demo.html" class="nav-link">Главная</a></li>
+                <li><a href="services-demo.html" class="nav-link active">Услуги</a></li>
+                <li><a href="contacts-demo.html" class="nav-link">Контакты</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero услуг -->
+    <section class="services-hero">
+        <h1 class="services-title">НАША ТЕХНИКА</h1>
+        <p class="services-subtitle">Выберите категорию для просмотра доступной техники</p>
+    </section>
+
+    <!-- Баннер о скидках -->
+    <section class="discount-banner">
+        <div class="discount-content">
+            <div class="discount-icon">💰</div>
+            <h2>Скидки для постоянных клиентов</h2>
+            <p>Чем дольше аренда — тем выгоднее цена! Специальные условия при долгосрочном сотрудничестве.</p>
+            <div class="discount-note">Скидки до 30% при аренде от недели</div>
+        </div>
+    </section>
+
+    <!-- Категории -->
+    <section class="services-categories">
+        <div class="category-tabs">
+            <button class="tab active" data-category="all">Все категории</button>
+            <button class="tab" data-category="miniexcavators">Миникопарки</button>
+            <button class="tab" data-category="loaders">Погрузчики</button>
+            <button class="tab" data-category="trucks">Грузовой транспорт</button>
+            <button class="tab" data-category="special">Спецтехника</button>
+            <button class="tab" data-category="generators">Генераторы</button>
+            <button class="tab" data-category="concrete">Бетонное оборудование</button>
+            <button class="tab" data-category="tools">Строительные инструменты</button>
+            <button class="tab" data-category="other">Другое</button>
+        </div>
+
+        <div class="equipment-grid">
+            <!-- Миникопарки (групповая карточка) -->
+            <div class="equipment-card" data-category="miniexcavators">
+                <div class="equipment-image">
+                    <img src="images/mini-excavator.jpg" alt="Миникопарка">
+                    <span class="equipment-badge">Популярное</span>
+                </div>
+                <div class="equipment-info">
+                    <h3>Миникопарка</h3>
+                    <p class="equipment-models">Доступные модели: Takeuchi TB216, Kubota Kx-19, Wacker Neuson ET24, Case cx16b</p>
+                    <p class="equipment-specs">Вес: 1.5-2т | Глубина копания: до 2.5м | Ширина ковша: 0.3-0.5м</p>
+                    <div class="equipment-price">
+                        <span class="price">от 1 500 ₽/час</span>
+                        <button class="btn-rent" data-equipment="miniexcavator">Выбрать модель</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Фронтальный погрузчик -->
+            <div class="equipment-card" data-category="loaders">
+                <div class="equipment-image">
+                    <img src="images/front-loader.jpg" alt="Фронтальный погрузчик">
+                </div>
+                <div class="equipment-info">
+                    <h3>Фронтальный погрузчик</h3>
+                    <p class="equipment-specs">Объем ковша: 2-3 м³ | Грузоподъемность: до 5т</p>
+                    <div class="equipment-price">
+                        <span class="price">от 2 500 ₽/час</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Вилочный погрузчик -->
+            <div class="equipment-card" data-category="loaders">
+                <div class="equipment-image">
+                    <img src="images/forklift.jpg" alt="Вилочный погрузчик">
+                </div>
+                <div class="equipment-info">
+                    <h3>Вилочный погрузчик</h3>
+                    <p class="equipment-specs">Грузоподъемность: 2-5т | Высота подъема: до 6м</p>
+                    <div class="equipment-price">
+                        <span class="price">от 1 800 ₽/час</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Самосвал 20т -->
+            <div class="equipment-card" data-category="trucks">
+                <div class="equipment-image">
+                    <img src="images/dump-truck.jpg" alt="Самосвал">
+                </div>
+                <div class="equipment-info">
+                    <h3>Самосвал 20т</h3>
+                    <p class="equipment-specs">Грузоподъемность: 20т | Объем кузова: 10-12 м³</p>
+                    <div class="equipment-price">
+                        <span class="price">от 3 000 ₽/час</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Тягач TiR -->
+            <div class="equipment-card" data-category="trucks">
+                <div class="equipment-image">
+                    <img src="images/tir-truck.jpg" alt="Тягач TiR">
+                </div>
+                <div class="equipment-info">
+                    <h3>Тягач TiR дальнобойный</h3>
+                    <p class="equipment-specs">Международные перевозки | Еврофура | Тент/Рефрижератор</p>
+                    <div class="equipment-price">
+                        <span class="price">Цена по запросу</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Эвакуатор (Laweta) -->
+            <div class="equipment-card" data-category="trucks">
+                <div class="equipment-image">
+                    <img src="images/laweta.jpg" alt="Эвакуатор">
+                </div>
+                <div class="equipment-info">
+                    <h3>Эвакуатор / Автовоз (Laweta)</h3>
+                    <p class="equipment-specs">Грузоподъемность: до 3т | Платформа для автомобилей</p>
+                    <div class="equipment-price">
+                        <span class="price">от 2 000 ₽/час</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Бульдозер -->
+            <div class="equipment-card" data-category="special">
+                <div class="equipment-image">
+                    <img src="images/bulldozer-new.jpg" alt="Бульдозер">
+                </div>
+                <div class="equipment-info">
+                    <h3>Бульдозер</h3>
+                    <p class="equipment-specs">Мощность: 150-200 л.с. | Ширина отвала: 3-4м</p>
+                    <div class="equipment-price">
+                        <span class="price">от 4 000 ₽/час</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Автокран -->
+            <div class="equipment-card" data-category="special">
+                <div class="equipment-image">
+                    <img src="images/crane.jpg" alt="Автокран">
+                </div>
+                <div class="equipment-info">
+                    <h3>Автокран 25т</h3>
+                    <p class="equipment-specs">Грузоподъемность: 25т | Вылет стрелы: до 21м</p>
+                    <div class="equipment-price">
+                        <span class="price">от 5 500 ₽/час</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Дорожный каток -->
+            <div class="equipment-card" data-category="special">
+                <div class="equipment-image">
+                    <img src="images/road-roller.jpg" alt="Дорожный каток">
+                </div>
+                <div class="equipment-info">
+                    <h3>Дорожный каток</h3>
+                    <p class="equipment-specs">Вес: 3-10т | Ширина вальца: 1.5-2м</p>
+                    <div class="equipment-price">
+                        <span class="price">от 2 800 ₽/час</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Трактор -->
+            <div class="equipment-card" data-category="special">
+                <div class="equipment-image">
+                    <img src="images/tractor.jpg" alt="Трактор">
+                </div>
+                <div class="equipment-info">
+                    <h3>Трактор</h3>
+                    <p class="equipment-specs">Мощность: 80-150 л.с. | Универсальное применение</p>
+                    <div class="equipment-price">
+                        <span class="price">от 2 200 ₽/час</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Генераторы (групповая карточка) -->
+            <div class="equipment-card" data-category="generators">
+                <div class="equipment-image">
+                    <img src="images/generator-new.jpg" alt="Генератор">
+                    <span class="equipment-badge">Разные мощности</span>
+                </div>
+                <div class="equipment-info">
+                    <h3>Генераторы</h3>
+                    <p class="equipment-models">Доступные мощности: 2 кВт, 5 кВт, 15 кВт, 60 кВт, 120 кВт</p>
+                    <p class="equipment-specs">Дизельные и бензиновые | Автономная работа</p>
+                    <div class="equipment-price">
+                        <span class="price">от 800 ₽/сутки</span>
+                        <button class="btn-rent" data-equipment="generator">Выбрать мощность</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Бетономешалка -->
+            <div class="equipment-card" data-category="concrete">
+                <div class="equipment-image">
+                    <img src="images/concrete-mixer.jpg" alt="Бетономешалка">
+                </div>
+                <div class="equipment-info">
+                    <h3>Бетономешалка</h3>
+                    <p class="equipment-specs">Объем: 120-200 л | Электрическая/Бензиновая</p>
+                    <div class="equipment-price">
+                        <span class="price">от 600 ₽/сутки</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Вибратор для бетона -->
+            <div class="equipment-card" data-category="concrete">
+                <div class="equipment-image">
+                    <img src="images/concrete-vibrator.jpg" alt="Вибратор для бетона">
+                </div>
+                <div class="equipment-info">
+                    <h3>Вибратор для бетона</h3>
+                    <p class="equipment-specs">Глубинный | Частота: 12000-18000 об/мин</p>
+                    <div class="equipment-price">
+                        <span class="price">от 400 ₽/сутки</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Корзина для бетона -->
+            <div class="equipment-card" data-category="concrete">
+                <div class="equipment-image">
+                    <img src="images/concrete-bucket.jpg" alt="Корзина для бетона">
+                </div>
+                <div class="equipment-info">
+                    <h3>Корзина для бетона</h3>
+                    <p class="equipment-specs">Объем: 0.5-1.5 м³ | Для крана</p>
+                    <div class="equipment-price">
+                        <span class="price">от 500 ₽/сутки</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Виброплита -->
+            <div class="equipment-card" data-category="tools">
+                <div class="equipment-image">
+                    <img src="images/compactor.jpg" alt="Виброплита">
+                </div>
+                <div class="equipment-info">
+                    <h3>Виброплита</h3>
+                    <p class="equipment-specs">Вес: 60-90 кг | Уплотнение грунта и асфальта</p>
+                    <div class="equipment-price">
+                        <span class="price">от 800 ₽/сутки</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Отбойный молоток -->
+            <div class="equipment-card" data-category="tools">
+                <div class="equipment-image">
+                    <img src="images/jackhammer.jpg" alt="Отбойный молоток">
+                </div>
+                <div class="equipment-info">
+                    <h3>Отбойный молоток</h3>
+                    <p class="equipment-specs">Пневматический/Электрический | Разрушение бетона</p>
+                    <div class="equipment-price">
+                        <span class="price">от 700 ₽/сутки</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Тепловая пушка -->
+            <div class="equipment-card" data-category="tools">
+                <div class="equipment-image">
+                    <img src="images/heater.jpg" alt="Тепловая пушка">
+                </div>
+                <div class="equipment-info">
+                    <h3>Тепловая пушка</h3>
+                    <p class="equipment-specs">Мощность: 10-50 кВт | Дизельная/Электрическая</p>
+                    <div class="equipment-price">
+                        <span class="price">от 500 ₽/сутки</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Резчик бетона -->
+            <div class="equipment-card" data-category="tools">
+                <div class="equipment-image">
+                    <img src="images/concrete-cutter.jpg" alt="Резчик бетона">
+                </div>
+                <div class="equipment-info">
+                    <h3>Резчик бетона</h3>
+                    <p class="equipment-specs">Глубина реза: до 150 мм | Дисковый/Шовный</p>
+                    <div class="equipment-price">
+                        <span class="price">от 900 ₽/сутки</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Измельчитель веток -->
+            <div class="equipment-card" data-category="other">
+                <div class="equipment-image">
+                    <img src="images/wood-chipper.jpg" alt="Измельчитель веток">
+                </div>
+                <div class="equipment-info">
+                    <h3>Измельчитель веток</h3>
+                    <p class="equipment-specs">Диаметр веток: до 100 мм | Бензиновый/Электрический</p>
+                    <div class="equipment-price">
+                        <span class="price">от 1 200 ₽/сутки</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Мойка высокого давления -->
+            <div class="equipment-card" data-category="other">
+                <div class="equipment-image">
+                    <img src="images/pressure-washer.jpg" alt="Мойка высокого давления">
+                </div>
+                <div class="equipment-info">
+                    <h3>Мойка высокого давления</h3>
+                    <p class="equipment-specs">Давление: 150-200 бар | Производительность: 500 л/ч</p>
+                    <div class="equipment-price">
+                        <span class="price">от 600 ₽/сутки</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Строительные леса -->
+            <div class="equipment-card" data-category="other">
+                <div class="equipment-image">
+                    <img src="images/scaffolding.jpg" alt="Строительные леса">
+                </div>
+                <div class="equipment-info">
+                    <h3>Строительные леса</h3>
+                    <p class="equipment-specs">Рамные/Хомутовые | Высота: до 40 м</p>
+                    <div class="equipment-price">
+                        <span class="price">от 50 ₽/м²/сутки</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Осушитель воздуха -->
+            <div class="equipment-card" data-category="other">
+                <div class="equipment-image">
+                    <img src="images/dehumidifier.jpg" alt="Осушитель воздуха">
+                </div>
+                <div class="equipment-info">
+                    <h3>Осушитель воздуха</h3>
+                    <p class="equipment-specs">Производительность: 30-90 л/сутки | Для строительства</p>
+                    <div class="equipment-price">
+                        <span class="price">от 700 ₽/сутки</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Настольная пила для блоков -->
+            <div class="equipment-card" data-category="tools">
+                <div class="equipment-image">
+                    <img src="images/block-saw.jpg" alt="Настольная пила">
+                </div>
+                <div class="equipment-info">
+                    <h3>Настольная пила для блоков</h3>
+                    <p class="equipment-specs">Для резки газобетона и пеноблоков | Стационарная</p>
+                    <div class="equipment-price">
+                        <span class="price">от 1 000 ₽/сутки</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Малярный агрегат -->
+            <div class="equipment-card" data-category="tools">
+                <div class="equipment-image">
+                    <img src="images/paint-sprayer.jpg" alt="Малярный агрегат">
+                </div>
+                <div class="equipment-info">
+                    <h3>Малярный агрегат (распылитель)</h3>
+                    <p class="equipment-specs">Безвоздушное распыление | Для профессиональной покраски</p>
+                    <div class="equipment-price">
+                        <span class="price">от 1 500 ₽/сутки</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Лоток для мусора -->
+            <div class="equipment-card" data-category="other">
+                <div class="equipment-image">
+                    <img src="images/debris-chute.jpg" alt="Лоток для мусора">
+                </div>
+                <div class="equipment-info">
+                    <h3>Лоток для мусора (Zsyp)</h3>
+                    <p class="equipment-specs">Для сброса строительного мусора | Различные длины</p>
+                    <div class="equipment-price">
+                        <span class="price">от 300 ₽/сутки</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Подметальная машина -->
+            <div class="equipment-card" data-category="other">
+                <div class="equipment-image">
+                    <img src="images/sweeper.jpg" alt="Подметальная машина">
+                </div>
+                <div class="equipment-info">
+                    <h3>Подметальная машина</h3>
+                    <p class="equipment-specs">Для уборки территорий | Бензиновая/Электрическая</p>
+                    <div class="equipment-price">
+                        <span class="price">от 1 800 ₽/сутки</span>
+                        <button class="btn-rent">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Модальное окно заявки -->
+    <div class="modal" id="rentModal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2>Оформить заявку на аренду</h2>
+            <form class="rent-form">
+                <input type="text" placeholder="Ваше имя" required>
+                <input type="tel" placeholder="Телефон" required>
+                <input type="email" placeholder="Email">
+                <select required>
+                    <option value="">Выберите срок аренды</option>
+                    <option>1-3 часа</option>
+                    <option>4-8 часов</option>
+                    <option>1 сутки</option>
+                    <option>2-7 суток</option>
+                    <option>Более недели</option>
+                </select>
+                <textarea placeholder="Комментарий к заявке" rows="3"></textarea>
+                <button type="submit" class="btn-submit">Отправить заявку</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo footer-logo">
+                    <img src="images/Logo-clean.png" alt="Babylon Aleks Group" class="logo-img-footer">
+                    <span class="logo-text-footer">Babylon Aleks Group</span>
+                </div>
+                <p><strong>Babylon Aleks Group Sp Z.O.O</strong></p>
+                <p>Надежный партнер в аренде спецтехники. Современный парк техники, гибкие условия, профессиональный сервис.</p>
+                <div class="footer-social">
+                    <a href="#">VK</a>
+                    <a href="#">TG</a>
+                    <a href="#">WA</a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h4>НАВИГАЦИЯ</h4>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>УСЛУГИ</h4>
+                <ul>
+                    <li><a href="services.html">Экскаваторы</a></li>
+                    <li><a href="services.html">Погрузчики</a></li>
+                    <li><a href="services.html">Грузовики</a></li>
+                    <li><a href="services.html">Бульдозеры</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column footer-contact">
+                <h4>КОНТАКТЫ</h4>
+                <p>📍 г. Москва, ул. Промышленная, 42</p>
+                <p>📞 +7 (495) 123-45-67</p>
+                <p>✉️ info@babylon-aleks.ru</p>
+                <p>🕐 Круглосуточно</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2024 Babylon Aleks Group. Все права защищены.</p>
+            <div>
+                <a href="#">Политика конфиденциальности</a>
+                <a href="#">Пользовательское соглашение</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="services.js"></script>
+</body>
+</html>
