@@ -38,11 +38,11 @@ body {
 .nav-container {
     max-width: 100%;
     margin: 0 auto;
-    padding: 0 40px;
+    padding: 0 20px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 40px;
+    gap: 15px;
     position: relative;
 }
 
@@ -61,10 +61,10 @@ body {
 
 .logo-text {
     font-family: 'Inter', sans-serif;
-    font-size: 16px;
+    font-size: 13px;
     font-weight: 300;
     color: #ffd700;
-    letter-spacing: 1.5px;
+    letter-spacing: 1px;
     text-transform: uppercase;
     background: linear-gradient(135deg, #ffffff 0%, #ffd700 100%);
     -webkit-background-clip: text;
@@ -94,7 +94,7 @@ body {
 }
 
 .logo-img {
-    height: 70px;
+    height: 55px;
     width: auto;
     object-fit: contain;
     filter: drop-shadow(0 0 15px rgba(218, 165, 32, 0.5));
@@ -110,16 +110,16 @@ body {
 .nav-menu {
     display: flex;
     list-style: none;
-    gap: 50px;
+    gap: 25px;
     align-items: center;
 }
 
 .nav-link {
     color: rgba(255, 255, 255, 0.75);
     text-decoration: none;
-    font-size: 15px;
+    font-size: 13px;
     font-weight: 400;
-    letter-spacing: 0.5px;
+    letter-spacing: 0.3px;
     transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
     position: relative;
     padding-bottom: 4px;
@@ -239,13 +239,13 @@ body {
 .nav-contact-item {
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 6px;
     color: rgba(255, 255, 255, 0.7);
     text-decoration: none;
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 400;
     transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-    padding: 0 20px;
+    padding: 0 12px;
     position: relative;
 }
 
@@ -266,10 +266,11 @@ body {
 }
 
 .contact-icon {
-    width: 18px;
-    height: 18px;
+    width: 16px;
+    height: 16px;
     color: rgba(255, 255, 255, 0.6);
     transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    flex-shrink: 0;
 }
 
 .nav-contact-item:hover .contact-icon {
@@ -281,8 +282,136 @@ body {
 .contact-text {
     white-space: nowrap;
     font-weight: 400;
+    font-size: 11px;
+    letter-spacing: 0.2px;
+}
+
+/* Telegram - только иконка */
+.telegram-icon-only {
+    padding: 0 8px;
+}
+
+.telegram-icon-only .contact-icon {
+    width: 20px;
+    height: 20px;
+    color: #4ECDC4;
+}
+
+.telegram-icon-only:hover .contact-icon {
+    color: #fff;
+    filter: drop-shadow(0 0 8px rgba(78, 205, 196, 0.8));
+}
+
+.telegram-icon-only::after {
+    display: none;
+}
+
+/* ============================================
+   SEARCH - Поиск с автоподсказками
+   ============================================ */
+.search-container {
+    position: relative;
+    margin: 0 5px;
+    flex-shrink: 0;
+}
+
+.search-input {
+    width: 140px;
+    padding: 7px 30px 7px 10px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    transition: all 0.3s ease;
+}
+
+.search-input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.search-input:focus {
+    outline: none;
+    width: 180px;
+    background: rgba(255, 255, 255, 0.15);
+    border-color: rgba(78, 205, 196, 0.5);
+    box-shadow: 0 0 15px rgba(78, 205, 196, 0.2);
+}
+
+.search-icon {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 18px;
+    height: 18px;
+    color: rgba(255, 255, 255, 0.5);
+    pointer-events: none;
+}
+
+.search-results {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    margin-top: 8px;
+    background: rgba(30, 40, 50, 0.98);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+    z-index: 2000;
+    min-width: 280px;
+}
+
+.search-results.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.search-result-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 15px;
+    color: #fff;
+    text-decoration: none;
+    transition: background 0.2s ease;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.search-result-item:last-child {
+    border-bottom: none;
+}
+
+.search-result-item:hover {
+    background: rgba(78, 205, 196, 0.15);
+}
+
+.search-result-name {
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.search-result-category {
+    font-size: 11px;
+    color: rgba(78, 205, 196, 0.8);
+    background: rgba(78, 205, 196, 0.1);
+    padding: 3px 8px;
+    border-radius: 10px;
+}
+
+.search-no-results {
+    padding: 15px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.5);
     font-size: 13px;
-    letter-spacing: 0.3px;
 }
 
 /* ============================================
@@ -290,18 +419,19 @@ body {
    ============================================ */
 .lang-switcher {
     position: relative;
-    margin-left: 15px;
+    margin-left: 5px;
     z-index: 1100;
+    flex-shrink: 0;
 }
 
 .lang-current {
     display: flex;
     align-items: center;
-    gap: 6px;
+    gap: 4px;
     background: rgba(255, 255, 255, 0.1);
     border: 1px solid rgba(255, 255, 255, 0.2);
-    border-radius: 8px;
-    padding: 8px 12px;
+    border-radius: 6px;
+    padding: 6px 8px;
     cursor: pointer;
     transition: all 0.3s ease;
 }
@@ -312,16 +442,16 @@ body {
 }
 
 .lang-current-flag {
-    width: 24px;
-    height: 24px;
+    width: 20px;
+    height: 20px;
     border-radius: 50%;
     object-fit: cover;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
 }
 
 .lang-arrow {
-    width: 16px;
-    height: 16px;
+    width: 14px;
+    height: 14px;
     color: rgba(255, 255, 255, 0.7);
     transition: transform 0.3s ease;
 }
@@ -1357,6 +1487,11 @@ body {
         display: none;
     }
 
+    /* Скрываем поиск на мобильных */
+    .search-container {
+        display: none;
+    }
+
     .nav-container {
         padding: 0 15px;
     }
@@ -1706,6 +1841,31 @@ body {
     box-shadow: 0 6px 20px rgba(78, 205, 196, 0.5);
 }
 
+/* Кнопка Telegram мобильная */
+.mobile-telegram-btn {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: transparent;
+    border: 2px solid #4ecdc4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    color: #4ecdc4;
+}
+
+.mobile-telegram-btn svg {
+    width: 22px;
+    height: 22px;
+}
+
+.mobile-telegram-btn:hover {
+    transform: scale(1.1);
+    background: rgba(78, 205, 196, 0.15);
+}
+
 /* Hamburger кнопка */
 .hamburger-btn {
     width: 44px;
@@ -1945,6 +2105,16 @@ body {
     .mobile-phone-btn {
         width: 40px;
         height: 40px;
+    }
+
+    .mobile-telegram-btn {
+        width: 40px;
+        height: 40px;
+    }
+
+    .mobile-telegram-btn svg {
+        width: 20px;
+        height: 20px;
     }
 
     .hamburger-btn {

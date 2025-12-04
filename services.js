@@ -287,5 +287,257 @@ style.textContent = `
 .hexagon-item.active .hexagon-image img {
     filter: grayscale(0%);
 }
+
+/* Похожая техника */
+.similar-btn {
+    background: transparent;
+    border: 1px solid rgba(78, 205, 196, 0.4);
+    color: #4ecdc4;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-left: 10px;
+}
+
+.similar-btn:hover {
+    background: rgba(78, 205, 196, 0.15);
+    border-color: #4ecdc4;
+}
+
+.similar-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.85);
+    z-index: 3000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.similar-overlay.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.similar-content {
+    background: rgba(30, 40, 50, 0.98);
+    border: 1px solid rgba(78, 205, 196, 0.3);
+    border-radius: 16px;
+    padding: 30px;
+    max-width: 900px;
+    width: 90%;
+    max-height: 80vh;
+    overflow-y: auto;
+    position: relative;
+}
+
+.similar-close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-size: 28px;
+    cursor: pointer;
+    opacity: 0.7;
+    transition: opacity 0.3s;
+}
+
+.similar-close:hover {
+    opacity: 1;
+}
+
+.similar-title {
+    color: #4ecdc4;
+    font-size: 20px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.similar-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.similar-item {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.similar-item:hover {
+    border-color: rgba(78, 205, 196, 0.5);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.similar-item img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+}
+
+.similar-item-info {
+    padding: 12px;
+}
+
+.similar-item-title {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.similar-item-subtitle {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 12px;
+}
+
+@media (max-width: 768px) {
+    .similar-content {
+        padding: 20px;
+        width: 95%;
+    }
+    .similar-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+    .similar-item img {
+        height: 80px;
+    }
+    .similar-btn {
+        display: none;
+    }
+}
 `;
 document.head.appendChild(style);
+
+// ========================================
+// Похожая техника
+// ========================================
+
+// Создаём overlay для похожей техники
+function createSimilarOverlay() {
+    if (document.getElementById('similarOverlay')) return;
+
+    const overlay = document.createElement('div');
+    overlay.id = 'similarOverlay';
+    overlay.className = 'similar-overlay';
+    overlay.innerHTML = `
+        <div class="similar-content">
+            <button class="similar-close">&times;</button>
+            <h3 class="similar-title" data-i18n="services_page.similar_equipment">Похожая техника</h3>
+            <div class="similar-grid" id="similarGrid"></div>
+        </div>
+    `;
+    document.body.appendChild(overlay);
+
+    // Закрытие по клику на overlay или крестик
+    overlay.addEventListener('click', (e) => {
+        if (e.target === overlay || e.target.classList.contains('similar-close')) {
+            overlay.classList.remove('show');
+        }
+    });
+
+    // Закрытие по Escape
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && overlay.classList.contains('show')) {
+            overlay.classList.remove('show');
+        }
+    });
+}
+
+// Показать похожую технику
+function showSimilarEquipment(card) {
+    const category = card.getAttribute('data-category');
+    const currentEquipment = card.getAttribute('data-equipment');
+
+    // Находим все карточки той же категории
+    const allCards = document.querySelectorAll(`.equipment-card-new[data-category="${category}"]`);
+    const similarCards = Array.from(allCards).filter(c =>
+        c.getAttribute('data-equipment') !== currentEquipment
+    );
+
+    if (similarCards.length === 0) return;
+
+    createSimilarOverlay();
+    const grid = document.getElementById('similarGrid');
+    const overlay = document.getElementById('similarOverlay');
+
+    // Заполняем grid похожими карточками
+    grid.innerHTML = similarCards.map(c => {
+        const img = c.querySelector('.card-image-container img');
+        const title = c.querySelector('.card-title');
+        const subtitle = c.querySelector('.card-subtitle');
+
+        return `
+            <div class="similar-item" data-scroll-to="${c.getAttribute('data-equipment')}">
+                <img src="${img?.src || ''}" alt="${title?.textContent || ''}">
+                <div class="similar-item-info">
+                    <div class="similar-item-title">${title?.textContent || ''}</div>
+                    <div class="similar-item-subtitle">${subtitle?.textContent || ''}</div>
+                </div>
+            </div>
+        `;
+    }).join('');
+
+    // Обработчик клика по похожей карточке
+    grid.querySelectorAll('.similar-item').forEach(item => {
+        item.addEventListener('click', () => {
+            const equipmentId = item.getAttribute('data-scroll-to');
+            const targetCard = document.querySelector(`[data-equipment="${equipmentId}"]`);
+            if (targetCard) {
+                overlay.classList.remove('show');
+                setTimeout(() => {
+                    targetCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    // Подсветка карточки
+                    targetCard.style.boxShadow = '0 0 30px rgba(78, 205, 196, 0.5)';
+                    setTimeout(() => {
+                        targetCard.style.boxShadow = '';
+                    }, 2000);
+                }, 300);
+            }
+        });
+    });
+
+    overlay.classList.add('show');
+}
+
+// Добавляем кнопки "Похожие" на карточки
+document.addEventListener('DOMContentLoaded', () => {
+    const cards = document.querySelectorAll('.equipment-card-new');
+
+    cards.forEach(card => {
+        const category = card.getAttribute('data-category');
+        const sameCategory = document.querySelectorAll(`.equipment-card-new[data-category="${category}"]`);
+
+        // Добавляем кнопку только если есть другие карточки в категории
+        if (sameCategory.length > 1) {
+            const actionsDiv = card.querySelector('.card-actions');
+            if (actionsDiv) {
+                const similarBtn = document.createElement('button');
+                similarBtn.className = 'similar-btn';
+                similarBtn.setAttribute('data-i18n', 'services_page.similar');
+                similarBtn.textContent = 'Похожие';
+                similarBtn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    showSimilarEquipment(card);
+                });
+                actionsDiv.appendChild(similarBtn);
+            }
+        }
+    });
+});

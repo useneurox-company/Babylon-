@@ -12,6 +12,10 @@
         "open_menu": "Menü öffnen",
         "close_menu": "Menü schließen"
     },
+    "search": {
+        "placeholder": "Geräte suchen...",
+        "no_results": "Nichts gefunden"
+    },
     "categories": {
         "miniexcavators": "Minibagger",
         "loaders": "Lader",
@@ -84,7 +88,9 @@
             "universal": "Universal",
             "longhaul": "Fernverkehr",
             "demanded": "Gefragt"
-        }
+        },
+        "similar": "Ähnliche",
+        "similar_equipment": "Ähnliche Geräte"
     },
     "equipment_cards": {
         "takeuchi_tb216": {

@@ -12,6 +12,10 @@
         "open_menu": "Open menu",
         "close_menu": "Close menu"
     },
+    "search": {
+        "placeholder": "Search equipment...",
+        "no_results": "Nothing found"
+    },
     "categories": {
         "miniexcavators": "Mini Excavators",
         "loaders": "Loaders",
@@ -84,7 +88,9 @@
             "universal": "Universal",
             "longhaul": "Long-haul",
             "demanded": "In Demand"
-        }
+        },
+        "similar": "Similar",
+        "similar_equipment": "Similar Equipment"
     },
     "equipment_cards": {
         "takeuchi_tb216": {
